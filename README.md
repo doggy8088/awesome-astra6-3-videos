@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2471** works, each with 5,000+ views on the original post (363,145,097 in total); **310** are same-prompt comparisons against Claude, Gemini and others, and **385** include the prompt the creator shared (127 full prompts). Updated daily (last update: 2026-12-26).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2471** works, each with 5,000+ views on the original post (363,145,097 in total); **310** are same-prompt comparisons against Claude, Gemini and others, and **385** include the prompt the creator shared (127 full prompts). Updated daily (last update: 2026-12-27).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
