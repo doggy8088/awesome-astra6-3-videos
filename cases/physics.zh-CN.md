@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 65 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 73 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [浏览器里的实时海浪快艇](https://x.com/shmopixbzn/status/2132968379543920678) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | — |
 | [提示词改进前后的可交互西瓜](https://x.com/semichenkko/status/2133333223279362356) | — | — | [@semichenkko](https://x.com/semichenkko) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133333223279362356) |
 | [防飞溅小便池流体模拟](https://x.com/superalesha/status/2134437897235534285) | — | — | [@superalesha](https://x.com/superalesha) | — |
+| [《小鬼当家》陷阱伤害物理模拟](https://x.com/0xTimQ/status/2136619101791613065) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |
 | [电梯内气体扩散流体力学模拟](https://x.com/0xEronn/status/2134475827391689155) | — | — | [@0xEronn](https://x.com/0xEronn) | — |
 | [不同口径咖啡杯行走洒漏模拟](https://x.com/RDX_arXS/status/2134383453239914805) | — | — | [@RDX_arXS](https://x.com/RDX_arXS) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134383453239914805) |
 | [自建游戏引擎并行生成流体特效](https://x.com/yugen_matuni/status/2132015660586967538) | — | — | [@yugen_matuni](https://x.com/yugen_matuni) | — |
@@ -37,13 +38,17 @@
 | [洗勺子飞溅的 3D 流体力学模拟](https://x.com/UniverseIce/status/2134649479932584428) | — | — | [@UniverseIce](https://x.com/UniverseIce) | — |
 | [15 种乐器的物理建模演奏](https://x.com/mgeorgi/status/2133249192948601221) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [带弹性物理效果的可互动动漫角色模型](https://x.com/Lumitri_x/status/2133611013530435664) | — | — | [@Lumitri_x](https://x.com/Lumitri_x) | — |
+| [实时布料模拟](https://x.com/DLKFZWilliam2/status/2136622937528823947) | — | — | [@DLKFZWilliam2](https://x.com/DLKFZWilliam2) | — |
 | [基于物理的交互式大提琴模拟](https://x.com/doodlestein/status/2133925414728876211) | — | — | [@doodlestein](https://x.com/doodlestein) | — |
 | [桌面碎纸片自动拼合还原](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
 | [纯代码火山喷发物理模拟](https://x.com/gaoyy9/status/2135186008883048778) | — | Claude | [@gaoyy9](https://x.com/gaoyy9) | — |
+| [3D 脚部模型的油渍流动模拟](https://x.com/MENGYIZHANG10/status/2136340144638824503) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [煎蛋受热烹饪物理模拟](https://x.com/Walrus_systems/status/2134740543208935645) | — | — | [@Walrus_systems](https://x.com/Walrus_systems) | — |
 | [C++与 Metal 波浪模拟](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) | — | — | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse) | — |
 | [打碎花瓶并用金缮修复](https://x.com/aryanshipsstuff/status/2135152005090050340) | — | Claude | [@aryanshipsstuff](https://x.com/aryanshipsstuff) | — |
+| [北极狼毛发物理模拟](https://x.com/AravSrinivas/status/2136510272278008137) | — | Claude | [@AravSrinivas](https://x.com/AravSrinivas) | — |
 | [浏览器内的材质模拟器与动画](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
+| [4K 海岸波浪 3D 流体物理模拟](https://x.com/tuzuminami/status/2136673791803543788) | — | Claude | [@tuzuminami](https://x.com/tuzuminami) | — |
 | [赤足与高跟鞋脚趾着地接触形变模拟](https://x.com/MENGYIZHANG10/status/2134704629997019265) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [玻璃泳池水体模拟](https://x.com/MrTacticalX/status/2133990462293766401) | — | Gemini | [@MrTacticalX](https://x.com/MrTacticalX) | — |
 | [纯代码实现的可变形 3D 软体物理](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
@@ -53,6 +58,7 @@
 | [巴赫音乐物理共振模拟](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131865585998876725) |
 | [可砸碎一切的 3D 世界](https://x.com/Lumen59408892/status/2132960170858910042) | — | — | [@Lumen59408892](https://x.com/Lumen59408892) | — |
 | [三维变形测试](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
+| [交互式融化冰棒与足部物理效果](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [果冻岛上的东京城](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133164968040440050) |
 | [从零构建的物理建模钢琴](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [番茄酱瓶防溅设计与流体仿真](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
@@ -60,6 +66,7 @@
 | [浏览器实时海岸海浪模拟](https://x.com/gruberbuilds/status/2132587621213786334) | — | — | [@gruberbuilds](https://x.com/gruberbuilds) | — |
 | [果冻超跑撞墙与小熊软糖物理模拟](https://x.com/0xRhinoX/status/2135465712537997500) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135465712537997500) |
 | [折射视觉效果实验](https://x.com/super_bonochin/status/2131637757596578134) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
+| [简单物理模拟](https://x.com/AmirMushich/status/2136556567994458260) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [可形变软体水果物理模拟](https://x.com/mansfieldrv6/status/2131684293877313854) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [实时尼龙布料形变模拟](https://x.com/0xGoldTooth/status/2134628140555104384) | — | — | [@0xGoldTooth](https://x.com/0xGoldTooth) | — |
 | [交互式湿墨水动态绘画模拟](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
@@ -67,5 +74,6 @@
 | [Three.js 声控裂纹与碎裂雕像](https://x.com/YildizDikme/status/2131815048704057476) | — | — | [@YildizDikme](https://x.com/YildizDikme) | — |
 | [物理建模吉他、贝斯与鼓组](https://x.com/fuoeba/status/2135744853694918958) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [海浪与浅水光影模拟](https://x.com/georgevibing/status/2134558741496242552) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
+| [随小提琴协奏曲音高飞舞的蝴蝶物理模拟](https://x.com/HomeiMiyashita/status/2136857799279985041) | — | — | [@HomeiMiyashita](https://x.com/HomeiMiyashita) | — |
 | [网球击球球拍弦受力物理模拟](https://x.com/axultan/status/2131517420846424520) | — | — | [@axultan](https://x.com/axultan) | — |
 | [折叠与揉皱卫生纸受力物理模拟](https://x.com/0xTimQ/status/2135402400685170737) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |

@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 201 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 205 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [舞蹈视频实时姿态追踪与骨骼叠加程序](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
 | [通过 MCP 在 DaVinci 中剪辑视频](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
 | [带音效剪辑的短视频作品](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
+| [波风水门对战佐助片段剪辑](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
 | [实拍画面的传统 VFX 特效合成](https://x.com/BenJ_2051/status/2132132541750727099) | — | — | [@BenJ_2051](https://x.com/BenJ_2051) | — |
 | [关于沙特阿拉伯的视频](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
 | [草地系统地平线剔除调试视频](https://x.com/Bk23544/status/2132438735132484026) | — | — | [@Bk23544](https://x.com/Bk23544) | — |
@@ -108,6 +109,7 @@
 | [带发光特效的打斗场景视频剪辑](https://x.com/MasculineM7/status/2132409236630184015) | — | — | [@MasculineM7](https://x.com/MasculineM7) | — |
 | [NFL 经典比赛战术分析与剪辑视频](https://x.com/eeshankulk/status/2132342445912604913) | — | — | [@eeshankulk](https://x.com/eeshankulk) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132342445912604913) |
 | [骑士施法 CapCut 剪辑视频](https://x.com/SaraAiworld/status/2131970310450876505) | — | — | [@SaraAiworld](https://x.com/SaraAiworld) | — |
+| [逆放音效歌曲音乐视频](https://x.com/Hizuru_Saito/status/2136386493081948451) | — | Claude | [@Hizuru_Saito](https://x.com/Hizuru_Saito) | — |
 | [用 CapCut 快速剪辑视频](https://x.com/ai_ai_ailover/status/2132388901491012065) | — | — | [@ai_ai_ailover](https://x.com/ai_ai_ailover) | — |
 | [吉他演奏 AR 音符可视化与超级赛亚人特效](https://x.com/bilawalsidhu/status/2131780826962731116) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [牙周再生外科科普解说视频](https://x.com/DentalAkimoto/status/2131590062173540512) | — | — | [@DentalAkimoto](https://x.com/DentalAkimoto) | — |
@@ -133,6 +135,7 @@
 | [附带工程文件的剪辑短片](https://x.com/nanyuan0412/status/2132059770861588929) | — | — | [@nanyuan0412](https://x.com/nanyuan0412) | — |
 | [音游手元视频高能剪辑](https://x.com/Ya8328/status/2131526707152928920) | — | — | [@Ya8328](https://x.com/Ya8328) | — |
 | [带音效与混音的赛博奇幻视频剪辑](https://x.com/PocketScreenAI/status/2134481935468757138) | — | — | [@PocketScreenAI](https://x.com/PocketScreenAI) | — |
+| [通过 MCP 在 Premiere Pro 中剪辑视频](https://x.com/The_Alex/status/2136657695772185018) | — | — | [@The_Alex](https://x.com/The_Alex) | — |
 | [连续转场效果的档案视频剪辑](https://x.com/timourxyz/status/2131535063884218515) | — | — | [@timourxyz](https://x.com/timourxyz) | — |
 | [基于创作者素材剪辑的 MV](https://x.com/otosa_vt/status/2131655955259757005) | — | — | [@otosa_vt](https://x.com/otosa_vt) | — |
 | [连接多视角的穿梭视频剪辑](https://x.com/maddieworks/status/2132124194104099232) | — | — | [@maddieworks](https://x.com/maddieworks) | — |
@@ -163,6 +166,7 @@
 | [五年网球比赛录像同步对比](https://x.com/ricefield/status/2133453009191358492) | — | — | [@ricefield](https://x.com/ricefield) | — |
 | [替换自拍视频中的台词与配音](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [通过 Premiere Pro MCP 实现自动视频剪辑](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
+| [基于粗剪的音乐视频剪辑](https://x.com/MiraMusic_AI/status/2136751303359701451) | — | Claude | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | — |
 | [FalleN 五大精彩操作集锦](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
 | [视频音频错误修正对比](https://x.com/aigeboku/status/2131554277118370124) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [带口型同步的偶像风歌曲 MV](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |

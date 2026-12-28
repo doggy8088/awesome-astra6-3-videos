@@ -1,6 +1,6 @@
 # Physics & materials
 
-65 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+73 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [Browser boat ride with real-time ocean wake](https://x.com/shmopixbzn/status/2132968379543920678) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | — |
 | [Interactive watermelon, rough vs refined prompt](https://x.com/semichenkko/status/2133333223279362356) | — | — | [@semichenkko](https://x.com/semichenkko) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133333223279362356) |
 | [Urinal anti-splash fluid simulation](https://x.com/superalesha/status/2134437897235534285) | — | — | [@superalesha](https://x.com/superalesha) | — |
+| [Home Alone Marv trap injury forensic simulation](https://x.com/0xTimQ/status/2136619101791613065) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |
 | [Elevator flatulence fluid dynamics simulation](https://x.com/0xEronn/status/2134475827391689155) | — | — | [@0xEronn](https://x.com/0xEronn) | — |
 | [Coffee spill simulation across mug widths](https://x.com/RDX_arXS/status/2134383453239914805) | — | — | [@RDX_arXS](https://x.com/RDX_arXS) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134383453239914805) |
 | [Custom game engine generating fluid VFX](https://x.com/yugen_matuni/status/2132015660586967538) | — | — | [@yugen_matuni](https://x.com/yugen_matuni) | — |
@@ -37,13 +38,17 @@
 | [3D fluid dynamics simulation of washing a spoon](https://x.com/UniverseIce/status/2134649479932584428) | — | — | [@UniverseIce](https://x.com/UniverseIce) | — |
 | [Physical modelling of 15 instruments](https://x.com/mgeorgi/status/2133249192948601221) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [Interactive rigged anime character with spring physics](https://x.com/Lumitri_x/status/2133611013530435664) | — | — | [@Lumitri_x](https://x.com/Lumitri_x) | — |
+| [Real-time cloth simulation](https://x.com/DLKFZWilliam2/status/2136622937528823947) | — | — | [@DLKFZWilliam2](https://x.com/DLKFZWilliam2) | — |
 | [Physics-based interactive cello simulation](https://x.com/doodlestein/status/2133925414728876211) | — | — | [@doodlestein](https://x.com/doodlestein) | — |
 | [Shredded paper pieces reassembling on table](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
 | [Volcanic eruption physics simulation](https://x.com/gaoyy9/status/2135186008883048778) | — | Claude | [@gaoyy9](https://x.com/gaoyy9) | — |
+| [Oil simulation on 3D foot rig](https://x.com/MENGYIZHANG10/status/2136340144638824503) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Egg frying heat transfer simulation](https://x.com/Walrus_systems/status/2134740543208935645) | — | — | [@Walrus_systems](https://x.com/Walrus_systems) | — |
 | [Wave simulation in C++ and Metal](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) | — | — | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse) | — |
 | [Breaking a vase and repairing it with gold](https://x.com/aryanshipsstuff/status/2135152005090050340) | — | Claude | [@aryanshipsstuff](https://x.com/aryanshipsstuff) | — |
+| [Arctic wolf fur simulation](https://x.com/AravSrinivas/status/2136510272278008137) | — | Claude | [@AravSrinivas](https://x.com/AravSrinivas) | — |
 | [In-browser material simulator and animation](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
+| [4K coastal wave 3D fluid physics simulation](https://x.com/tuzuminami/status/2136673791803543788) | — | Claude | [@tuzuminami](https://x.com/tuzuminami) | — |
 | [Barefoot and heels toe pad contact simulation](https://x.com/MENGYIZHANG10/status/2134704629997019265) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Glass pool water simulation](https://x.com/MrTacticalX/status/2133990462293766401) | — | Gemini | [@MrTacticalX](https://x.com/MrTacticalX) | — |
 | [Deformable 3D soft-body physics in pure code](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
@@ -53,6 +58,7 @@
 | [Bach music physical resonance simulation](https://x.com/mgeorgi/status/2131865585998876725) | — | — | [@mgeorgi](https://x.com/mgeorgi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131865585998876725) |
 | [Smashable 3D world with sledgehammer](https://x.com/Lumen59408892/status/2132960170858910042) | — | — | [@Lumen59408892](https://x.com/Lumen59408892) | — |
 | [3D deformation test](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
+| [Interactive melting ice pop and foot study](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |
 | [Physically modelled piano built from scratch](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [Ketchup bottle redesign and splash simulation](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
@@ -60,6 +66,7 @@
 | [Real-time shoreline ocean waves simulation](https://x.com/gruberbuilds/status/2132587621213786334) | — | — | [@gruberbuilds](https://x.com/gruberbuilds) | — |
 | [Jelly supercar crash with gummy bear](https://x.com/0xRhinoX/status/2135465712537997500) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135465712537997500) |
 | [Refraction visual experiment](https://x.com/super_bonochin/status/2131637757596578134) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
+| [Simple physics simulation](https://x.com/AmirMushich/status/2136556567994458260) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Deformable soft-body fruit physics](https://x.com/mansfieldrv6/status/2131684293877313854) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [Real-time nylon fabric deformation simulation](https://x.com/0xGoldTooth/status/2134628140555104384) | — | — | [@0xGoldTooth](https://x.com/0xGoldTooth) | — |
 | [Interactive wet-ink living painting simulation](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
@@ -67,5 +74,6 @@
 | [Sound-reactive cracking statue in Three.js](https://x.com/YildizDikme/status/2131815048704057476) | — | — | [@YildizDikme](https://x.com/YildizDikme) | — |
 | [Physically modeled guitar, bass, and drums](https://x.com/fuoeba/status/2135744853694918958) | — | — | [@fuoeba](https://x.com/fuoeba) | — |
 | [Ocean wave and shallow water light simulation](https://x.com/georgevibing/status/2134558741496242552) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
+| [Butterfly flight physics synced to violin concerto](https://x.com/HomeiMiyashita/status/2136857799279985041) | — | — | [@HomeiMiyashita](https://x.com/HomeiMiyashita) | — |
 | [Tennis shot string load physics](https://x.com/axultan/status/2131517420846424520) | — | — | [@axultan](https://x.com/axultan) | — |
 | [Folded vs scrunched toilet paper simulation](https://x.com/0xTimQ/status/2135402400685170737) | — | — | [@0xTimQ](https://x.com/0xTimQ) | — |

@@ -1,12 +1,13 @@
 # 游戏
 
-共 548 个作品，其中 74 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 591 个作品，其中 78 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [破坏模拟游戏](https://x.com/mattshumer_/status/2131474253505573013) | — | — | [@mattshumer_](https://x.com/mattshumer_) | — |
 | [浏览器高山单板滑雪游戏](https://x.com/Leo_Elory/status/2134018037150023849) | — | — | [@Leo_Elory](https://x.com/Leo_Elory) | — |
 | [蜘蛛侠：平行宇宙风格荡蛛丝游戏](https://x.com/earthtojake/status/2131870709098107222) | — | — | [@earthtojake](https://x.com/earthtojake) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131870709098107222) |
+| [单文件 3D 超级马里奥游戏](https://x.com/chetaslua/status/2136831453707305115) | — | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [GTA 风格沼泽汽船与鳄鱼游戏](https://x.com/N1njaCodex/status/2133246066917347497) | — | — | [@N1njaCodex](https://x.com/N1njaCodex) | — |
 | [《复仇者联盟 4》Dota 俯视版](https://x.com/coolish/status/2131806258634305973) | — | — | [@coolish](https://x.com/coolish) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131806258634305973) |
 | [单文件 3D 浏览器游戏](https://x.com/TokenGremlin/status/2131553197080576035) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131553197080576035) |
@@ -46,7 +47,9 @@
 | [以土耳其为背景的僵尸游戏](https://x.com/furk_ai/status/2132292849555128556) | — | — | [@furk_ai](https://x.com/furk_ai) | — |
 | [单文件 HTML 中的可玩 3D 世界](https://x.com/melmetalmcat/status/2132882416540983469) | — | — | [@melmetalmcat](https://x.com/melmetalmcat) | — |
 | [城市速降自行车骑行游戏](https://x.com/Split82/status/2133258388536701074) | — | — | [@Split82](https://x.com/Split82) | — |
+| [2000 年代波兰中学多人游戏](https://x.com/iamwojtekgola/status/2136791492366565410) | — | — | [@iamwojtekgola](https://x.com/iamwojtekgola) | — |
 | [基于参考图的地铁第一人称射击游戏](https://x.com/bijanbowen/status/2131609575136890897) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
+| [浏览器第一人称 5v5 彩弹射击游戏](https://x.com/jankrom123/status/2136607035428839619) | — | — | [@jankrom123](https://x.com/jankrom123) | — |
 | [带法术特效的等距视角动作 RPG](https://x.com/MengTo/status/2134258391199690925) | — | — | [@MengTo](https://x.com/MengTo) | — |
 | [游戏《血月：未见之新月》](https://x.com/ProjectTajdid/status/2132905725533773829) | — | — | [@ProjectTajdid](https://x.com/ProjectTajdid) | — |
 | [赛博朋克足球游戏《Striker 2039》](https://x.com/javpixel_art/status/2134783375567180042) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
@@ -60,6 +63,7 @@
 | [3D 动作角色扮演游戏演示](https://x.com/georgevibing/status/2132211961823682985) | — | — | [@georgevibing](https://x.com/georgevibing) | — |
 | [两小时内用免费素材打造的 3D 游戏](https://x.com/condzxyz/status/2131833608134688924) | — | — | [@condzxyz](https://x.com/condzxyz) | — |
 | [法国大革命第一人称潜行游戏](https://x.com/chazm_ball/status/2134099668636160373) | — | — | [@chazm_ball](https://x.com/chazm_ball) | — |
+| [写实画风多人飞行战斗网页游戏](https://x.com/levelsio/status/2136749025026326593) | — | — | [@levelsio](https://x.com/levelsio) | — |
 | [非传统第一人称射击游戏原型](https://x.com/chongdashu/status/2132032608813093243) | — | — | [@chongdashu](https://x.com/chongdashu) | — |
 | [Unity 版宝可梦黑重制](https://x.com/JasonTurco/status/2135537002263003246) | — | — | [@JasonTurco](https://x.com/JasonTurco) | — |
 | [Aftershock 游轮地图 Capsize](https://x.com/mattshumer_/status/2131579748094501333) | — | — | [@mattshumer_](https://x.com/mattshumer_) | — |
@@ -70,6 +74,7 @@
 | [4K 120 FPS Mac 游戏](https://x.com/keegabit/status/2131476754468397559) | — | — | [@keegabit](https://x.com/keegabit) | — |
 | [浏览器游戏视觉特效实验](https://x.com/MohammedAshraf/status/2132580143944319407) | — | — | [@MohammedAshraf](https://x.com/MohammedAshraf) | — |
 | [口袋四分卫美式橄榄球游戏](https://x.com/alexbbritton22/status/2131802898938102259) | — | — | [@alexbbritton22](https://x.com/alexbbritton22) | — |
+| [土耳其国防工业主题游戏 GÖKVATAN](https://x.com/maymunakli/status/2136900677641154699) | — | Claude | [@maymunakli](https://x.com/maymunakli) | — |
 | [GTA 风格 Three.js 游戏](https://x.com/kimmonismus/status/2131522912675156443) | — | — | [@kimmonismus](https://x.com/kimmonismus) | — |
 | [根据视频还原的可玩游戏](https://x.com/badxstudio/status/2133676580643979528) | — | — | [@badxstudio](https://x.com/badxstudio) | — |
 | [化身老鹰飞越特诺奇提特兰的浏览器游戏](https://x.com/eminimnim/status/2132952592451829777) | — | — | [@eminimnim](https://x.com/eminimnim) | — |
@@ -80,6 +85,7 @@
 | [Tree Toppers 树顶游戏](https://x.com/JoshDaws/status/2131888120065069135) | — | — | [@JoshDaws](https://x.com/JoshDaws) | — |
 | [我的世界克隆版游戏](https://x.com/Angaisb_/status/2131488533055463558) | — | — | [@Angaisb_](https://x.com/Angaisb_) | — |
 | [用 Roblox Studio 搭建的展示场景](https://x.com/rplzrplz/status/2131561585781174766) | — | — | [@rplzrplz](https://x.com/rplzrplz) | — |
+| [宝可梦竞速同人游戏原型](https://x.com/ShiewichAI/status/2136877906035138769) | — | — | [@ShiewichAI](https://x.com/ShiewichAI) | — |
 | [使用 ElevenCreative MCP 构建的游戏](https://x.com/ElevenCreative/status/2132506305940320767) | — | — | [@ElevenCreative](https://x.com/ElevenCreative) | — |
 | [可在浏览器游玩的虚拟发泄屋](https://x.com/Linus_K_AI/status/2134047048433365369) | — | — | [@Linus_K_AI](https://x.com/Linus_K_AI) | — |
 | [第一人称都市开放世界动作游戏](https://x.com/neoldu/status/2131564694372569403) | — | — | [@neoldu](https://x.com/neoldu) | — |
@@ -96,18 +102,22 @@
 | [可向左卷轴的 FC 超级马里奥改版](https://x.com/Hanchstar/status/2134433736368550005) | — | — | [@Hanchstar](https://x.com/Hanchstar) | — |
 | [第一人称零重力太空打捞游戏片段](https://x.com/Alex_Vainshtein/status/2134643403908432040) | — | Claude | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) | — |
 | [沙漠废土车队游戏](https://x.com/kodavid/status/2131500124484653397) | — | — | [@kodavid](https://x.com/kodavid) | — |
+| [赛车游戏画面升级效果对比](https://x.com/maxt3chno/status/2136824768326209884) | — | Gemini | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [《跑酷枪战》滑动手势游戏](https://x.com/Andrew_Blumson/status/2132526936601551122) | — | — | [@Andrew_Blumson](https://x.com/Andrew_Blumson) | — |
 | [摩托车竞速游戏](https://x.com/creative_wotaku/status/2131582370704920803) | — | — | [@creative_wotaku](https://x.com/creative_wotaku) | — |
+| [开放世界曼哈顿出租车游戏](https://x.com/BlendiByl/status/2136870345030377703) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [八方旅人风 HD2D 像素 RPG 游戏](https://x.com/Re7_AI/status/2133880088823497137) | — | — | [@Re7_AI](https://x.com/Re7_AI) | — |
 | [《Driver》游戏训练关重制版](https://x.com/m5aoi/status/2131827936475197532) | — | — | [@m5aoi](https://x.com/m5aoi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131827936475197532) |
 | [含破坏效果的多人赛博朋克城市游戏](https://x.com/Grummz/status/2132241246118871444) | — | — | [@Grummz](https://x.com/Grummz) | — |
 | [Three.js夜间风暴渔船入港场景](https://x.com/prasenx/status/2131815679796052441) | — | Claude | [@prasenx](https://x.com/prasenx) | — |
 | [1956 年匈牙利革命主题游戏](https://x.com/bella_artur/status/2131719671632306414) | — | — | [@bella_artur](https://x.com/bella_artur) | — |
+| [基于桌面实景的战术射击游戏关卡](https://x.com/AmirMushich/status/2136932909579923839) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [类暗黑破坏神随机地下城游戏](https://x.com/MengTo/status/2134596906563280927) | — | — | [@MengTo](https://x.com/MengTo) | — |
 | [巴黎街头第一人称射击游戏](https://x.com/skunzu/status/2135103248163905846) | — | — | [@skunzu](https://x.com/skunzu) | — |
 | [可玩迷你游戏原型](https://x.com/Yeq6X/status/2133815212247798193) | — | — | [@Yeq6X](https://x.com/Yeq6X) | — |
 | [多人巨人破坏竞技场游戏](https://x.com/gtsplayground/status/2131813319468302489) | — | — | [@gtsplayground](https://x.com/gtsplayground) | — |
 | [可玩版 GTA 瓜纳托斯游戏原型](https://x.com/elcerebrohabla/status/2135501566769553737) | — | Claude | [@elcerebrohabla](https://x.com/elcerebrohabla) | — |
+| [西藏无人区越野驾驶网页游戏](https://x.com/BlockInsight214/status/2136658859448234196) | — | — | [@BlockInsight214](https://x.com/BlockInsight214) | — |
 | [用动捕视频引导自制游戏角色动画](https://x.com/kevinwhinnery/status/2132224135921054016) | — | — | [@kevinwhinnery](https://x.com/kevinwhinnery) | — |
 | [AERIE 网页飞行游戏](https://x.com/gokayfem/status/2131547838370754610) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
 | [带有定制音乐和语音的 AI 游戏](https://x.com/AIwithJessica/status/2132645431012454799) | — | — | [@AIwithJessica](https://x.com/AIwithJessica) | — |
@@ -120,6 +130,7 @@
 | [两款 AI 模型的国际象棋对局失误对比](https://x.com/kamkmgamer/status/2132149332870930449) | — | Gemini | [@kamkmgamer](https://x.com/kamkmgamer) | — |
 | [城堡拉文洛夫 3D 网页游戏实现](https://x.com/hakimieiqbal/status/2133172289684254883) | — | — | [@hakimieiqbal](https://x.com/hakimieiqbal) | — |
 | [糖果风格 3D 赛车游戏](https://x.com/akokoi1/status/2131606697664000172) | — | Gemini | [@akokoi1](https://x.com/akokoi1) | — |
+| [班加罗尔丝绸板路口交通游戏](https://x.com/AdityaUmale17/status/2136492625138233522) | — | Claude | [@AdityaUmale17](https://x.com/AdityaUmale17) | — |
 | [幻想花园世界 3D 游戏](https://x.com/EMPTYgamefoo/status/2131601376056934424) | — | — | [@EMPTYgamefoo](https://x.com/EMPTYgamefoo) | — |
 | [Windows XP 上的 GTA 6 DirectX 9.0c 渲染器](https://x.com/morbianai/status/2131815692152316118) | — | — | [@morbianai](https://x.com/morbianai) | — |
 | [Rust 开发的 VR 废料场机甲模拟](https://x.com/pushmatrix/status/2135738917823668269) | — | — | [@pushmatrix](https://x.com/pushmatrix) | — |
@@ -131,15 +142,18 @@
 | [受《哈尔的移动城堡》启发的可玩游戏](https://x.com/BlendiByl/status/2131625330167402954) | — | Claude | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [波兰老城躲避野猪游戏](https://x.com/UsefulFactory/status/2132863648255070409) | — | — | [@UsefulFactory](https://x.com/UsefulFactory) | — |
 | [机战风格战略游戏](https://x.com/ko_to_ba_no_aya/status/2133189510657908961) | — | — | [@ko_to_ba_no_aya](https://x.com/ko_to_ba_no_aya) | — |
+| [雅加达通勤列车网页恐怖游戏](https://x.com/AlleyBo55/status/2136683494806065374) | — | Claude | [@AlleyBo55](https://x.com/AlleyBo55) | — |
 | [浏览器可玩龙族游戏](https://x.com/Leo_Elory/status/2133653990613143603) | — | — | [@Leo_Elory](https://x.com/Leo_Elory) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133653990613143603) |
 | [《海底两万里》3D 网页游戏](https://x.com/rionaifantasy/status/2133578382357168607) | — | Claude, Gemini | [@rionaifantasy](https://x.com/rionaifantasy) | — |
 | [四个 AI 对战 TNT Run 游戏](https://x.com/noclipepe/status/2132097936095908077) | — | Claude, Gemini, Qwen | [@noclipepe](https://x.com/noclipepe) | — |
+| [写实赛马骑师游戏](https://x.com/YZKeibaData/status/2136640558877819375) | Max | — | [@YZKeibaData](https://x.com/YZKeibaData) | — |
 | [受火爆狂飙启发的浏览器赛车游戏](https://x.com/OdinLovis/status/2132738320530919862) | — | — | [@OdinLovis](https://x.com/OdinLovis) | — |
 | [浏览器开放世界奇幻角色扮演游戏](https://x.com/TokenGremlin/status/2133285790893633568) | — | — | [@TokenGremlin](https://x.com/TokenGremlin) | — |
 | [可游玩的 1675 年拉合尔 3D 世界](https://x.com/hammadtariq/status/2132147300189479216) | — | — | [@hammadtariq](https://x.com/hammadtariq) | — |
 | [风格化 3D 山村冒险游戏](https://x.com/Emmma___0/status/2132737339395121601) | — | — | [@Emmma___0](https://x.com/Emmma___0) | — |
 | [自主开发 30 小时的游戏作品](https://x.com/AlexFinn/status/2132411716168302695) | — | — | [@AlexFinn](https://x.com/AlexFinn) | — |
 | [薄冰 50 人大逃杀游戏](https://x.com/ChrisGPT/status/2132012562812109037) | — | — | [@ChrisGPT](https://x.com/ChrisGPT) | — |
+| [僵尸街机游戏](https://x.com/Dimillian/status/2136350266886619543) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [疯狂的麦克斯风格赛车游戏](https://x.com/Leo_Elory/status/2133345513713832013) | — | — | [@Leo_Elory](https://x.com/Leo_Elory) | — |
 | [方程式赛车网页游戏](https://x.com/FormulaTurkiye/status/2133126949187060053) | — | — | [@FormulaTurkiye](https://x.com/FormulaTurkiye) | — |
 | [同时开发两款手机游戏](https://x.com/alexcooldev/status/2132230662820450567) | — | — | [@alexcooldev](https://x.com/alexcooldev) | — |
@@ -166,6 +180,7 @@
 | [蚂蚁即时战略游戏](https://x.com/marclou/status/2135749266563830231) | — | — | [@marclou](https://x.com/marclou) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135749266563830231) |
 | [多人网页翼装飞行竞速游戏](https://x.com/MohammedAshraf/status/2135321933411766522) | — | Claude | [@MohammedAshraf](https://x.com/MohammedAshraf) | — |
 | [Stormbreak Cove 海岸三杆洞高尔夫](https://x.com/johnfurr538500/status/2131501203842371800) | — | — | [@johnfurr538500](https://x.com/johnfurr538500) | — |
+| [多人在线空战网页游戏](https://x.com/RayFernando1337/status/2136616607900434729) | — | Claude | [@RayFernando1337](https://x.com/RayFernando1337) | — |
 | [Three.js 第一人称跑酷游戏演示](https://x.com/DannyLimanseta/status/2132134233363873956) | — | — | [@DannyLimanseta](https://x.com/DannyLimanseta) | — |
 | [浏览器 3D 西班牙对阿根廷足球游戏](https://x.com/mindblown_ai/status/2133954944185385054) | — | — | [@mindblown_ai](https://x.com/mindblown_ai) | — |
 | [公寓地面清洁覆盖小游戏](https://x.com/boowazo/status/2133249683963150425) | — | — | [@boowazo](https://x.com/boowazo) | — |
@@ -183,6 +198,7 @@
 | [击落空中巨鲸要塞的 3D 飞行射击游戏](https://x.com/akakuma0219/status/2134455508002316554) | — | — | [@akakuma0219](https://x.com/akakuma0219) | — |
 | [类 Panekit 拼装游戏及实机剪辑视频](https://x.com/reotan2002/status/2134913630382719219) | — | — | [@reotan2002](https://x.com/reotan2002) | — |
 | [浏览器驾驶游戏](https://x.com/LexnLin/status/2132279413462974506) | — | — | [@LexnLin](https://x.com/LexnLin) | — |
+| [单 HTML 文件实现的 3D 超级马里奥游戏](https://x.com/TheOVERIMAGINE/status/2136900099687215177) | — | — | [@TheOVERIMAGINE](https://x.com/TheOVERIMAGINE) | — |
 | [复古街机射击游戏](https://x.com/kolife01/status/2135684342278221892) | — | — | [@kolife01](https://x.com/kolife01) | — |
 | [折叠纸质地图改变城市的解谜游戏](https://x.com/superalesha/status/2132696899031543844) | — | — | [@superalesha](https://x.com/superalesha) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132696899031543844) |
 | [搭配 Suno 音乐的 C++视觉向小游戏](https://x.com/guruten2012/status/2132059586408673415) | — | — | [@guruten2012](https://x.com/guruten2012) | — |
@@ -192,6 +208,7 @@
 | [可进入店铺的东京开放世界游戏](https://x.com/AiQLee/status/2133073415615725680) | — | — | [@AiQLee](https://x.com/AiQLee) | — |
 | [Swingverse 中的 1:1 曼哈顿地图](https://x.com/earthtojake/status/2132641339997311351) | — | — | [@earthtojake](https://x.com/earthtojake) | — |
 | [在游戏中还原 1753 座真实过山车](https://x.com/EarthModded/status/2134334937851404376) | — | — | [@EarthModded](https://x.com/EarthModded) | — |
+| [浏览器中可探索的 3D 科尔多瓦城市](https://x.com/rafagandiab2b/status/2136594465167188156) | — | Claude | [@rafagandiab2b](https://x.com/rafagandiab2b) | — |
 | [讽刺养老金主题网页游戏](https://x.com/vinceflibustier/status/2132208081438163182) | — | — | [@vinceflibustier](https://x.com/vinceflibustier) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132208081438163182) |
 | [含潜行、黑客与近战的射击游戏原型](https://x.com/Suvitruf/status/2132917092118659363) | — | — | [@Suvitruf](https://x.com/Suvitruf) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132917092118659363) |
 | [用 Unity 重制的宝可梦黑版城镇](https://x.com/JasonTurco/status/2133012182795227148) | high | Gemini | [@JasonTurco](https://x.com/JasonTurco) | — |
@@ -224,6 +241,7 @@
 | [速降滑板竞速网页游戏](https://x.com/gognaa/status/2134699413385961552) | — | — | [@gognaa](https://x.com/gognaa) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134699413385961552) |
 | [3D 第一人称射击游戏](https://x.com/bijanbowen/status/2131933827689763219) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
 | [旧金山金融区游戏地图](https://x.com/TahsinAmio/status/2134809656220668353) | — | — | [@TahsinAmio](https://x.com/TahsinAmio) | — |
+| [单文件 HTML 版超级马里奥游戏](https://x.com/nikosolenne/status/2136994501717643547) | — | — | [@nikosolenne](https://x.com/nikosolenne) | — |
 | [单文件网页 3D 世界游戏](https://x.com/kekei3_/status/2131823609488249050) | — | — | [@kekei3_](https://x.com/kekei3_) | — |
 | [进击的巨人 iPad 游戏](https://x.com/hakmgpt/status/2131517044461838740) | — | — | [@hakmgpt](https://x.com/hakmgpt) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131517044461838740) |
 | [川西环线自驾游戏](https://x.com/Super_Nius/status/2133113293174923656) | Max | — | [@Super_Nius](https://x.com/Super_Nius) | — |
@@ -245,6 +263,7 @@
 | [从零构建的 3D 塔防游戏](https://x.com/alexcooldev/status/2131840938893087001) | — | — | [@alexcooldev](https://x.com/alexcooldev) | — |
 | [纯 Three.js 打造的索尼克风格 3D 跑酷游戏](https://x.com/maxt3chno/status/2135334749938086208) | — | Claude | [@maxt3chno](https://x.com/maxt3chno) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135334749938086208) |
 | [八小时项目构建展示](https://x.com/xTrinks/status/2134248486208155840) | — | — | [@xTrinks](https://x.com/xTrinks) | — |
+| [恶魔城游戏音效优化](https://x.com/Saccc_c/status/2136408910441394536) | — | — | [@Saccc_c](https://x.com/Saccc_c) | — |
 | [Octoslop Traveler 小游戏](https://x.com/afterthewinddev/status/2132636724924715187) | — | — | [@afterthewinddev](https://x.com/afterthewinddev) | — |
 | [可玩网页游戏《Storm Passage》](https://x.com/0xGoldTooth/status/2132183321002029304) | — | — | [@0xGoldTooth](https://x.com/0xGoldTooth) | — |
 | [90 年代重金属风格浏览器赛车游戏](https://x.com/javpixel_art/status/2132507591414554981) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
@@ -257,6 +276,7 @@
 | [浏览器实时飞龙飞行原型](https://x.com/MohammedAshraf/status/2134955196795253242) | — | — | [@MohammedAshraf](https://x.com/MohammedAshraf) | — |
 | [游戏原型试玩演示](https://x.com/oguzsai/status/2131534827887477135) | — | — | [@oguzsai](https://x.com/oguzsai) | — |
 | [开放世界生物捕捉角色扮演游戏](https://x.com/wilhelmsenchris/status/2133188028822868109) | — | — | [@wilhelmsenchris](https://x.com/wilhelmsenchris) | — |
+| [网页版利马开放世界动作游戏](https://x.com/adam_rosler/status/2136941826288574517) | — | Claude, Gemini | [@adam_rosler](https://x.com/adam_rosler) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136941826288574517) |
 | [18 分钟制作的 604KB 小游戏](https://x.com/0xTanlang/status/2131690583085527332) | — | — | [@0xTanlang](https://x.com/0xTanlang) | — |
 | [开放世界铁人三项游戏](https://x.com/gaborpribek/status/2135041006491910322) | — | — | [@gaborpribek](https://x.com/gaborpribek) | — |
 | [Unity 游戏画面品质升级](https://x.com/HIYAIxsst/status/2133289767366476076) | — | — | [@HIYAIxsst](https://x.com/HIYAIxsst) | — |
@@ -293,6 +313,7 @@
 | [3D 网页卡丁车竞速游戏](https://x.com/Roman88XXX/status/2133500358836019324) | — | — | [@Roman88XXX](https://x.com/Roman88XXX) | — |
 | [开放世界赛车游戏](https://x.com/RivMist/status/2136172338291093705) | — | — | [@RivMist](https://x.com/RivMist) | — |
 | [可交互抽卡演出动画](https://x.com/gigabit_million/status/2131601732006486331) | — | — | [@gigabit_million](https://x.com/gigabit_million) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131601732006486331) |
+| [美少女空战飞行游戏](https://x.com/CUZ_GGO/status/2136797231659532638) | — | — | [@CUZ_GGO](https://x.com/CUZ_GGO) | — |
 | [手绘素描风格游戏](https://x.com/CreatedByJannn/status/2133960289070539023) | — | — | [@CreatedByJannn](https://x.com/CreatedByJannn) | — |
 | [以首尔弘大街头为背景的类 GTA 游戏](https://x.com/stellargent_lab/status/2132157058086850752) | — | — | [@stellargent_lab](https://x.com/stellargent_lab) | — |
 | [支持召唤机甲的 FPS 游戏](https://x.com/FiniYang/status/2134981386247532867) | — | — | [@FiniYang](https://x.com/FiniYang) | — |
@@ -324,6 +345,7 @@
 | [浏览器版《SSX Tricky》游戏复刻](https://x.com/sirlifehacker/status/2132164049672757512) | — | — | [@sirlifehacker](https://x.com/sirlifehacker) | — |
 | [雪夜城市保时捷 911 的 3D 驾驶模拟器](https://x.com/N1njaCodex/status/2134357914374565920) | — | — | [@N1njaCodex](https://x.com/N1njaCodex) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134357914374565920) |
 | [赛博朋克 3D 游戏原型](https://x.com/everestchris6/status/2132171177208709458) | — | — | [@everestchris6](https://x.com/everestchris6) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132171177208709458) |
+| [宫崎骏画风海滨滑板网页游戏](https://x.com/MarkBaii/status/2136839999320670540) | — | — | [@MarkBaii](https://x.com/MarkBaii) | — |
 | [可玩 3D 游戏演示](https://x.com/flavioAd/status/2131467180415881722) | — | Claude | [@flavioAd](https://x.com/flavioAd) | — |
 | [冲绳国际通饮酒格斗游戏原型](https://x.com/alligator_tama/status/2132512245074845999) | — | — | [@alligator_tama](https://x.com/alligator_tama) | — |
 | [喷气式战机空战游戏](https://x.com/AndrewOnXYZ/status/2131489177648947563) | — | — | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | — |
@@ -346,6 +368,7 @@
 | [可互动的杂乱卧室清理游戏](https://x.com/itssotsot/status/2134659247556153472) | — | — | [@itssotsot](https://x.com/itssotsot) | — |
 | [带滑冰物理效果的冰球游戏概念](https://x.com/kirkception/status/2133399652913557893) | — | — | [@kirkception](https://x.com/kirkception) | — |
 | [水墨武侠 Roguelike 游戏《墨刃》](https://x.com/dynamicwangs/status/2131907466749448477) | — | — | [@dynamicwangs](https://x.com/dynamicwangs) | — |
+| [跳跃骷髅游戏原型](https://x.com/souljazyczu/status/2136811649474375863) | — | — | [@souljazyczu](https://x.com/souljazyczu) | — |
 | [一小时做出的 3A 风格游戏](https://x.com/ViksoChan/status/2132787842980192275) | — | — | [@ViksoChan](https://x.com/ViksoChan) | — |
 | [《史莱姆牧场》风格游戏](https://x.com/Angaisb_/status/2135128812518002805) | — | Claude | [@Angaisb_](https://x.com/Angaisb_) | — |
 | [带载具与 AI 机器人的大逃杀网页游戏](https://x.com/Amirobtw/status/2134304389204435150) | — | — | [@Amirobtw](https://x.com/Amirobtw) | — |
@@ -358,6 +381,7 @@
 | [简易游戏原型](https://x.com/Rocketesla_KR/status/2131544839829463046) | — | — | [@Rocketesla_KR](https://x.com/Rocketesla_KR) | — |
 | [Three.js 复刻 GTA 风格游戏](https://x.com/Morax_Hub/status/2132037411823595559) | — | — | [@Morax_Hub](https://x.com/Morax_Hub) | — |
 | [游戏音效对比与 Audio Studio MCP 优化](https://x.com/SuguruKun_ai/status/2132018761138057512) | — | Claude | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | — |
+| [3D 赛车游戏预览](https://x.com/PatrickJS/status/2136375089352659264) | — | — | [@PatrickJS](https://x.com/PatrickJS) | — |
 | [日月潭开放世界网页游戏](https://x.com/ryolu_/status/2134499713105920390) | — | — | [@ryolu_](https://x.com/ryolu_) | — |
 | [3D 赛车游戏预告片](https://x.com/davidfowl/status/2133116509836960201) | — | — | [@davidfowl](https://x.com/davidfowl) | — |
 | [仿 Ion Strider 经典平台跳跃游戏](https://x.com/DeryaTR_/status/2131516075418567002) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
@@ -370,6 +394,7 @@
 | [多人飞梭竞速游戏](https://x.com/MelihKarakelle/status/2131783967187890384) | — | — | [@MelihKarakelle](https://x.com/MelihKarakelle) | — |
 | [单文件HTML程序化3D开放世界游戏](https://x.com/RezAIT00/status/2132096974149104007) | — | Claude | [@RezAIT00](https://x.com/RezAIT00) | — |
 | [基于浏览器的 3D 网页游戏原型](https://x.com/24palettes/status/2136081532586750151) | — | — | [@24palettes](https://x.com/24palettes) | — |
+| [自研 C++引擎 3D 游戏世界](https://x.com/eigarrido/status/2136676201418678738) | — | Claude | [@eigarrido](https://x.com/eigarrido) | — |
 | [开发中的珀斯城市 3D 开放世界游戏](https://x.com/Belacondev/status/2134593244822659466) | — | — | [@Belacondev](https://x.com/Belacondev) | — |
 | [等距视角 RPG 闪避斧击战斗原型](https://x.com/WagsCap/status/2133484838011482534) | — | — | [@WagsCap](https://x.com/WagsCap) | — |
 | [自定义画面的游戏原型](https://x.com/Yeq6X/status/2133966678304456808) | — | — | [@Yeq6X](https://x.com/Yeq6X) | — |
@@ -377,7 +402,10 @@
 | [升级版仓鼠游戏](https://x.com/Kopa_AIgame/status/2131484188713078818) | — | — | [@Kopa_AIgame](https://x.com/Kopa_AIgame) | — |
 | [恐怖游戏开场动画](https://x.com/dhruvalgolakiya/status/2132906256667144297) | — | Claude | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [浏览器中的《我的世界》复刻](https://x.com/RezAIT00/status/2131483644208496761) | — | — | [@RezAIT00](https://x.com/RezAIT00) | — |
+| [保时捷 911 网页驾驶游戏](https://x.com/bentdoai/status/2136918323225120867) | — | — | [@bentdoai](https://x.com/bentdoai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136918323225120867) |
+| [网页冲浪游戏](https://x.com/arxneo14/status/2136943509068550591) | — | — | [@arxneo14](https://x.com/arxneo14) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136943509068550591) |
 | [未来科幻第三人称射击游戏原型](https://x.com/jl19831113/status/2131717198570016954) | — | — | [@jl19831113](https://x.com/jl19831113) | — |
+| [GTA 风格上海开放世界游戏原型](https://x.com/bkingfilm/status/2136317289595375918) | — | — | [@bkingfilm](https://x.com/bkingfilm) | — |
 | [全面战争游戏原型](https://x.com/DannyLimanseta/status/2131792447772709242) | — | — | [@DannyLimanseta](https://x.com/DannyLimanseta) | — |
 | [钢铁侠 3D 游戏](https://x.com/Mnilax/status/2132578313331941823) | — | — | [@Mnilax](https://x.com/Mnilax) | — |
 | [第一人称网页跑酷竞速游戏](https://x.com/ombrageplays/status/2133922724364124357) | — | Claude | [@ombrageplays](https://x.com/ombrageplays) | — |
@@ -395,6 +423,7 @@
 | [Godspeed 音乐节奏滑行游戏](https://x.com/AIandDesign/status/2132262707709751618) | — | — | [@AIandDesign](https://x.com/AIandDesign) | — |
 | [国风 HD-2D 小镇游戏场景](https://x.com/soloplayer_lee/status/2133383607247090043) | — | — | [@soloplayer_lee](https://x.com/soloplayer_lee) | — |
 | [等距视角战棋 SRPG 演示版](https://x.com/souhiro_meem_ch/status/2132744669335609481) | — | — | [@souhiro_meem_ch](https://x.com/souhiro_meem_ch) | — |
+| [复古俯视角角色扮演游戏](https://x.com/voorloopnul/status/2136954871257403874) | — | — | [@voorloopnul](https://x.com/voorloopnul) | — |
 | [可玩的 3D 飞翔的荷兰人游乐设施](https://x.com/Brianelvio/status/2133118711401783502) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [OVERSLOP 肉鸽第一人称射击游戏](https://x.com/nater02/status/2132513214852456497) | — | — | [@nater02](https://x.com/nater02) | — |
 | [开放世界猫咪模拟游戏](https://x.com/BLCNYY/status/2131511491702518091) | — | — | [@BLCNYY](https://x.com/BLCNYY) | — |
@@ -404,15 +433,19 @@
 | [3A 游戏机制原型](https://x.com/RyanSael/status/2133404000167104769) | — | — | [@RyanSael](https://x.com/RyanSael) | — |
 | [收集飞剑反击 Boss 的网页游戏](https://x.com/EmuOne1/status/2133235123357368693) | — | — | [@EmuOne1](https://x.com/EmuOne1) | — |
 | [多人市区破坏游戏](https://x.com/wilhelmsenchris/status/2131694005788590394) | — | — | [@wilhelmsenchris](https://x.com/wilhelmsenchris) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131694005788590394) |
+| [网页端海军撞船大乱斗游戏](https://x.com/vib3coded/status/2136579445209055630) | — | — | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136579445209055630) |
+| [科技哥特风动作角色扮演游戏](https://x.com/georgevibing/status/2136823652460933265) | — | Claude | [@georgevibing](https://x.com/georgevibing) | — |
 | [风格化战斗游戏原型](https://x.com/JungleSilicon/status/2131641808182727011) | — | — | [@JungleSilicon](https://x.com/JungleSilicon) | — |
 | [从零训练学习玩贪吃蛇的神经网络](https://x.com/bebuu_ai/status/2131626560931410431) | — | Gemini | [@bebuu_ai](https://x.com/bebuu_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131626560931410431) |
 | [用 C 语言从零构建的游戏原型](https://x.com/eddietree/status/2131888361598222686) | — | — | [@eddietree](https://x.com/eddietree) | — |
 | [Cryptbound 3D 游戏原型](https://x.com/_kzr/status/2132026125111230725) | — | — | [@_kzr](https://x.com/_kzr) | — |
 | [纽博格林赛道赛车模拟器](https://x.com/davidiach/status/2132185828801552811) | — | — | [@davidiach](https://x.com/davidiach) | — |
+| [解压点击小游戏](https://x.com/kazegogogo/status/2136994543048528330) | — | — | [@kazegogogo](https://x.com/kazegogogo) | — |
 | [面向儿童的社区商业模拟游戏](https://x.com/itsdavemartin/status/2131731302869336080) | — | — | [@itsdavemartin](https://x.com/itsdavemartin) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131731302869336080) |
 | [浏览器里的地球开放世界游戏](https://x.com/talkaboutdesign/status/2132988563956408321) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | — |
 | [GTA 伊斯坦布尔风格 3D 游戏原型](https://x.com/maymunakli/status/2131890146668691853) | — | — | [@maymunakli](https://x.com/maymunakli) | — |
 | [可切换第一/第三人称的机甲射击模式](https://x.com/kiyoshi_shin/status/2133584862632456519) | — | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
+| [虚幻引擎实时物理游戏](https://x.com/itsnurettin/status/2136772498054406312) | — | — | [@itsnurettin](https://x.com/itsnurettin) | — |
 | [包含数百空岛的多人探索网游](https://x.com/Izkimar/status/2133266698325147948) | — | — | [@Izkimar](https://x.com/Izkimar) | — |
 | [南非电动车赛车游戏 Volt Rush: Pulse](https://x.com/DistinctLee/status/2131724303699730654) | — | — | [@DistinctLee](https://x.com/DistinctLee) | — |
 | [虚幻引擎 5 多人联机我的世界风格游戏](https://x.com/vinicortezart/status/2135753467842998612) | — | Claude | [@vinicortezart](https://x.com/vinicortezart) | — |
@@ -428,6 +461,7 @@
 | [单文件 C++侠盗猎车手风格游戏](https://x.com/bijanbowen/status/2131670723626152097) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
 | [移动时才可见平台的横版跳跃游戏](https://x.com/Akeit0_/status/2131710377281085946) | — | — | [@Akeit0_](https://x.com/Akeit0_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131710377281085946) |
 | [RPG 赛车游戏](https://x.com/DeryaTR_/status/2131878174145528269) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
+| [带细节赛道的拉力赛车游戏](https://x.com/antonioleivag/status/2136536217214742843) | — | — | [@antonioleivag](https://x.com/antonioleivag) | — |
 | [类魂海盗首领自定义攻击动作](https://x.com/Arm4x/status/2133991271727243366) | — | — | [@Arm4x](https://x.com/Arm4x) | — |
 | [翼装飞行游戏雪地地图](https://x.com/jankrom123/status/2135901082672934990) | — | — | [@jankrom123](https://x.com/jankrom123) | — |
 | [快艇爬垂直水墙网页游戏](https://x.com/superalesha/status/2132651330653372839) | — | — | [@superalesha](https://x.com/superalesha) | — |
@@ -446,7 +480,10 @@
 | [可游玩的外星生态系统游戏演示](https://x.com/Alex_Vainshtein/status/2133254424969764956) | — | — | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) | — |
 | [浏览器多人联机田园风光漫游世界](https://x.com/aunnieonchain/status/2133845092217540702) | — | — | [@aunnieonchain](https://x.com/aunnieonchain) | — |
 | [美少女风格空战射击游戏](https://x.com/CUZ_GGO/status/2133505783396700632) | — | — | [@CUZ_GGO](https://x.com/CUZ_GGO) | — |
+| [星际迷航风格 3D 网页科幻游戏](https://x.com/danmastrow/status/2136312713643004330) | — | Claude | [@danmastrow](https://x.com/danmastrow) | — |
+| [开发中的游戏原型](https://x.com/babo_dark/status/2136990497344532601) | — | — | [@babo_dark](https://x.com/babo_dark) | — |
 | [西部复古跑车主题可玩游戏原型](https://x.com/parazar/status/2135400447665983687) | — | — | [@parazar](https://x.com/parazar) | — |
+| [NES 卡丁车竞速技术演示](https://x.com/benjedwards/status/2136844506292985947) | — | — | [@benjedwards](https://x.com/benjedwards) | — |
 | [赛博朋克肉鸽平台跳跃游戏](https://x.com/DeryaTR_/status/2131489960997916872) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [太空探索游戏及 4K 预告片](https://x.com/filipe_almeida/status/2132152302970790317) | — | — | [@filipe_almeida](https://x.com/filipe_almeida) | — |
 | [纯 WebGL2 实现的 3D 像素风像素机甲射击游戏](https://x.com/vib3coded/status/2134009024295117196) | — | — | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134009024295117196) |
@@ -486,11 +523,13 @@
 | [以创作者为主角的恶魔城风格游戏](https://x.com/bamboo_milktub/status/2133082359998349792) | — | — | [@bamboo_milktub](https://x.com/bamboo_milktub) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133082359998349792) |
 | [可叠加的蓝色火焰法术特效](https://x.com/NymkinGame/status/2132871539578290271) | — | Claude | [@NymkinGame](https://x.com/NymkinGame) | — |
 | [原创配乐的剧情向冒险游戏](https://x.com/samaote/status/2132839960680300790) | — | — | [@samaote](https://x.com/samaote) | — |
+| [塞维利亚帝国游戏](https://x.com/jelukas89/status/2136609577093263579) | — | — | [@jelukas89](https://x.com/jelukas89) | — |
 | [加泰罗尼亚老宅恐怖游戏试玩版](https://x.com/senyorfont/status/2132916688987586816) | — | — | [@senyorfont](https://x.com/senyorfont) | — |
 | [后室卡通恐怖网页游戏](https://x.com/kevin_t_ngo/status/2131618841864343621) | — | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [游戏新关卡与 Boss 战](https://x.com/chongdashu/status/2133182455192654180) | — | — | [@chongdashu](https://x.com/chongdashu) | — |
 | [星际穿越 3D 空间站对接网页游戏](https://x.com/looper_in_time/status/2132028190524621077) | — | GPT-6.2 / GPT-6 | [@looper_in_time](https://x.com/looper_in_time) | — |
 | [Godot 中开发中的游戏原型](https://x.com/sino1782013/status/2132775661622501770) | — | — | [@sino1782013](https://x.com/sino1782013) | — |
+| [3D 浏览器游戏重制](https://x.com/Jackson77li/status/2136303203960656261) | — | — | [@Jackson77li](https://x.com/Jackson77li) | — |
 | [无外部素材机甲动作游戏原型](https://x.com/suesanJP/status/2134453799578456326) | — | GPT-6.2 / GPT-6 | [@suesanJP](https://x.com/suesanJP) | — |
 | [霍比特人主题 3D 即时战略游戏](https://x.com/condzxyz/status/2131890806285836466) | — | — | [@condzxyz](https://x.com/condzxyz) | — |
 | [雷霆通道 WebGPU 3D 游戏](https://x.com/chetanankola/status/2136018642311741582) | — | — | [@chetanankola](https://x.com/chetanankola) | — |
@@ -514,18 +553,22 @@
 | [MetaHuman 挥剑动作重定向动画](https://x.com/mattworkman/status/2132585226551361942) | — | — | [@mattworkman](https://x.com/mattworkman) | — |
 | [赛博朋克钓鱼游戏](https://x.com/Diesol/status/2133114034526568767) | — | — | [@Diesol](https://x.com/Diesol) | — |
 | [小狐狸在巨龙背上奔跑的 3D 跑酷游戏](https://x.com/ivanainai/status/2133662422581772337) | — | — | [@ivanainai](https://x.com/ivanainai) | — |
+| [机甲战斗游戏对战展示](https://x.com/AieAiillust/status/2136668255117095269) | — | — | [@AieAiillust](https://x.com/AieAiillust) | — |
 | [根据个人歌曲生成的节奏音游](https://x.com/super_bonochin/status/2132293557210009828) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [大航海时代重制版游戏演示](https://x.com/lylovefree/status/2134740037682258426) | — | — | [@lylovefree](https://x.com/lylovefree) | — |
 | [自研 C++ 与 Metal 引擎滑雪游戏](https://x.com/ethanplusai/status/2135755670200762853) | — | Claude | [@ethanplusai](https://x.com/ethanplusai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135755670200762853) |
 | [动作模拟游戏](https://x.com/bijanbowen/status/2132069626901389783) | — | — | [@bijanbowen](https://x.com/bijanbowen) | — |
 | [可跳跃游泳的游戏角色](https://x.com/Dimillian/status/2132844886642626676) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
+| [带有动态天气的达契亚拉力赛车网页游戏](https://x.com/theducuraducu/status/2136911444528500816) | — | — | [@theducuraducu](https://x.com/theducuraducu) | — |
 | [独立游戏主角重制与广场界面更新](https://x.com/cutercircle1/status/2133327801466204339) | — | — | [@cutercircle1](https://x.com/cutercircle1) | — |
 | [单文件网页版夜间海岸驾驶游戏](https://x.com/Morax_Hub/status/2133184325386441114) | — | — | [@Morax_Hub](https://x.com/Morax_Hub) | — |
 | [Surviving Jozi 概念游戏](https://x.com/DistinctLee/status/2132848971974611151) | — | — | [@DistinctLee](https://x.com/DistinctLee) | — |
 | [《Dark Veil》游戏预告片](https://x.com/Dimillian/status/2135328604921979368) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [浏览器多人合作航海模拟游戏](https://x.com/TR3x3r/status/2134928177839722654) | — | Claude | [@TR3x3r](https://x.com/TR3x3r) | — |
 | [使命召唤风格的射击游戏](https://x.com/glorious_cal/status/2133012959454720184) | — | — | [@glorious_cal](https://x.com/glorious_cal) | — |
+| [Godot 近战攻击与法术特效](https://x.com/NymkinGame/status/2136278020029816837) | — | Claude | [@NymkinGame](https://x.com/NymkinGame) | — |
 | [以自家猫咪为主角的氛围感游戏原型](https://x.com/FredrikGateh/status/2135138739127038461) | — | — | [@FredrikGateh](https://x.com/FredrikGateh) | — |
+| [2000 年代波兰初中题材多人游戏](https://x.com/Ambasador_EPP/status/2136835390807916658) | — | — | [@Ambasador_EPP](https://x.com/Ambasador_EPP) | — |
 | [带丰富音效的巨兽世界探索游戏](https://x.com/jankrom123/status/2136209782621315429) | — | — | [@jankrom123](https://x.com/jankrom123) | — |
 | [融合四项运动的网页竞速游戏](https://x.com/chirovisuals/status/2134982264199200978) | — | — | [@chirovisuals](https://x.com/chirovisuals) | — |
 | [五小时做出来的游戏](https://x.com/2cjxo/status/2132770139015938452) | — | — | [@2cjxo](https://x.com/2cjxo) | — |

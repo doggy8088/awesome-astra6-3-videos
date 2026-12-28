@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 85 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 88 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -11,9 +11,11 @@
 | [基于 ESP32 的 Wi-Fi 波动人体动作检测](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132056423597322548) |
 | [东京地铁模拟器](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
 | [免疫细胞信号传导模拟器](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131507984966504682) |
+| [有马纪念赛马模拟](https://x.com/kaityou0514/status/2136793447856214357) | — | — | [@kaityou0514](https://x.com/kaityou0514) | — |
 | [高速公路拥堵与自适应车流模拟](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |
 | [迦太基围城战](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [逼真海洋生态模拟器](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
+| [2026 年有马纪念赛马走势模拟](https://x.com/ch99688876/status/2136767079466606850) | — | — | [@ch99688876](https://x.com/ch99688876) | — |
 | [法律智能体基准测试几何可视化](https://x.com/nikogrupen/status/2132318090809709028) | — | — | [@nikogrupen](https://x.com/nikogrupen) | — |
 | [迪士尼世界单轨列车网络模拟器](https://x.com/Brianelvio/status/2135701793556332568) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [卫生间飞溅与马桶设计模拟](https://x.com/amin_postik/status/2134667855945752897) | — | — | [@amin_postik](https://x.com/amin_postik) | — |
@@ -40,6 +42,7 @@
 | [不同姿势下的声学模拟测试](https://x.com/atomiquest/status/2134684614203486593) | — | — | [@atomiquest](https://x.com/atomiquest) | — |
 | [网页版飞行模拟器](https://x.com/bardia_safari/status/2132258077357334854) | — | — | [@bardia_safari](https://x.com/bardia_safari) | — |
 | [未来百万年地球气候与文明演变模拟](https://x.com/0xDominiqqq/status/2134714219958604089) | — | — | [@0xDominiqqq](https://x.com/0xDominiqqq) | — |
+| [宠物美容院交互模拟](https://x.com/LerSentAI/status/2136403949225672767) | — | — | [@LerSentAI](https://x.com/LerSentAI) | — |
 | [梅田地下迷宫导航系统](https://x.com/sumihiro/status/2132627814503661784) | — | — | [@sumihiro](https://x.com/sumihiro) | — |
 | [3D 心脏超声学习模拟器](https://x.com/olachancemd/status/2133254422285443299) | — | — | [@olachancemd](https://x.com/olachancemd) | — |
 | [办公室气流与逃生路线模拟](https://x.com/superalesha/status/2134636418228171050) | — | — | [@superalesha](https://x.com/superalesha) | — |

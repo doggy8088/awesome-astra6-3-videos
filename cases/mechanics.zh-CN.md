@@ -1,6 +1,6 @@
 # 机械原理
 
-共 33 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 37 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -11,8 +11,10 @@
 | [法拉利 458 Italia V8 发动机建造](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131670599596650608) |
 | [仿生机械臂结构](https://x.com/yuriiblanco_/status/2136114962955125219) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136114962955125219) |
 | [高密度多层 PCB 电路板设计](https://x.com/Kellyv_ai/status/2131740127005483303) | — | GPT-6.2 / GPT-6 | [@Kellyv_ai](https://x.com/Kellyv_ai) | — |
+| [外啮合齿轮油泵运转模拟](https://x.com/kinderlayer/status/2136425115835375750) | — | Claude, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [刘谦魔术原理解析](https://x.com/lixf888/status/2132465601356709994) | — | — | [@lixf888](https://x.com/lixf888) | — |
 | [纯代码生成的 3D 仿生机械手](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135772196307960020) |
+| [五轴数控加工测试零件编程](https://x.com/peps_rp/status/2136505820992901403) | — | — | [@peps_rp](https://x.com/peps_rp) | — |
 | [机械机关原理解说视频](https://x.com/halu18/status/2131657072538521805) | — | — | [@halu18](https://x.com/halu18) | — |
 | [V8 发动机内部构造动画](https://x.com/whothefukboris/status/2134405204267176212) | — | — | [@whothefukboris](https://x.com/whothefukboris) | — |
 | [充电钻工作原理交互演示](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131749091768189081) |
@@ -23,7 +25,9 @@
 | [《罗摩衍那》飞行战车工程纪录片](https://x.com/mahesh_palavali/status/2132857962733703544) | — | — | [@mahesh_palavali](https://x.com/mahesh_palavali) | — |
 | [五个 AI 模型自动布线六层 LTE 电路板](https://x.com/MattiaFiumara/status/2132762608272826772) | — | Claude | [@MattiaFiumara](https://x.com/MattiaFiumara) | — |
 | [Cybertruck 交互式爆炸视图](https://x.com/DirtyTesLa/status/2131922729628799118) | — | Claude | [@DirtyTesLa](https://x.com/DirtyTesLa) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131922729628799118) |
+| [支持 G 代码校验的数控机床演示](https://x.com/feddiwhip/status/2136695461734228187) | — | Claude | [@feddiwhip](https://x.com/feddiwhip) | — |
 | [理查德米勒陀飞轮腕表机械结构](https://x.com/athensxbt/status/2134325367271829713) | — | Claude | [@athensxbt](https://x.com/athensxbt) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134325367271829713) |
+| [机械滚球鼠标原理 3D 交互动画](https://x.com/HoodyLiu/status/2136388942123733263) | — | — | [@HoodyLiu](https://x.com/HoodyLiu) | — |
 | [塑料射出成型：勺子与叉子的制作过程](https://x.com/RyosukeUjita/status/2131555399749021772) | — | — | [@RyosukeUjita](https://x.com/RyosukeUjita) | — |
 | [法拉利 458 V8 发动机](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131771968193990992) |
 | [CAD 草图到制造流程演示](https://x.com/MecAgent/status/2133232955183247443) | — | — | [@MecAgent](https://x.com/MecAgent) | — |

@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-33 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+37 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -11,8 +11,10 @@
 | [Ferrari 458 Italia V8 engine build](https://x.com/Melothemyth777/status/2131670599596650608) | — | — | [@Melothemyth777](https://x.com/Melothemyth777) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131670599596650608) |
 | [Humanoid robotic arm mechanism](https://x.com/yuriiblanco_/status/2136114962955125219) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136114962955125219) |
 | [High-density multi-layer PCB layout](https://x.com/Kellyv_ai/status/2131740127005483303) | — | GPT-6.2 / GPT-6 | [@Kellyv_ai](https://x.com/Kellyv_ai) | — |
+| [External gear oil pump simulation](https://x.com/kinderlayer/status/2136425115835375750) | — | Claude, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Liu Qian magic trick breakdown](https://x.com/lixf888/status/2132465601356709994) | — | — | [@lixf888](https://x.com/lixf888) | — |
 | [Code-generated 3D humanoid robotic hand](https://x.com/carverfomo/status/2135772196307960020) | — | — | [@carverfomo](https://x.com/carverfomo) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135772196307960020) |
+| [Five-axis CNC machining program for a test part](https://x.com/peps_rp/status/2136505820992901403) | — | — | [@peps_rp](https://x.com/peps_rp) | — |
 | [Mechanical gimmick explanation video](https://x.com/halu18/status/2131657072538521805) | — | — | [@halu18](https://x.com/halu18) | — |
 | [Animated V8 engine cutaway](https://x.com/whothefukboris/status/2134405204267176212) | — | — | [@whothefukboris](https://x.com/whothefukboris) | — |
 | [How a cordless drill works](https://x.com/ali_nojoumi/status/2131749091768189081) | — | — | [@ali_nojoumi](https://x.com/ali_nojoumi) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131749091768189081) |
@@ -23,7 +25,9 @@
 | [Pushpaka Vimana engineering documentary](https://x.com/mahesh_palavali/status/2132857962733703544) | — | — | [@mahesh_palavali](https://x.com/mahesh_palavali) | — |
 | [6-layer LTE PCB routing by five AI models](https://x.com/MattiaFiumara/status/2132762608272826772) | — | Claude | [@MattiaFiumara](https://x.com/MattiaFiumara) | — |
 | [Interactive Cybertruck exploded view](https://x.com/DirtyTesLa/status/2131922729628799118) | — | Claude | [@DirtyTesLa](https://x.com/DirtyTesLa) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131922729628799118) |
+| [CNC machine simulation with G-code verification](https://x.com/feddiwhip/status/2136695461734228187) | — | Claude | [@feddiwhip](https://x.com/feddiwhip) | — |
 | [Richard Mille tourbillon watch mechanism](https://x.com/athensxbt/status/2134325367271829713) | — | Claude | [@athensxbt](https://x.com/athensxbt) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134325367271829713) |
+| [Interactive 3D mechanical ball mouse cutaway](https://x.com/HoodyLiu/status/2136388942123733263) | — | — | [@HoodyLiu](https://x.com/HoodyLiu) | — |
 | [Plastic injection molding of a spoon and fork](https://x.com/RyosukeUjita/status/2131555399749021772) | — | — | [@RyosukeUjita](https://x.com/RyosukeUjita) | — |
 | [Ferrari 458 V8 engine](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131771968193990992) |
 | [CAD sketch to manufacturing demo](https://x.com/MecAgent/status/2133232955183247443) | — | — | [@MecAgent](https://x.com/MecAgent) | — |

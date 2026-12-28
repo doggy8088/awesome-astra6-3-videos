@@ -1,6 +1,6 @@
 # Simulations
 
-85 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+88 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -11,9 +11,11 @@
 | [ESP32 Wi-Fi wave motion detection system](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132056423597322548) |
 | [Tokyo subway simulator](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
 | [Immune cell signaling simulator](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131507984966504682) |
+| [Arima Kinen horse race simulation](https://x.com/kaityou0514/status/2136793447856214357) | — | — | [@kaityou0514](https://x.com/kaityou0514) | — |
 | [Highway traffic jam and adaptive pacing simulation](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |
 | [The Siege of Carthage](https://x.com/cbot_build/status/2131515350026260753) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [Realistic ocean ecosystem simulator](https://x.com/pter/status/2131511624758669562) | — | — | [@pter](https://x.com/pter) | — |
+| [2026 Arima Kinen race pace simulation](https://x.com/ch99688876/status/2136767079466606850) | — | — | [@ch99688876](https://x.com/ch99688876) | — |
 | [Legal agent bench geometric visualization](https://x.com/nikogrupen/status/2132318090809709028) | — | — | [@nikogrupen](https://x.com/nikogrupen) | — |
 | [Walt Disney World monorail network simulator](https://x.com/Brianelvio/status/2135701793556332568) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [Bathroom splash and toilet design simulation](https://x.com/amin_postik/status/2134667855945752897) | — | — | [@amin_postik](https://x.com/amin_postik) | — |
@@ -40,6 +42,7 @@
 | [Acoustic simulation of body posture and sound levels](https://x.com/atomiquest/status/2134684614203486593) | — | — | [@atomiquest](https://x.com/atomiquest) | — |
 | [Web-based flight simulator](https://x.com/bardia_safari/status/2132258077357334854) | — | — | [@bardia_safari](https://x.com/bardia_safari) | — |
 | [Million-year Earth climate and civilization simulation](https://x.com/0xDominiqqq/status/2134714219958604089) | — | — | [@0xDominiqqq](https://x.com/0xDominiqqq) | — |
+| [Interactive pet salon simulation](https://x.com/LerSentAI/status/2136403949225672767) | — | — | [@LerSentAI](https://x.com/LerSentAI) | — |
 | [Umeda underground dungeon navigation](https://x.com/sumihiro/status/2132627814503661784) | — | — | [@sumihiro](https://x.com/sumihiro) | — |
 | [3D cardiac ultrasound simulator](https://x.com/olachancemd/status/2133254422285443299) | — | — | [@olachancemd](https://x.com/olachancemd) | — |
 | [Office airflow and fart escape path simulation](https://x.com/superalesha/status/2134636418228171050) | — | — | [@superalesha](https://x.com/superalesha) | — |

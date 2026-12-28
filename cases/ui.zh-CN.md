@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 155 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 162 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [清迈美食互动地图](https://x.com/geegissss/status/2131761240871518351) | — | — | [@geegissss](https://x.com/geegissss) | — |
 | [喜多川海梦 Live2D 风格互动网页](https://x.com/Sumus_Os/status/2133930505670480043) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
 | [绝区零角色互动换装网页](https://x.com/Sumus_Os/status/2133873116078125239) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
+| [模型生成效果对比](https://x.com/codewithjerry01/status/2136422161526985176) | — | Claude | [@codewithjerry01](https://x.com/codewithjerry01) | — |
 | [液态玻璃位移效果欢迎界面](https://x.com/jaimintf/status/2131503341771645090) | — | Claude | [@jaimintf](https://x.com/jaimintf) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131503341771645090) |
 | [纯 JavaScript 聊天记录查看器](https://x.com/dummerspast39/status/2132499026998129105) | — | — | [@dummerspast39](https://x.com/dummerspast39) | — |
 | [双模型生成效果对比](https://x.com/Da7_Tech/status/2131495991136178293) | — | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
@@ -34,6 +35,7 @@
 | [视频谱面与实际操作对比页面](https://x.com/zubububu/status/2132004146098385295) | — | — | [@zubububu](https://x.com/zubububu) | — |
 | [T3 Code 界面复刻](https://x.com/daradoescode/status/2131932025074717105) | — | — | [@daradoescode](https://x.com/daradoescode) | — |
 | [可互动换装的角色网页](https://x.com/Sumus_Os/status/2133185091732177314) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
+| [交互式 UI 组件重建](https://x.com/heyyashd/status/2136543037195194471) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
 | [根据视频重建 Lusion 主页](https://x.com/stanmikolajczyk/status/2132125717915926719) | xhigh | — | [@stanmikolajczyk](https://x.com/stanmikolajczyk) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132125717915926719) |
 | [空气炸锅原理与部件交互式网站](https://x.com/amirhossein693/status/2131840301811548196) | — | — | [@amirhossein693](https://x.com/amirhossein693) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840301811548196) |
 | [基于 7 秒音频的本地语音克隆引擎](https://x.com/ethanplusai/status/2132629062686310863) | — | — | [@ethanplusai](https://x.com/ethanplusai) | — |
@@ -69,6 +71,7 @@
 | [面向 Z 世代的理财应用界面](https://x.com/freddyfvng/status/2135519407141224744) | — | Claude, Gemini | [@freddyfvng](https://x.com/freddyfvng) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135519407141224744) |
 | [带 3D 控制的奢华房产网页首屏](https://x.com/HamidoAI1/status/2132042244148384153) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [48 小时完成的项目](https://x.com/RealFedeURU/status/2134952268621615420) | — | — | [@RealFedeURU](https://x.com/RealFedeURU) | — |
+| [交互式 3D 律师事务所导览](https://x.com/HamidoAI1/status/2136550796741222418) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [八分钟完成的网页设计](https://x.com/tobiadonadon_/status/2131781121486577831) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [用 Swift 和 Metal 构建的单细胞数据渲染 Mac 应用](https://x.com/arshamg_/status/2132301297378283931) | — | — | [@arshamg_](https://x.com/arshamg_) | — |
 | [纯网页交互演示](https://x.com/sdmat123/status/2132069690214322504) | — | — | [@sdmat123](https://x.com/sdmat123) | — |
@@ -79,6 +82,7 @@
 | [布雷肯比肯斯与大峡谷面积对比工具](https://x.com/simonw/status/2133702879563465154) | — | — | [@simonw](https://x.com/simonw) | — |
 | [开源屏幕感知语音助手](https://x.com/WalidBou07/status/2132636676711141597) | — | Claude | [@WalidBou07](https://x.com/WalidBou07) | — |
 | [音乐扒带与练习应用](https://x.com/naooon68/status/2132518890920087613) | — | — | [@naooon68](https://x.com/naooon68) | — |
+| [可撕拉交互式 UI 按钮](https://x.com/matteodotsui/status/2136844805309071662) | — | — | [@matteodotsui](https://x.com/matteodotsui) | — |
 | [单图拆解驱动的视线追踪动画网页](https://x.com/ibushi_maru/status/2134140573712003493) | — | — | [@ibushi_maru](https://x.com/ibushi_maru) | — |
 | [纯二进制科学计算器应用](https://x.com/nicbstme/status/2134041262596751472) | — | — | [@nicbstme](https://x.com/nicbstme) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134041262596751472) |
 | [金融终端仪表盘](https://x.com/DeFiTracer/status/2136192986014695536) | — | — | [@DeFiTracer](https://x.com/DeFiTracer) | — |
@@ -111,8 +115,10 @@
 | [41 分钟完成的项目展示](https://x.com/dvkexbt/status/2134950720533410088) | — | — | [@dvkexbt](https://x.com/dvkexbt) | — |
 | [视频 3D 深度扫描与数据追踪工具](https://x.com/AmirMushich/status/2131752179845546132) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [交互式锥形吊灯产品详情页](https://x.com/darianevezhyna/status/2135732154625847326) | — | Claude, Gemini | [@darianevezhyna](https://x.com/darianevezhyna) | — |
+| [Roblox 游戏用户界面](https://x.com/ywwwvk/status/2136526603975057656) | — | Claude | [@ywwwvk](https://x.com/ywwwvk) | — |
 | [由重量控制的动态字体工具](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [3D 交互式高端美甲与腕表展示网页](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
+| [可交互几何动点题动画课堂](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [无需麦克风的实时唇语识别字幕应用](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [虚拟吉他学习应用](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
 | [NFL 自动标注应用的视角切换功能](https://x.com/viewsfrom02108/status/2132581711514943898) | — | — | [@viewsfrom02108](https://x.com/viewsfrom02108) | — |
@@ -127,6 +133,7 @@
 | [音乐分轨应用宣传视频](https://x.com/Amit_Mandelbaum/status/2132086545276399889) | — | — | [@Amit_Mandelbaum](https://x.com/Amit_Mandelbaum) | — |
 | [侏罗纪公园风格代码库文件浏览器](https://x.com/thorstenball/status/2131654491942613281) | — | — | [@thorstenball](https://x.com/thorstenball) | — |
 | [可倾斜摇晃的汽水罐 3D 落地页](https://x.com/titepommee/status/2132871345281126519) | — | — | [@titepommee](https://x.com/titepommee) | — |
+| [交互式 UI 组件动画合集](https://x.com/heyyashd/status/2136904797714526509) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
 | [代码构建的 GOOGL titanium 项目](https://x.com/longtundiary/status/2134241191537647665) | — | — | [@longtundiary](https://x.com/longtundiary) | — |
 | [可 360 度查看的交互式网页作品](https://x.com/m_ferreira28/status/2131592474594537843) | — | — | [@m_ferreira28](https://x.com/m_ferreira28) | — |
 | [李志 CD 机网页应用](https://x.com/miantiao_me/status/2131673908998963313) | — | — | [@miantiao_me](https://x.com/miantiao_me) | — |

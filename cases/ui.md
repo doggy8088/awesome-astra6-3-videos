@@ -1,6 +1,6 @@
 # Websites & UI
 
-155 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+162 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [Interactive Chiang Mai food map](https://x.com/geegissss/status/2131761240871518351) | — | — | [@geegissss](https://x.com/geegissss) | — |
 | [Interactive Live2D-style Marin Kitagawa website](https://x.com/Sumus_Os/status/2133930505670480043) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
 | [Interactive Zenless Zone Zero character dress-up website](https://x.com/Sumus_Os/status/2133873116078125239) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
+| [Side-by-side model output comparison](https://x.com/codewithjerry01/status/2136422161526985176) | — | Claude | [@codewithjerry01](https://x.com/codewithjerry01) | — |
 | [Welcome screen with liquid glass displacement](https://x.com/jaimintf/status/2131503341771645090) | — | Claude | [@jaimintf](https://x.com/jaimintf) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131503341771645090) |
 | [Chat log viewer in pure JavaScript](https://x.com/dummerspast39/status/2132499026998129105) | — | — | [@dummerspast39](https://x.com/dummerspast39) | — |
 | [Side-by-side model output](https://x.com/Da7_Tech/status/2131495991136178293) | — | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
@@ -34,6 +35,7 @@
 | [Video chart vs actual input comparison page](https://x.com/zubububu/status/2132004146098385295) | — | — | [@zubububu](https://x.com/zubububu) | — |
 | [T3 Code UI remake](https://x.com/daradoescode/status/2131932025074717105) | — | — | [@daradoescode](https://x.com/daradoescode) | — |
 | [Interactive dress-up character website](https://x.com/Sumus_Os/status/2133185091732177314) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
+| [Interactive UI widget recreation](https://x.com/heyyashd/status/2136543037195194471) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
 | [Lusion homepage recreation from video](https://x.com/stanmikolajczyk/status/2132125717915926719) | xhigh | — | [@stanmikolajczyk](https://x.com/stanmikolajczyk) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132125717915926719) |
 | [Air fryer interactive website and demo video](https://x.com/amirhossein693/status/2131840301811548196) | — | — | [@amirhossein693](https://x.com/amirhossein693) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840301811548196) |
 | [Local voice cloning engine from 7s audio](https://x.com/ethanplusai/status/2132629062686310863) | — | — | [@ethanplusai](https://x.com/ethanplusai) | — |
@@ -69,6 +71,7 @@
 | [Gen Z finance app UI](https://x.com/freddyfvng/status/2135519407141224744) | — | Claude, Gemini | [@freddyfvng](https://x.com/freddyfvng) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135519407141224744) |
 | [Luxury real estate hero UI with 3D controls](https://x.com/HamidoAI1/status/2132042244148384153) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Project built in 48 hours](https://x.com/RealFedeURU/status/2134952268621615420) | — | — | [@RealFedeURU](https://x.com/RealFedeURU) | — |
+| [Interactive 3D law office tour](https://x.com/HamidoAI1/status/2136550796741222418) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Web design built in eight minutes](https://x.com/tobiadonadon_/status/2131781121486577831) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Cellglass native Mac app for RNA-seq UMAP rendering](https://x.com/arshamg_/status/2132301297378283931) | — | — | [@arshamg_](https://x.com/arshamg_) | — |
 | [Web-based interactive demo](https://x.com/sdmat123/status/2132069690214322504) | — | — | [@sdmat123](https://x.com/sdmat123) | — |
@@ -79,6 +82,7 @@
 | [Brecon Beacons vs Grand Canyon size tool](https://x.com/simonw/status/2133702879563465154) | — | — | [@simonw](https://x.com/simonw) | — |
 | [Open-source screen-aware voice assistant](https://x.com/WalidBou07/status/2132636676711141597) | — | Claude | [@WalidBou07](https://x.com/WalidBou07) | — |
 | [Music ear-training and practice app](https://x.com/naooon68/status/2132518890920087613) | — | — | [@naooon68](https://x.com/naooon68) | — |
+| [Interactive peelable UI buttons](https://x.com/matteodotsui/status/2136844805309071662) | — | — | [@matteodotsui](https://x.com/matteodotsui) | — |
 | [Interactive face gaze animation from a single image](https://x.com/ibushi_maru/status/2134140573712003493) | — | — | [@ibushi_maru](https://x.com/ibushi_maru) | — |
 | [Binary-only scientific calculator app](https://x.com/nicbstme/status/2134041262596751472) | — | — | [@nicbstme](https://x.com/nicbstme) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134041262596751472) |
 | [Financial terminal dashboard](https://x.com/DeFiTracer/status/2136192986014695536) | — | — | [@DeFiTracer](https://x.com/DeFiTracer) | — |
@@ -111,8 +115,10 @@
 | [Project built in 41 minutes](https://x.com/dvkexbt/status/2134950720533410088) | — | — | [@dvkexbt](https://x.com/dvkexbt) | — |
 | [Video 3D depth scan and tracking tool](https://x.com/AmirMushich/status/2131752179845546132) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive cone pendant light product page](https://x.com/darianevezhyna/status/2135732154625847326) | — | Claude, Gemini | [@darianevezhyna](https://x.com/darianevezhyna) | — |
+| [Roblox game user interface](https://x.com/ywwwvk/status/2136526603975057656) | — | Claude | [@ywwwvk](https://x.com/ywwwvk) | — |
 | [Weight-controlled animated typography tool](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive 3D luxury nails and watches showcase](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
+| [Interactive geometry problem classroom](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [Real-time lip-reading captioning app](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [Virtual guitar learning app](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
 | [Angle switching in NFL labeler app](https://x.com/viewsfrom02108/status/2132581711514943898) | — | — | [@viewsfrom02108](https://x.com/viewsfrom02108) | — |
@@ -127,6 +133,7 @@
 | [Music stem separation app promo](https://x.com/Amit_Mandelbaum/status/2132086545276399889) | — | — | [@Amit_Mandelbaum](https://x.com/Amit_Mandelbaum) | — |
 | [Jurassic Park file navigator for codebase](https://x.com/thorstenball/status/2131654491942613281) | — | — | [@thorstenball](https://x.com/thorstenball) | — |
 | [Tiltable soda can 3D landing page](https://x.com/titepommee/status/2132871345281126519) | — | — | [@titepommee](https://x.com/titepommee) | — |
+| [Interactive UI widget animations](https://x.com/heyyashd/status/2136904797714526509) | — | — | [@heyyashd](https://x.com/heyyashd) | — |
 | [GOOGL titanium interactive project](https://x.com/longtundiary/status/2134241191537647665) | — | — | [@longtundiary](https://x.com/longtundiary) | — |
 | [Interactive web project with 360-degree view](https://x.com/m_ferreira28/status/2131592474594537843) | — | — | [@m_ferreira28](https://x.com/m_ferreira28) | — |
 | [Li Zhi CD player web app](https://x.com/miantiao_me/status/2131673908998963313) | — | — | [@miantiao_me](https://x.com/miantiao_me) | — |

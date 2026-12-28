@@ -4,8 +4,8 @@
  "released": "2026-12-11T00:00:00Z",
  "inclusion_rule": "Original post by the creator, a video or GIF attached, >= 5000 views on that post, and the creator's own text says GPT-6.3 Astra built it in code or edited the video; same-prompt comparisons against other models included. Seeded on 2026-12-16 from the Claude 5.5 and Gemini 4 libraries. Later posts that embed another account's upload are excluded. A few posts outside these rules were added by hand (OpenAI's launch film, a platform account's shot, a post under the like threshold); they are listed under include in scripts/astra-prompts/data/curation.json.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-26T01:22:12.743Z",
- "updated_at": "2026-12-27T01:21:16.259Z",
+ "stats_checked_at": "2026-12-28T02:39:29.766Z",
+ "updated_at": "2026-12-28T04:03:24.191Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -364,6 +364,40 @@
     "Blender",
     "fal"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136831453707305115",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "单文件 3D 超级马里奥游戏",
+    "en": "Single-file 3D Super Mario game"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2136831453707305115",
+   "posted_at": "2026-12-26T14:28:13.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 80,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136829837046415361/img/RM8W2MyY_nyPjXKa.jpg"
+    }
+   ],
+   "views": 3637260,
+   "likes": 3236,
+   "bookmarks": 2860,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -4259,6 +4293,52 @@
    "resources": []
   },
   {
+   "id": "2136484440435999135",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Blender 重建对角巷砖墙开启动画",
+    "en": "Diagon Alley brick wall opening rebuilt in Blender"
+   },
+   "creator": {
+    "handle": "YamiOnAi",
+    "name": "Yami"
+   },
+   "original_post_url": "https://x.com/YamiOnAi/status/2136484440435999135",
+   "posted_at": "2026-12-25T15:29:19.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136484348031336448/img/quImwIoVVCpeRLMy.jpg"
+    }
+   ],
+   "views": 572134,
+   "likes": 490,
+   "bookmarks": 280,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Blender",
+    "Cycles"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/YamiOnAi/status/2136484563396288970",
+    "length": 1432,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136484440435999135"
+   },
+   "resources": []
+  },
+  {
    "id": "2132298548297204207",
    "category": "motion",
    "reasoning_effort": [],
@@ -5631,6 +5711,44 @@
    "resources": []
   },
   {
+   "id": "2136422161526985176",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "模型生成效果对比",
+    "en": "Side-by-side model output comparison"
+   },
+   "creator": {
+    "handle": "codewithjerry01",
+    "name": "Jerry | AI"
+   },
+   "original_post_url": "https://x.com/codewithjerry01/status/2136422161526985176",
+   "posted_at": "2026-12-25T11:21:50.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 816,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136422109580517376/img/yLBhAzAR4uf2T5NO.jpg"
+    }
+   ],
+   "views": 409275,
+   "likes": 1090,
+   "bookmarks": 227,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2133333223279362356",
    "category": "physics",
    "reasoning_effort": [],
@@ -5951,6 +6069,42 @@
    "resources": []
   },
   {
+   "id": "2136791492366565410",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "2000 年代波兰中学多人游戏",
+    "en": "2000s Polish middle school multiplayer game"
+   },
+   "creator": {
+    "handle": "iamwojtekgola",
+    "name": "Wojtek Gola"
+   },
+   "original_post_url": "https://x.com/iamwojtekgola/status/2136791492366565410",
+   "posted_at": "2026-12-26T11:49:26.000Z",
+   "language": "pl",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136787595577151488/img/nUjgSC05IaRd7hSC.jpg"
+    }
+   ],
+   "views": 379968,
+   "likes": 638,
+   "bookmarks": 380,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131609575136890897",
    "category": "game",
    "reasoning_effort": [],
@@ -6101,6 +6255,43 @@
    "resources": []
   },
   {
+   "id": "2136607035428839619",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "浏览器第一人称 5v5 彩弹射击游戏",
+    "en": "First-person 5v5 browser paintball game"
+   },
+   "creator": {
+    "handle": "jankrom123",
+    "name": "Justin Ankrom"
+   },
+   "original_post_url": "https://x.com/jankrom123/status/2136607035428839619",
+   "posted_at": "2026-12-25T23:36:28.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 56,
+     "thumbnail_url": "https://pbs.twimg.com/media/HabAo3WWkAA0f0H.jpg"
+    }
+   ],
+   "views": 364906,
+   "likes": 2829,
+   "bookmarks": 1889,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "WASM SIMD",
+    "WebGPU"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131743769091535250",
    "category": "video",
    "reasoning_effort": [],
@@ -6180,6 +6371,40 @@
     "length": 42,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131604945707397377"
    },
+   "resources": []
+  },
+  {
+   "id": "2136619101791613065",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "《小鬼当家》陷阱伤害物理模拟",
+    "en": "Home Alone Marv trap injury forensic simulation"
+   },
+   "creator": {
+    "handle": "0xTimQ",
+    "name": "tim777"
+   },
+   "original_post_url": "https://x.com/0xTimQ/status/2136619101791613065",
+   "posted_at": "2026-12-26T00:24:24.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136618938838425600/img/5m6bt81xz7ZZOBbW.jpg"
+    }
+   ],
+   "views": 358868,
+   "likes": 685,
+   "bookmarks": 364,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -6805,6 +7030,47 @@
    "resources": []
   },
   {
+   "id": "2136831451580776819",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Three.js 单次生成作品",
+    "en": "Three.js one-shot build"
+   },
+   "creator": {
+    "handle": "SnooptyX",
+    "name": "Maximilian Haskell"
+   },
+   "original_post_url": "https://x.com/SnooptyX/status/2136831451580776819",
+   "posted_at": "2026-12-26T14:28:13.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1800,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136831399575597056/img/nGutT08IX0yfZztw.jpg"
+    }
+   ],
+   "views": 337061,
+   "likes": 2391,
+   "bookmarks": 798,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://snooptyx.dev/builds"
+   ]
+  },
+  {
    "id": "2131645116062515416",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -7349,6 +7615,45 @@
    "resources": []
   },
   {
+   "id": "2136847001367265398",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "iOS 端侧智能体应用发布视频",
+    "en": "Launch video for an on-device iOS agent app"
+   },
+   "creator": {
+    "handle": "pallavmac",
+    "name": "Pallav Agarwal"
+   },
+   "original_post_url": "https://x.com/pallavmac/status/2136847001367265398",
+   "posted_at": "2026-12-26T15:30:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136755692979552256/img/w19MSStVa5KqMv-0.jpg"
+    }
+   ],
+   "views": 319811,
+   "likes": 1176,
+   "bookmarks": 1702,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Sico-GUI-4B"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132590423172399421",
    "category": "scene3d",
    "reasoning_effort": [
@@ -7670,6 +7975,47 @@
    "views_checked_at": "2026-12-17T07:03:20.238Z",
    "tools_reported": [
     "C++"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136935835823898898",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "骏马渡河 3D 场景",
+    "en": "Horses crossing a river 3D scene"
+   },
+   "creator": {
+    "handle": "EnvolDev",
+    "name": "Tony"
+   },
+   "original_post_url": "https://x.com/EnvolDev/status/2136935835823898898",
+   "posted_at": "2026-12-26T21:23:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136859998164811776/img/bpzwMS5rn9NCz90z.jpg"
+    }
+   ],
+   "views": 293262,
+   "likes": 356,
+   "bookmarks": 288,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
+    "Fable 5.2",
+    "Claude Opus 5.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -8024,6 +8370,40 @@
    "likes": 1751,
    "bookmarks": 1361,
    "views_checked_at": "2026-12-17T08:46:46.506Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136749025026326593",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "写实画风多人飞行战斗网页游戏",
+    "en": "Multiplayer photorealistic flight combat game"
+   },
+   "creator": {
+    "handle": "levelsio",
+    "name": "@levelsio"
+   },
+   "original_post_url": "https://x.com/levelsio/status/2136749025026326593",
+   "posted_at": "2026-12-26T09:00:41.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1768,
+     "height": 1080,
+     "duration_seconds": 175,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136748888577159168/img/TsRQ7MeTIeuCAh-o.jpg"
+    }
+   ],
+   "views": 286735,
+   "likes": 1419,
+   "bookmarks": 456,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -8905,6 +9285,40 @@
    "resources": []
   },
   {
+   "id": "2136793447856214357",
+   "category": "sim",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "有马纪念赛马模拟",
+    "en": "Arima Kinen horse race simulation"
+   },
+   "creator": {
+    "handle": "kaityou0514",
+    "name": "会長🏀バスケ好きAIクリエイター"
+   },
+   "original_post_url": "https://x.com/kaityou0514/status/2136793447856214357",
+   "posted_at": "2026-12-26T11:57:12.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 768,
+     "height": 432,
+     "duration_seconds": 172,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136793421654446080/img/5cuEnT_QQOwMZYE8.jpg"
+    }
+   ],
+   "views": 259571,
+   "likes": 257,
+   "bookmarks": 105,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131508442670227759",
    "category": "video",
    "reasoning_effort": [],
@@ -9047,6 +9461,43 @@
    "resources": []
   },
   {
+   "id": "2136887838734262741",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "程序化 3D 生物骨骼绑定引擎",
+    "en": "Procedural 3D creature rigging engine"
+   },
+   "creator": {
+    "handle": "MohammedAshraf",
+    "name": "Mohamed Ashraf"
+   },
+   "original_post_url": "https://x.com/MohammedAshraf/status/2136887838734262741",
+   "posted_at": "2026-12-26T18:12:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 99,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136883254737379328/img/W0XggKGEG1td92nt.jpg"
+    }
+   ],
+   "views": 256962,
+   "likes": 3879,
+   "bookmarks": 1832,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js",
+    "Godot"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131793126889271687",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -9113,6 +9564,44 @@
    "bookmarks": 147,
    "views_checked_at": "2026-12-23T15:06:38.761Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136419560152768918",
+   "category": "svg",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "点击变化的交互式标志",
+    "en": "Interactive logo that changes on click"
+   },
+   "creator": {
+    "handle": "yevheniytheape",
+    "name": "Yevhenii"
+   },
+   "original_post_url": "https://x.com/yevheniytheape/status/2136419560152768918",
+   "posted_at": "2026-12-25T11:11:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1728,
+     "height": 2160,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136418758998560768/img/q9959vnKAVhsRsqI.jpg"
+    }
+   ],
+   "views": 255281,
+   "likes": 713,
+   "bookmarks": 459,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -9615,6 +10104,44 @@
     "length": 90,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131825651758125216"
    },
+   "resources": []
+  },
+  {
+   "id": "2136900677641154699",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "土耳其国防工业主题游戏 GÖKVATAN",
+    "en": "Turkish defense industry game GÖKVATAN"
+   },
+   "creator": {
+    "handle": "maymunakli",
+    "name": "Maymun Aklı"
+   },
+   "original_post_url": "https://x.com/maymunakli/status/2136900677641154699",
+   "posted_at": "2026-12-26T19:03:17.000Z",
+   "language": "tr",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 96,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136897721575362561/img/t5kEJN0Xk5Jg7mVd.jpg"
+    }
+   ],
+   "views": 239508,
+   "likes": 1282,
+   "bookmarks": 440,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -10242,6 +10769,40 @@
    "tools_reported": [
     "Codex"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136767079466606850",
+   "category": "sim",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "2026 年有马纪念赛马走势模拟",
+    "en": "2026 Arima Kinen race pace simulation"
+   },
+   "creator": {
+    "handle": "ch99688876",
+    "name": "競馬予想家waka🐴"
+   },
+   "original_post_url": "https://x.com/ch99688876/status/2136767079466606850",
+   "posted_at": "2026-12-26T10:12:25.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 72,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136767047287934976/img/l7_o36tajJJ5dk-q.jpg"
+    }
+   ],
+   "views": 228694,
+   "likes": 171,
+   "bookmarks": 88,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -11247,6 +11808,44 @@
    "resources": []
   },
   {
+   "id": "2136877906035138769",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "宝可梦竞速同人游戏原型",
+    "en": "Pokemon racing fan game prototype"
+   },
+   "creator": {
+    "handle": "ShiewichAI",
+    "name": "三明治Shiewich"
+   },
+   "original_post_url": "https://x.com/ShiewichAI/status/2136877906035138769",
+   "posted_at": "2026-12-26T17:32:48.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 29,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136866146423033856/img/bzL-B--2L4OnaC8f.jpg"
+    }
+   ],
+   "views": 198413,
+   "likes": 1160,
+   "bookmarks": 453,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex",
+    "Three.js",
+    "WebGL"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131680316586967496",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -11464,6 +12063,47 @@
     "Blender",
     "Unreal Engine",
     "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136425115835375750",
+   "category": "mechanics",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude",
+    "grok"
+   ],
+   "title": {
+    "zh": "外啮合齿轮油泵运转模拟",
+    "en": "External gear oil pump simulation"
+   },
+   "creator": {
+    "handle": "kinderlayer",
+    "name": "Kinder"
+   },
+   "original_post_url": "https://x.com/kinderlayer/status/2136425115835375750",
+   "posted_at": "2026-12-25T11:33:35.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 1280,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136424967948357633/img/-omGV2YZq9ECr3-G.jpg"
+    }
+   ],
+   "views": 195641,
+   "likes": 170,
+   "bookmarks": 141,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Fable 5.2",
+    "Grok 4.7"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -14041,6 +14681,45 @@
    "resources": []
   },
   {
+   "id": "2136824768326209884",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "gemini"
+   ],
+   "title": {
+    "zh": "赛车游戏画面升级效果对比",
+    "en": "Racing game graphics upgrade comparison"
+   },
+   "creator": {
+    "handle": "maxt3chno",
+    "name": "Max"
+   },
+   "original_post_url": "https://x.com/maxt3chno/status/2136824768326209884",
+   "posted_at": "2026-12-26T14:01:39.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 2160,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136823449989361664/img/tZw0KcIoIP1O19E8.jpg"
+    }
+   ],
+   "views": 151374,
+   "likes": 818,
+   "bookmarks": 574,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Gemini Neon",
+    "Opus"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132526936601551122",
    "category": "game",
    "reasoning_effort": [],
@@ -14106,6 +14785,40 @@
    "likes": 257,
    "bookmarks": 106,
    "views_checked_at": "2026-12-16T10:28:20.184Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136870345030377703",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "开放世界曼哈顿出租车游戏",
+    "en": "Open-world Manhattan cab driving game"
+   },
+   "creator": {
+    "handle": "BlendiByl",
+    "name": "Blendi"
+   },
+   "original_post_url": "https://x.com/BlendiByl/status/2136870345030377703",
+   "posted_at": "2026-12-26T17:02:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 53,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136868190961442816/img/6imxIIeb-ZW69q7r.jpg"
+    }
+   ],
+   "views": 150503,
+   "likes": 1690,
+   "bookmarks": 1503,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -14329,6 +15042,42 @@
    "bookmarks": 1053,
    "views_checked_at": "2026-12-16T10:28:20.184Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136929941732429861",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "节日主题三维足部习作场景",
+    "en": "Festive 3D foot study scenes"
+   },
+   "creator": {
+    "handle": "MENGYIZHANG10",
+    "name": "Zack Z"
+   },
+   "original_post_url": "https://x.com/MENGYIZHANG10/status/2136929941732429861",
+   "posted_at": "2026-12-26T20:59:35.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 43,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136929743375351808/img/hDina4ZGB64fLgr-.jpg"
+    }
+   ],
+   "views": 148451,
+   "likes": 2367,
+   "bookmarks": 1312,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -14870,6 +15619,43 @@
     "length": 80,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131537966090866692"
    },
+   "resources": []
+  },
+  {
+   "id": "2136932909579923839",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "基于桌面实景的战术射击游戏关卡",
+    "en": "Tactical shooter game level on a table"
+   },
+   "creator": {
+    "handle": "AmirMushich",
+    "name": "AmirMušić"
+   },
+   "original_post_url": "https://x.com/AmirMushich/status/2136932909579923839",
+   "posted_at": "2026-12-26T21:11:22.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136931293677989888/img/caZNWVaMFQD61bC0.jpg"
+    }
+   ],
+   "views": 142332,
+   "likes": 1336,
+   "bookmarks": 810,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -15599,6 +16385,46 @@
    "resources": []
   },
   {
+   "id": "2136934659493876157",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "《指环王》夏尔村场景重建",
+    "en": "The Shire recreation from Lord of the Rings"
+   },
+   "creator": {
+    "handle": "itssotsot",
+    "name": "Sotiris Kaniras"
+   },
+   "original_post_url": "https://x.com/itssotsot/status/2136934659493876157",
+   "posted_at": "2026-12-26T21:18:19.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 1982,
+     "duration_seconds": 156,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136932143481724928/img/xW7YQ2sbjY8eMHcG.jpg"
+    }
+   ],
+   "views": 134841,
+   "likes": 2327,
+   "bookmarks": 830,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/itssotsot/status/2136934659493876157",
+    "length": 41,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136934659493876157"
+   },
+   "resources": []
+  },
+  {
    "id": "2132180309798183023",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -15632,6 +16458,40 @@
     "OptiX"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136658859448234196",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "西藏无人区越野驾驶网页游戏",
+    "en": "Tibet wilderness off-road driving game"
+   },
+   "creator": {
+    "handle": "BlockInsight214",
+    "name": "王小庄"
+   },
+   "original_post_url": "https://x.com/BlockInsight214/status/2136658859448234196",
+   "posted_at": "2026-12-26T03:02:23.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1916,
+     "height": 920,
+     "duration_seconds": 19,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136658536432304128/img/AYHGU72DN2PoDSvm.jpg"
+    }
+   ],
+   "views": 133858,
+   "likes": 500,
+   "bookmarks": 381,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -17292,6 +18152,90 @@
    "resources": []
   },
   {
+   "id": "2136492625138233522",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "班加罗尔丝绸板路口交通游戏",
+    "en": "Bengaluru Silk Board traffic game"
+   },
+   "creator": {
+    "handle": "AdityaUmale17",
+    "name": "Aditya Umale"
+   },
+   "original_post_url": "https://x.com/AdityaUmale17/status/2136492625138233522",
+   "posted_at": "2026-12-25T16:01:50.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 886,
+     "duration_seconds": 35,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136491833715048448/img/YyvWPqIAe9SszXyZ.jpg"
+    }
+   ],
+   "views": 120711,
+   "likes": 1837,
+   "bookmarks": 651,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Unity",
+    "Blender",
+    "OpenStreetMap"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2137002150777721172",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "喝下 Baja Blast 汽水会发生什么",
+    "en": "What happens when you drink a Baja Blast"
+   },
+   "creator": {
+    "handle": "bryan_johnson",
+    "name": "Bryan Johnson"
+   },
+   "original_post_url": "https://x.com/bryan_johnson/status/2137002150777721172",
+   "posted_at": "2026-12-27T01:46:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137001858275414016/img/edlxjFYEmcMrWYGe.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137001890911297536/img/aDGSTQTof9SPGyrG.jpg"
+    }
+   ],
+   "views": 120438,
+   "likes": 755,
+   "bookmarks": 216,
+   "views_checked_at": "2026-12-28T02:39:29.766Z",
+   "tools_reported": [
+    "Gemini Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131601376056934424",
    "category": "game",
    "reasoning_effort": [],
@@ -18276,6 +19220,42 @@
    "resources": []
   },
   {
+   "id": "2136934029266214929",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "带可用搭扣的 3D 高跟鞋试穿场景",
+    "en": "3D interactive shoe try-on with working buckles"
+   },
+   "creator": {
+    "handle": "MENGYIZHANG10",
+    "name": "Zack Z"
+   },
+   "original_post_url": "https://x.com/MENGYIZHANG10/status/2136934029266214929",
+   "posted_at": "2026-12-26T21:15:49.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136933745114685440/img/CDGnAy-_wcTVUvV4.jpg"
+    }
+   ],
+   "views": 110993,
+   "likes": 1415,
+   "bookmarks": 936,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2135896120991654164",
    "category": "game",
    "reasoning_effort": [],
@@ -18882,6 +19862,45 @@
    "resources": []
   },
   {
+   "id": "2136683494806065374",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "雅加达通勤列车网页恐怖游戏",
+    "en": "Jakarta commuter train browser horror game"
+   },
+   "creator": {
+    "handle": "AlleyBo55",
+    "name": "AlleyBoss"
+   },
+   "original_post_url": "https://x.com/AlleyBo55/status/2136683494806065374",
+   "posted_at": "2026-12-26T04:40:17.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1008,
+     "height": 1792,
+     "duration_seconds": 60,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136682062593826816/img/IulVzGdLm-nH4Rcy.jpg"
+    }
+   ],
+   "views": 106066,
+   "likes": 222,
+   "bookmarks": 89,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132112019973341548",
    "category": "motion",
    "reasoning_effort": [],
@@ -19425,6 +20444,42 @@
     "length": 21,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132311514300436766"
    },
+   "resources": []
+  },
+  {
+   "id": "2136640558877819375",
+   "category": "game",
+   "reasoning_effort": [
+    "max"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "写实赛马骑师游戏",
+    "en": "Realistic horse racing jockey game"
+   },
+   "creator": {
+    "handle": "YZKeibaData",
+    "name": "米沢競馬場データ室広報"
+   },
+   "original_post_url": "https://x.com/YZKeibaData/status/2136640558877819375",
+   "posted_at": "2026-12-26T01:49:40.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136640155364810752/img/PnGrYpzPIUNEUNvZ.jpg"
+    }
+   ],
+   "views": 103016,
+   "likes": 168,
+   "bookmarks": 102,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -19993,6 +21048,44 @@
    "resources": []
   },
   {
+   "id": "2136274917394182171",
+   "category": "video",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "波风水门对战佐助片段剪辑",
+    "en": "Minato vs Sasuke clip edit"
+   },
+   "creator": {
+    "handle": "0xglonix",
+    "name": "glonix"
+   },
+   "original_post_url": "https://x.com/0xglonix/status/2136274917394182171",
+   "posted_at": "2026-12-25T01:36:45.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 910,
+     "height": 1024,
+     "duration_seconds": 59,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136274856412901376/img/kQC7qDOKRQD8g8yd.jpg"
+    }
+   ],
+   "views": 98090,
+   "likes": 617,
+   "bookmarks": 269,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131471744556802165",
    "category": "sim",
    "reasoning_effort": [],
@@ -20029,6 +21122,43 @@
     "Netlify"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136543037195194471",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 UI 组件重建",
+    "en": "Interactive UI widget recreation"
+   },
+   "creator": {
+    "handle": "heyyashd",
+    "name": "Yash"
+   },
+   "original_post_url": "https://x.com/heyyashd/status/2136543037195194471",
+   "posted_at": "2026-12-25T19:22:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136542816440610816/img/XLmP73TvVkUEnln3.jpg"
+    }
+   ],
+   "views": 97694,
+   "likes": 915,
+   "bookmarks": 1459,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Antigravity",
+    "Hydrogen"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -20333,6 +21463,42 @@
     "WebGL",
     "Blender",
     "MCP"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136350266886619543",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "僵尸街机游戏",
+    "en": "Zombie arcade game"
+   },
+   "creator": {
+    "handle": "Dimillian",
+    "name": "Thomas Ricouard"
+   },
+   "original_post_url": "https://x.com/Dimillian/status/2136350266886619543",
+   "posted_at": "2026-12-25T06:36:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2136,
+     "duration_seconds": 33,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136350175878668288/img/iLyzVDctw6jIyniL.jpg"
+    }
+   ],
+   "views": 96191,
+   "likes": 947,
+   "bookmarks": 669,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "MakeHuman"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -21855,6 +23021,43 @@
    "resources": []
   },
   {
+   "id": "2136385055517983214",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "代码生成的音乐 MV",
+    "en": "Code-generated music MV"
+   },
+   "creator": {
+    "handle": "EianLu",
+    "name": "Eian"
+   },
+   "original_post_url": "https://x.com/EianLu/status/2136385055517983214",
+   "posted_at": "2026-12-25T08:54:24.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaX1bNdasAAgME9.jpg"
+    }
+   ],
+   "views": 86936,
+   "likes": 1334,
+   "bookmarks": 1044,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js",
+    "Suno"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132579171742429257",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -22288,6 +23491,44 @@
    "resources": []
   },
   {
+   "id": "2136380325970559116",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "代码驱动的动画",
+    "en": "Code-driven animation"
+   },
+   "creator": {
+    "handle": "hanifproduktif",
+    "name": "Hanif | AI For Productivity"
+   },
+   "original_post_url": "https://x.com/hanifproduktif/status/2136380325970559116",
+   "posted_at": "2026-12-25T08:35:36.000Z",
+   "language": "in",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 81,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136365075942576129/img/0WQRchphuFThuHSm.jpg"
+    }
+   ],
+   "views": 85038,
+   "likes": 964,
+   "bookmarks": 1382,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "HyperFrames",
+    "Blender",
+    "ChatGPT"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2133659705788813748",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -22642,6 +23883,44 @@
    "tools_reported": [
     "Three.js",
     "WebGPU"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136414631610773520",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "三种语言生成的体素红色跑车",
+    "en": "Voxel red sports car built in three languages"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2136414631610773520",
+   "posted_at": "2026-12-25T10:51:55.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 24,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136406615851155456/img/zmN0698KGJPpwnmB.jpg"
+    }
+   ],
+   "views": 83581,
+   "likes": 415,
+   "bookmarks": 189,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Rust",
+    "Blood",
+    "Rattle"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -23380,6 +24659,40 @@
    "likes": 410,
    "bookmarks": 103,
    "views_checked_at": "2026-12-23T08:47:50.283Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136505820992901403",
+   "category": "mechanics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "五轴数控加工测试零件编程",
+    "en": "Five-axis CNC machining program for a test part"
+   },
+   "creator": {
+    "handle": "peps_rp",
+    "name": "peppe"
+   },
+   "original_post_url": "https://x.com/peps_rp/status/2136505820992901403",
+   "posted_at": "2026-12-25T16:54:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 61,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136505547255930881/img/3riuHv1sh0oKAsEj.jpg"
+    }
+   ],
+   "views": 80166,
+   "likes": 637,
+   "bookmarks": 429,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
    "tools_reported": [],
    "reference_assets": true,
    "prompt": null,
@@ -25085,6 +26398,47 @@
    "resources": []
   },
   {
+   "id": "2136616607900434729",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "多人在线空战网页游戏",
+    "en": "Multiplayer browser dogfighting game"
+   },
+   "creator": {
+    "handle": "RayFernando1337",
+    "name": "Ray Fernando"
+   },
+   "original_post_url": "https://x.com/RayFernando1337/status/2136616607900434729",
+   "posted_at": "2026-12-26T00:14:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 222,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136615788798947329/img/AOpDw77Tjcw0dJmP.jpg"
+    }
+   ],
+   "views": 71092,
+   "likes": 1547,
+   "bookmarks": 1166,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Codex",
+    "Claude Code",
+    "ElevenLabs MCP"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132134233363873956",
    "category": "game",
    "reasoning_effort": [],
@@ -26082,6 +27436,40 @@
    "resources": []
   },
   {
+   "id": "2136622937528823947",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "实时布料模拟",
+    "en": "Real-time cloth simulation"
+   },
+   "creator": {
+    "handle": "DLKFZWilliam2",
+    "name": "独立开发者William"
+   },
+   "original_post_url": "https://x.com/DLKFZWilliam2/status/2136622937528823947",
+   "posted_at": "2026-12-26T00:39:39.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 5,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg"
+    }
+   ],
+   "views": 66737,
+   "likes": 986,
+   "bookmarks": 479,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132449814944403810",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -27056,6 +28444,40 @@
    "likes": 931,
    "bookmarks": 583,
    "views_checked_at": "2026-12-17T15:54:36.575Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136900099687215177",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "单 HTML 文件实现的 3D 超级马里奥游戏",
+    "en": "Single-file 3D Super Mario browser game"
+   },
+   "creator": {
+    "handle": "TheOVERIMAGINE",
+    "name": "over"
+   },
+   "original_post_url": "https://x.com/TheOVERIMAGINE/status/2136900099687215177",
+   "posted_at": "2026-12-26T19:01:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 360,
+     "height": 276,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136382934391177216/img/XtSXiG_aW1H-q3Xz.jpg"
+    }
+   ],
+   "views": 63473,
+   "likes": 3700,
+   "bookmarks": 472,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -28745,6 +30167,84 @@
    "resources": []
   },
   {
+   "id": "2136453165281423421",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "基于参考视频的 3D 人物建模",
+    "en": "3D human character model from reference video"
+   },
+   "creator": {
+    "handle": "PromptoReality",
+    "name": "もちもち@個人開発"
+   },
+   "original_post_url": "https://x.com/PromptoReality/status/2136453165281423421",
+   "posted_at": "2026-12-25T13:25:02.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 960,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136453133484310528/img/yXhfGJFliPh3g-zT.jpg"
+    },
+    {
+     "type": "video",
+     "width": 864,
+     "height": 1080,
+     "duration_seconds": 8,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136453133538881536/img/SgS5i0oR-jWwoQ9s.jpg"
+    }
+   ],
+   "views": 59617,
+   "likes": 384,
+   "bookmarks": 402,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Muse",
+    "Claude"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136523601436373133",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "眼睛发光的铜锈 3D 雕塑龙",
+    "en": "3D sculpted copper dragon with glowing eyes"
+   },
+   "creator": {
+    "handle": "zuvexxx",
+    "name": "Zuvex"
+   },
+   "original_post_url": "https://x.com/zuvexxx/status/2136523601436373133",
+   "posted_at": "2026-12-25T18:04:55.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136523539607924736/img/5UV5V91DTSqt2pCz.jpg"
+    }
+   ],
+   "views": 59577,
+   "likes": 725,
+   "bookmarks": 594,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2133073415615725680",
    "category": "game",
    "reasoning_effort": [],
@@ -28988,6 +30488,48 @@
    "views_checked_at": "2026-12-23T13:46:46.156Z",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136594465167188156",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "浏览器中可探索的 3D 科尔多瓦城市",
+    "en": "Explorable 3D Córdoba city in the browser"
+   },
+   "creator": {
+    "handle": "rafagandiab2b",
+    "name": "Rafa Gandia"
+   },
+   "original_post_url": "https://x.com/rafagandiab2b/status/2136594465167188156",
+   "posted_at": "2026-12-25T22:46:31.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136594375677210624/img/VNcy-fnA_gU7CFgl.jpg"
+    }
+   ],
+   "views": 58528,
+   "likes": 318,
+   "bookmarks": 194,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Blender",
+    "Three.js",
+    "OpenCode",
+    "DeepSeek 4.1"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -31042,6 +32584,49 @@
     "source_url": "https://x.com/talkaboutdesign/status/2132098001283830239",
     "length": 743,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131915898340421743"
+   },
+   "resources": []
+  },
+  {
+   "id": "2136885292489679076",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "《凌晨两点》雨夜挡风玻璃短片",
+    "en": "2 AM rainy windshield 20-second film"
+   },
+   "creator": {
+    "handle": "haydenbleasel",
+    "name": "Hayden Bleasel"
+   },
+   "original_post_url": "https://x.com/haydenbleasel/status/2136885292489679076",
+   "posted_at": "2026-12-26T18:02:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 912,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136885259673444352/img/mtfATZUSE2lTv1yb.jpg"
+    }
+   ],
+   "views": 53187,
+   "likes": 553,
+   "bookmarks": 292,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "C++",
+    "Metal"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/haydenbleasel/status/2136885304602837250",
+    "length": 269,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136885292489679076"
    },
    "resources": []
   },
@@ -33444,6 +35029,46 @@
    "resources": []
   },
   {
+   "id": "2136437177697661202",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Blender 制作的蜘蛛侠对战绿巨人场景",
+    "en": "Spider-Man vs Hulk scene in Blender"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2136437177697661202",
+   "posted_at": "2026-12-25T12:21:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 149,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136436327017308160/img/GlBkT5XtiqkPeq0w.jpg"
+    }
+   ],
+   "views": 47412,
+   "likes": 281,
+   "bookmarks": 79,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Blender",
+    "Codex",
+    "Higgsfield"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2134684614203486593",
    "category": "sim",
    "reasoning_effort": [],
@@ -33770,6 +35395,44 @@
    "views_checked_at": "2026-12-24T01:27:03.646Z",
    "tools_reported": [
     "Claude Opus 5.6"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136314128528740462",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "骨骼绑定的人形机器人击打靶子",
+    "en": "Rigged humanoid robot striking a target"
+   },
+   "creator": {
+    "handle": "op7418",
+    "name": "歸藏(guizang.ai)"
+   },
+   "original_post_url": "https://x.com/op7418/status/2136314128528740462",
+   "posted_at": "2026-12-25T04:12:33.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136313896898326529/img/pV73MBewAvf_U0ze.jpg"
+    }
+   ],
+   "views": 46875,
+   "likes": 497,
+   "bookmarks": 496,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "GPT-Image",
+    "Blender",
+    "Codex"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -34598,6 +36261,46 @@
    "resources": []
   },
   {
+   "id": "2136673359127568405",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "长刀碎裂与重铸动画",
+    "en": "Shattering and reforming sword animation"
+   },
+   "creator": {
+    "handle": "RainG999",
+    "name": "Rain"
+   },
+   "original_post_url": "https://x.com/RainG999/status/2136673359127568405",
+   "posted_at": "2026-12-26T04:00:00.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136656900351815680/img/HRWdyOrI3DCPamik.jpg"
+    }
+   ],
+   "views": 45045,
+   "likes": 444,
+   "bookmarks": 165,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/RainG999/status/2136825720651575400",
+    "length": 1441,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136673359127568405"
+   },
+   "resources": []
+  },
+  {
    "id": "2134988850334413020",
    "category": "motion",
    "reasoning_effort": [],
@@ -34670,6 +36373,40 @@
    "views_checked_at": "2026-12-23T12:22:01.392Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136994501717643547",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "单文件 HTML 版超级马里奥游戏",
+    "en": "Single-file HTML Super Mario Bros clone"
+   },
+   "creator": {
+    "handle": "nikosolenne",
+    "name": "niko."
+   },
+   "original_post_url": "https://x.com/nikosolenne/status/2136994501717643547",
+   "posted_at": "2026-12-27T01:16:07.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 80,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136993781954101248/img/89fVOlqBKdQwLppu.jpg"
+    }
+   ],
+   "views": 44878,
+   "likes": 201,
+   "bookmarks": 100,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -34868,6 +36605,42 @@
    "tools_reported": [
     "Blender",
     "Unreal Engine"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136340144638824503",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 脚部模型的油渍流动模拟",
+    "en": "Oil simulation on 3D foot rig"
+   },
+   "creator": {
+    "handle": "MENGYIZHANG10",
+    "name": "Zack Z"
+   },
+   "original_post_url": "https://x.com/MENGYIZHANG10/status/2136340144638824503",
+   "posted_at": "2026-12-25T05:55:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136340056466239488/img/IfdaNKhvX_4PdyF2.jpg"
+    }
+   ],
+   "views": 44323,
+   "likes": 1294,
+   "bookmarks": 730,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -37565,6 +39338,42 @@
    "resources": []
   },
   {
+   "id": "2136403949225672767",
+   "category": "sim",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "宠物美容院交互模拟",
+    "en": "Interactive pet salon simulation"
+   },
+   "creator": {
+    "handle": "LerSentAI",
+    "name": "LerSent"
+   },
+   "original_post_url": "https://x.com/LerSentAI/status/2136403949225672767",
+   "posted_at": "2026-12-25T10:09:28.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1440,
+     "duration_seconds": 33,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136403770707734528/img/bKmWjOvdp7OFemU1.jpg"
+    }
+   ],
+   "views": 39376,
+   "likes": 336,
+   "bookmarks": 284,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Tripo"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2133597749191004357",
    "category": "ui",
    "reasoning_effort": [],
@@ -37779,6 +39588,44 @@
     "Blender"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136408910441394536",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "恶魔城游戏音效优化",
+    "en": "Castlevania game sound optimization"
+   },
+   "creator": {
+    "handle": "Saccc_c",
+    "name": "Sac"
+   },
+   "original_post_url": "https://x.com/Saccc_c/status/2136408910441394536",
+   "posted_at": "2026-12-25T10:29:11.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 39,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg"
+    }
+   ],
+   "views": 39186,
+   "likes": 451,
+   "bookmarks": 364,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Codex",
+    "Opus 5.6",
+    "Meshy MCP"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -38226,6 +40073,45 @@
    "resources": [
     "https://github.com/0xGoldTooth/storm-passage"
    ]
+  },
+  {
+   "id": "2136510272278008137",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "北极狼毛发物理模拟",
+    "en": "Arctic wolf fur simulation"
+   },
+   "creator": {
+    "handle": "AravSrinivas",
+    "name": "Aravind Srinivas"
+   },
+   "original_post_url": "https://x.com/AravSrinivas/status/2136510272278008137",
+   "posted_at": "2026-12-25T17:11:58.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 60,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136510142946615297/img/nXnCFt2Qt5AT8dn2.jpg"
+    }
+   ],
+   "views": 38283,
+   "likes": 236,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Perplexity Computer"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
   },
   {
    "id": "2132094709267128504",
@@ -39216,6 +41102,56 @@
    "resources": []
   },
   {
+   "id": "2136941826288574517",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude",
+    "gemini"
+   ],
+   "title": {
+    "zh": "网页版利马开放世界动作游戏",
+    "en": "Browser-based GTA-style game set in Lima"
+   },
+   "creator": {
+    "handle": "adam_rosler",
+    "name": "Adam Rosler"
+   },
+   "original_post_url": "https://x.com/adam_rosler/status/2136941826288574517",
+   "posted_at": "2026-12-26T21:46:48.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 76,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136940539438063616/img/7fBec2W9PI1IBgNg.jpg"
+    }
+   ],
+   "views": 36886,
+   "likes": 398,
+   "bookmarks": 257,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Gemini Neon",
+    "t3code",
+    "WebGPU",
+    "Jolt Physics",
+    "Blender 5.3"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/adam_rosler/status/2136941826288574517",
+    "length": 140,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136941826288574517"
+   },
+   "resources": []
+  },
+  {
    "id": "2131690583085527332",
    "category": "game",
    "reasoning_effort": [],
@@ -39670,6 +41606,44 @@
    "views_checked_at": "2026-12-17T13:46:40.397Z",
    "tools_reported": [
     "Unity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136684610763313155",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码生成的中式恐怖短片",
+    "en": "Code-generated Chinese horror short film"
+   },
+   "creator": {
+    "handle": "bei351009016",
+    "name": "傲慢"
+   },
+   "original_post_url": "https://x.com/bei351009016/status/2136684610763313155",
+   "posted_at": "2026-12-26T04:44:43.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 5,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136684454248607744/img/20IToWP8aeCTwxZI.jpg"
+    }
+   ],
+   "views": 36212,
+   "likes": 382,
+   "bookmarks": 436,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Nano Code2Video",
+    "Blender Cycles",
+    "OptiX"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -41186,6 +43160,67 @@
    "resources": []
   },
   {
+   "id": "2136992384638722109",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude",
+    "grok"
+   ],
+   "title": {
+    "zh": "动漫视频三渲二复刻",
+    "en": "Cel-shaded 3D recreation of anime video"
+   },
+   "creator": {
+    "handle": "realtaki",
+    "name": "realTaki"
+   },
+   "original_post_url": "https://x.com/realtaki/status/2136992384638722109",
+   "posted_at": "2026-12-27T01:07:42.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1288,
+     "height": 1608,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136987708346318850/img/rGUmXAUiXuqgqA1p.jpg"
+    },
+    {
+     "type": "video",
+     "width": 864,
+     "height": 1080,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136988027407020032/img/npWUGDl9mUdINPFN.jpg"
+    },
+    {
+     "type": "video",
+     "width": 800,
+     "height": 998,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136988181447008256/img/qRwN2O8vAffh7oqZ.jpg"
+    },
+    {
+     "type": "video",
+     "width": 720,
+     "height": 900,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136989656558542848/img/uemIKjpiEXERLj9n.jpg"
+    }
+   ],
+   "views": 33498,
+   "likes": 265,
+   "bookmarks": 151,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Grok Bot"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131579793409745298",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -42029,6 +44064,76 @@
    "views_checked_at": "2026-12-17T08:46:46.506Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136550796741222418",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 律师事务所导览",
+    "en": "Interactive 3D law office tour"
+   },
+   "creator": {
+    "handle": "HamidoAI1",
+    "name": "Hamido"
+   },
+   "original_post_url": "https://x.com/HamidoAI1/status/2136550796741222418",
+   "posted_at": "2026-12-25T19:52:59.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136550093947895809/img/0BbivOS36a1EjcHB.jpg"
+    }
+   ],
+   "views": 32572,
+   "likes": 323,
+   "bookmarks": 375,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136994997354541066",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "单图生成角色 360 度环绕效果",
+    "en": "360-degree character orbit from one image"
+   },
+   "creator": {
+    "handle": "zone__online",
+    "name": "SleepyZone"
+   },
+   "original_post_url": "https://x.com/zone__online/status/2136994997354541066",
+   "posted_at": "2026-12-27T01:18:05.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1184,
+     "height": 1544,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136994970049613824/img/3h9OEPpF7Dd3jA5v.jpg"
+    }
+   ],
+   "views": 32437,
+   "likes": 487,
+   "bookmarks": 596,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -42993,6 +45098,47 @@
     "Codex"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136576180719698328",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "网页端 1:1 巴伐利亚 3D 滑雪场",
+    "en": "Browser 1:1 3D Bavarian ski resort"
+   },
+   "creator": {
+    "handle": "MaxPfeifferAI",
+    "name": "Max Pfeiffer"
+   },
+   "original_post_url": "https://x.com/MaxPfeifferAI/status/2136576180719698328",
+   "posted_at": "2026-12-25T21:33:51.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136575873029406720/img/DuYVXcfReCCpmJ29.jpg"
+    }
+   ],
+   "views": 31127,
+   "likes": 267,
+   "bookmarks": 232,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "C++",
+    "WebAssembly",
+    "WebGPU",
+    "WGSL",
+    "Codex",
+    "Opus"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -44259,6 +46405,40 @@
    "resources": []
   },
   {
+   "id": "2136781936756502583",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "白德尔战役动画",
+    "en": "Animation of the Battle of Badr"
+   },
+   "creator": {
+    "handle": "isaackudusi",
+    "name": "ishak el arabî"
+   },
+   "original_post_url": "https://x.com/isaackudusi/status/2136781936756502583",
+   "posted_at": "2026-12-26T11:11:27.000Z",
+   "language": "tr",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 147,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136781083161030656/img/u-MACajewRcANHsw.jpg"
+    }
+   ],
+   "views": 30021,
+   "likes": 311,
+   "bookmarks": 172,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2136172338291093705",
    "category": "game",
    "reasoning_effort": [],
@@ -44592,6 +46772,42 @@
    "resources": []
   },
   {
+   "id": "2136797231659532638",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "美少女空战飞行游戏",
+    "en": "Anime aerial combat flight game"
+   },
+   "creator": {
+    "handle": "CUZ_GGO",
+    "name": "CUZ＠ゲーム制作中"
+   },
+   "original_post_url": "https://x.com/CUZ_GGO/status/2136797231659532638",
+   "posted_at": "2026-12-26T12:12:14.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 980,
+     "duration_seconds": 117,
+     "thumbnail_url": "https://pbs.twimg.com/media/Hadts3NbMAADAaG.jpg"
+    }
+   ],
+   "views": 29729,
+   "likes": 916,
+   "bookmarks": 442,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131749164241596854",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -44658,6 +46874,40 @@
     "Three.js",
     "C++"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136435009053729075",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "千岛海沟大地震科普动画",
+    "en": "Kuril Trench megathrust earthquake explainer"
+   },
+   "creator": {
+    "handle": "sodane001",
+    "name": "そだねー"
+   },
+   "original_post_url": "https://x.com/sodane001/status/2136435009053729075",
+   "posted_at": "2026-12-25T12:12:53.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 180,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136434726735114240/img/8qKNeEMjeSNvK1jA.jpg"
+    }
+   ],
+   "views": 29667,
+   "likes": 191,
+   "bookmarks": 67,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -45579,6 +47829,46 @@
    "tools_reported": [
     "Tripo AI",
     "UE5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136695461734228187",
+   "category": "mechanics",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "支持 G 代码校验的数控机床演示",
+    "en": "CNC machine simulation with G-code verification"
+   },
+   "creator": {
+    "handle": "feddiwhip",
+    "name": "snapback dog"
+   },
+   "original_post_url": "https://x.com/feddiwhip/status/2136695461734228187",
+   "posted_at": "2026-12-26T05:27:50.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2252,
+     "height": 1080,
+     "duration_seconds": 275,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136695190828249088/img/R-k3ljGxuiDH2JoJ.jpg"
+    }
+   ],
+   "views": 28672,
+   "likes": 446,
+   "bookmarks": 303,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Rust",
+    "wgpu"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -46549,6 +48839,47 @@
    "resources": []
   },
   {
+   "id": "2136673791803543788",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "4K 海岸波浪 3D 流体物理模拟",
+    "en": "4K coastal wave 3D fluid physics simulation"
+   },
+   "creator": {
+    "handle": "tuzuminami",
+    "name": "皆実つづみ|Tuzumi Minami"
+   },
+   "original_post_url": "https://x.com/tuzuminami/status/2136673791803543788",
+   "posted_at": "2026-12-26T04:01:44.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136673705044688897/img/io3I-2yfIWk3FOCi.jpg"
+    }
+   ],
+   "views": 27778,
+   "likes": 453,
+   "bookmarks": 330,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex",
+    "Claude Opus 5.6",
+    "Rust",
+    "Python"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2135748859854807213",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -47012,6 +49343,44 @@
     "Tripo3D",
     "fal",
     "Voyager"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136847932473155791",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "佐助对战宿傩代码动画",
+    "en": "Sasuke vs Sukuna fight animation"
+   },
+   "creator": {
+    "handle": "YamiOnAi",
+    "name": "Yami"
+   },
+   "original_post_url": "https://x.com/YamiOnAi/status/2136847932473155791",
+   "posted_at": "2026-12-26T15:33:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1220,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136847699324375040/img/j7gdmAuct41YhcRN.jpg"
+    }
+   ],
+   "views": 27431,
+   "likes": 180,
+   "bookmarks": 92,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -47966,6 +50335,42 @@
    "resources": []
   },
   {
+   "id": "2136844805309071662",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "可撕拉交互式 UI 按钮",
+    "en": "Interactive peelable UI buttons"
+   },
+   "creator": {
+    "handle": "matteodotsui",
+    "name": "Matteo"
+   },
+   "original_post_url": "https://x.com/matteodotsui/status/2136844805309071662",
+   "posted_at": "2026-12-26T15:21:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2160,
+     "duration_seconds": 6,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136844756558737408/img/z2edMyrEOc40rcmB.jpg"
+    }
+   ],
+   "views": 26473,
+   "likes": 543,
+   "bookmarks": 226,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132062745977889087",
    "category": "video",
    "reasoning_effort": [],
@@ -48039,6 +50444,44 @@
     "length": 204,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132593137474547921"
    },
+   "resources": []
+  },
+  {
+   "id": "2136749782073020522",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "Plasticity 建模、Blender 动画的机甲",
+    "en": "Mecha modeled in Plasticity and animated in Blender"
+   },
+   "creator": {
+    "handle": "jitsukawaM",
+    "name": "Masakazu_Jitsukawa"
+   },
+   "original_post_url": "https://x.com/jitsukawaM/status/2136749782073020522",
+   "posted_at": "2026-12-26T09:03:41.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136749730906636288/img/CG0UlZzuzm6JcN3_.jpg"
+    }
+   ],
+   "views": 26155,
+   "likes": 408,
+   "bookmarks": 354,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex",
+    "Plasticity",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -48730,6 +51173,46 @@
     "ChatGPT"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136386493081948451",
+   "category": "video",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "逆放音效歌曲音乐视频",
+    "en": "Music video for a reverse-sound track"
+   },
+   "creator": {
+    "handle": "Hizuru_Saito",
+    "name": "Hizuru Saito@新音楽制作工房"
+   },
+   "original_post_url": "https://x.com/Hizuru_Saito/status/2136386493081948451",
+   "posted_at": "2026-12-25T09:00:06.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 91,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136379882057986048/img/ICL1DUv9H5NxDWSw.jpg"
+    }
+   ],
+   "views": 25417,
+   "likes": 130,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude",
+    "Suno",
+    "Midjourney"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -50175,6 +52658,42 @@
    "resources": []
   },
   {
+   "id": "2136839999320670540",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "宫崎骏画风海滨滑板网页游戏",
+    "en": "Ghibli-style downhill skateboarding browser game"
+   },
+   "creator": {
+    "handle": "MarkBaii",
+    "name": "MarkBai｜鲸鱼娘的人类运营"
+   },
+   "original_post_url": "https://x.com/MarkBaii/status/2136839999320670540",
+   "posted_at": "2026-12-26T15:02:11.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136839144785735680/img/824fgZEFgAW8K8M8.jpg"
+    }
+   ],
+   "views": 24304,
+   "likes": 225,
+   "bookmarks": 148,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131947179938107848",
    "category": "motion",
    "reasoning_effort": [],
@@ -50954,6 +53473,42 @@
    "resources": []
   },
   {
+   "id": "2136546287181029429",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "针织袜与脚趾蒙皮权重光影测试",
+    "en": "Knit sock and toe skinning weight study"
+   },
+   "creator": {
+    "handle": "MENGYIZHANG10",
+    "name": "Zack Z"
+   },
+   "original_post_url": "https://x.com/MENGYIZHANG10/status/2136546287181029429",
+   "posted_at": "2026-12-25T19:35:04.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136546205903826944/img/UhZ4hPpTqruAdtsJ.jpg"
+    }
+   ],
+   "views": 23586,
+   "likes": 204,
+   "bookmarks": 123,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132102574270730515",
    "category": "video",
    "reasoning_effort": [],
@@ -51215,6 +53770,50 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136819322412749295",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "蚂蚁视角下的世界",
+    "en": "World through the eyes of an ant"
+   },
+   "creator": {
+    "handle": "Jeremybtc",
+    "name": "Jeremy"
+   },
+   "original_post_url": "https://x.com/Jeremybtc/status/2136819322412749295",
+   "posted_at": "2026-12-26T13:40:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136817708926980096/img/WibyNJrdQ2_R5g6G.jpg"
+    }
+   ],
+   "views": 23351,
+   "likes": 184,
+   "bookmarks": 44,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Jeremybtc/status/2136819322412749295",
+    "length": 44,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136819322412749295"
+   },
    "resources": []
   },
   {
@@ -52298,6 +54897,42 @@
    "resources": []
   },
   {
+   "id": "2136879076984098888",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "实验性生成效果复现测试",
+    "en": "Experimental output replication test"
+   },
+   "creator": {
+    "handle": "ericinjective",
+    "name": "Eric Chen"
+   },
+   "original_post_url": "https://x.com/ericinjective/status/2136879076984098888",
+   "posted_at": "2026-12-26T17:37:27.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136878819269046274/img/gN5CR78xKIB2fxn7.jpg"
+    }
+   ],
+   "views": 22706,
+   "likes": 290,
+   "bookmarks": 103,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Ada"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132398050991567064",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -53088,6 +55723,42 @@
    "resources": []
   },
   {
+   "id": "2136824969283920283",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "自建渲染引擎演示",
+    "en": "Custom rendering engine demo"
+   },
+   "creator": {
+    "handle": "Angaisb_",
+    "name": "Angel 🎄"
+   },
+   "original_post_url": "https://x.com/Angaisb_/status/2136824969283920283",
+   "posted_at": "2026-12-26T14:02:27.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 24,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136823787534327808/img/RI-GMkOqgerj1H5B.jpg"
+    }
+   ],
+   "views": 22251,
+   "likes": 372,
+   "bookmarks": 148,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132719203954380890",
    "category": "ui",
    "reasoning_effort": [],
@@ -53230,6 +55901,42 @@
    "bookmarks": 171,
    "views_checked_at": "2026-12-17T08:46:46.506Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136811649474375863",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "跳跃骷髅游戏原型",
+    "en": "Jumping skeleton game prototype"
+   },
+   "creator": {
+    "handle": "souljazyczu",
+    "name": "rowny gosc"
+   },
+   "original_post_url": "https://x.com/souljazyczu/status/2136811649474375863",
+   "posted_at": "2026-12-26T13:09:31.000Z",
+   "language": "pl",
+   "media": [
+    {
+     "type": "video",
+     "width": 648,
+     "height": 648,
+     "duration_seconds": 19,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136811617857736704/img/_S7O1vLEGziGN7Rf.jpg"
+    }
+   ],
+   "views": 22184,
+   "likes": 1226,
+   "bookmarks": 70,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -53779,6 +56486,40 @@
    "likes": 517,
    "bookmarks": 64,
    "views_checked_at": "2026-12-17T19:08:00.752Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136842037894984093",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 头发建模尝试",
+    "en": "3D hair modeling attempt"
+   },
+   "creator": {
+    "handle": "0xCheshire",
+    "name": "柴郡🔔｜Crypto+AI Plus"
+   },
+   "original_post_url": "https://x.com/0xCheshire/status/2136842037894984093",
+   "posted_at": "2026-12-26T15:10:17.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 3496,
+     "height": 1852,
+     "duration_seconds": 7,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136841896442175488/img/6hyqRyz0v_1dZx1E.jpg"
+    }
+   ],
+   "views": 21904,
+   "likes": 126,
+   "bookmarks": 172,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -55003,6 +57744,40 @@
    "resources": []
   },
   {
+   "id": "2136879850619322677",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "约翰内斯堡城市 3D 场景",
+    "en": "Johannesburg city 3D scene"
+   },
+   "creator": {
+    "handle": "Conor_D_Dart",
+    "name": "Conor Dart"
+   },
+   "original_post_url": "https://x.com/Conor_D_Dart/status/2136879850619322677",
+   "posted_at": "2026-12-26T17:40:32.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 1920,
+     "duration_seconds": 44,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136879262418300928/img/SwxmtfoTCMPKhHNr.jpg"
+    }
+   ],
+   "views": 21311,
+   "likes": 482,
+   "bookmarks": 206,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132081178564071631",
    "category": "motion",
    "reasoning_effort": [],
@@ -55044,6 +57819,44 @@
     "length": 95,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132081178564071631"
    },
+   "resources": []
+  },
+  {
+   "id": "2136409860547944834",
+   "category": "motion",
+   "reasoning_effort": [
+    "xhigh"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "一键生成角色动画演示",
+    "en": "One-click character animation demo"
+   },
+   "creator": {
+    "handle": "dycwjb5992363",
+    "name": "TY"
+   },
+   "original_post_url": "https://x.com/dycwjb5992363/status/2136409860547944834",
+   "posted_at": "2026-12-25T10:32:57.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 33,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136409549452238848/img/BYjTJWHaJ5_rLfps.jpg"
+    }
+   ],
+   "views": 21252,
+   "likes": 323,
+   "bookmarks": 383,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Codex"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -55443,6 +58256,40 @@
    "resources": []
   },
   {
+   "id": "2136388942123733263",
+   "category": "mechanics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "机械滚球鼠标原理 3D 交互动画",
+    "en": "Interactive 3D mechanical ball mouse cutaway"
+   },
+   "creator": {
+    "handle": "HoodyLiu",
+    "name": "Hoody"
+   },
+   "original_post_url": "https://x.com/HoodyLiu/status/2136388942123733263",
+   "posted_at": "2026-12-25T09:09:50.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 3388,
+     "height": 1336,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136381901095178240/img/UQ2vtTlm2KhKezCc.jpg"
+    }
+   ],
+   "views": 20954,
+   "likes": 107,
+   "bookmarks": 62,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2134303698331316597",
    "category": "scene3d",
    "reasoning_effort": [
@@ -55517,6 +58364,45 @@
    "views_checked_at": "2026-12-24T01:27:03.646Z",
    "tools_reported": [
     "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136958530749932008",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "古城尼尼微三维角色扮演游戏场景",
+    "en": "Ancient Nineveh RPG world in three.js"
+   },
+   "creator": {
+    "handle": "MannyIzi",
+    "name": "Emmanuel Izilov"
+   },
+   "original_post_url": "https://x.com/MannyIzi/status/2136958530749932008",
+   "posted_at": "2026-12-26T22:53:11.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 804,
+     "duration_seconds": 42,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136957133618913280/img/OD6n7mvVoYi7E5lJ.jpg"
+    }
+   ],
+   "views": 20863,
+   "likes": 200,
+   "bookmarks": 106,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -55659,6 +58545,42 @@
    "bookmarks": 306,
    "views_checked_at": "2026-12-17T07:03:20.238Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136812634116907444",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "1997 年重庆 3D 场景重建",
+    "en": "1997 Chongqing 3D reconstruction"
+   },
+   "creator": {
+    "handle": "TqMiracle18260",
+    "name": "深海的鱼"
+   },
+   "original_post_url": "https://x.com/TqMiracle18260/status/2136812634116907444",
+   "posted_at": "2026-12-26T13:13:26.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 960,
+     "duration_seconds": 72,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136810422305210368/img/l2QCaGqcfIebuDqE.jpg"
+    }
+   ],
+   "views": 20769,
+   "likes": 178,
+   "bookmarks": 54,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Blender"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -55880,6 +58802,82 @@
     "Stable Audio 3",
     "Claude Code",
     "Codex"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136815208278671557",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 购物中心",
+    "en": "Interactive 3D shopping mall"
+   },
+   "creator": {
+    "handle": "HamidoAI1",
+    "name": "Hamido"
+   },
+   "original_post_url": "https://x.com/HamidoAI1/status/2136815208278671557",
+   "posted_at": "2026-12-26T13:23:40.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 29,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136814924533833728/img/9FeFcYTQ_fiJJJF-.jpg"
+    }
+   ],
+   "views": 20646,
+   "likes": 292,
+   "bookmarks": 276,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/HamidoAI1/status/2136815208278671557",
+    "length": 37,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136815208278671557"
+   },
+   "resources": []
+  },
+  {
+   "id": "2136375089352659264",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 赛车游戏预览",
+    "en": "3D racing game preview"
+   },
+   "creator": {
+    "handle": "PatrickJS",
+    "name": "PatrickJS"
+   },
+   "original_post_url": "https://x.com/PatrickJS/status/2136375089352659264",
+   "posted_at": "2026-12-25T08:14:47.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136374660849868800/img/eKZuceZPmT_9fuwd.jpg"
+    }
+   ],
+   "views": 20622,
+   "likes": 274,
+   "bookmarks": 38,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -57690,6 +60688,82 @@
    "resources": []
   },
   {
+   "id": "2136382912916566426",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "相同提示词的双模型输出对比",
+    "en": "Side-by-side output from identical prompt"
+   },
+   "creator": {
+    "handle": "ShawnCT_",
+    "name": "Shawn"
+   },
+   "original_post_url": "https://x.com/ShawnCT_/status/2136382912916566426",
+   "posted_at": "2026-12-25T08:45:53.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 576,
+     "height": 1024,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136382877684449280/img/HePEzicFze5HCK1x.jpg"
+    }
+   ],
+   "views": 19418,
+   "likes": 144,
+   "bookmarks": 12,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136676201418678738",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "自研 C++引擎 3D 游戏世界",
+    "en": "Custom C++ engine 3D game world"
+   },
+   "creator": {
+    "handle": "eigarrido",
+    "name": "Ernesto Garrido"
+   },
+   "original_post_url": "https://x.com/eigarrido/status/2136676201418678738",
+   "posted_at": "2026-12-26T04:11:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 120,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136675760148537344/img/Xj2wycMDz0-SVRUK.jpg"
+    }
+   ],
+   "views": 19418,
+   "likes": 318,
+   "bookmarks": 131,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131577603496837252",
    "category": "sim",
    "reasoning_effort": [],
@@ -58828,6 +61902,63 @@
    "resources": []
   },
   {
+   "id": "2136417420533477563",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码打造的章鱼 3D 动画",
+    "en": "Code-built 3D octopus animation"
+   },
+   "creator": {
+    "handle": "takuyajodai",
+    "name": "Takuya Jodai | JD"
+   },
+   "original_post_url": "https://x.com/takuyajodai/status/2136417420533477563",
+   "posted_at": "2026-12-25T11:03:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 1760,
+     "duration_seconds": 19,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136298528070934528/img/QXjY3qP3n-LG6x4A.jpg"
+    },
+    {
+     "type": "photo",
+     "width": 3840,
+     "height": 1760,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWoTAvaMAAz1ji?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3840,
+     "height": 1760,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWoZL7agAAmk4j?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 3840,
+     "height": 1760,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWoepDbwAAUSi8?format=jpg&name=small"
+    }
+   ],
+   "views": 18768,
+   "likes": 401,
+   "bookmarks": 297,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131484907197333872",
    "category": "ui",
    "reasoning_effort": [],
@@ -58945,6 +62076,44 @@
    "resources": []
   },
   {
+   "id": "2136657695772185018",
+   "category": "video",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "通过 MCP 在 Premiere Pro 中剪辑视频",
+    "en": "Video editing in Premiere Pro via MCP"
+   },
+   "creator": {
+    "handle": "The_Alex",
+    "name": "Alex"
+   },
+   "original_post_url": "https://x.com/The_Alex/status/2136657695772185018",
+   "posted_at": "2026-12-26T02:57:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 44,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136657647994814464/img/7N18ZoIHi62FE6-Y.jpg"
+    }
+   ],
+   "views": 18705,
+   "likes": 263,
+   "bookmarks": 195,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Premiere Pro",
+    "MCP",
+    "Codex"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132755076104228933",
    "category": "motion",
    "reasoning_effort": [],
@@ -59049,6 +62218,48 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136918323225120867",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "保时捷 911 网页驾驶游戏",
+    "en": "Porsche 911 GT3 browser driving game"
+   },
+   "creator": {
+    "handle": "bentdoai",
+    "name": "bent"
+   },
+   "original_post_url": "https://x.com/bentdoai/status/2136918323225120867",
+   "posted_at": "2026-12-26T20:13:24.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 46,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136903759380856832/img/4dLvhdLezptEwzI2.jpg"
+    }
+   ],
+   "views": 18637,
+   "likes": 264,
+   "bookmarks": 216,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/bentdoai/status/2136918323225120867",
+    "length": 71,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136918323225120867"
+   },
    "resources": []
   },
   {
@@ -59274,6 +62485,46 @@
    "resources": []
   },
   {
+   "id": "2136943509068550591",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "网页冲浪游戏",
+    "en": "Browser-based surfing game"
+   },
+   "creator": {
+    "handle": "arxneo14",
+    "name": "aman"
+   },
+   "original_post_url": "https://x.com/arxneo14/status/2136943509068550591",
+   "posted_at": "2026-12-26T21:53:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 21,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136943307741868032/img/DI-ZTMkSzrBuPJCu.jpg"
+    }
+   ],
+   "views": 18524,
+   "likes": 129,
+   "bookmarks": 43,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/arxneo14/status/2136943509068550591",
+    "length": 38,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136943509068550591"
+   },
+   "resources": []
+  },
+  {
    "id": "2133195266119594305",
    "category": "ui",
    "reasoning_effort": [],
@@ -59374,6 +62625,40 @@
     "Codex",
     "Figma"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136317289595375918",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "GTA 风格上海开放世界游戏原型",
+    "en": "GTA-style Shanghai open-world game prototype"
+   },
+   "creator": {
+    "handle": "bkingfilm",
+    "name": "BK｜Game Documentaries"
+   },
+   "original_post_url": "https://x.com/bkingfilm/status/2136317289595375918",
+   "posted_at": "2026-12-25T04:25:07.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136317246456946688/img/hQljcdxPXDJ_HGYw.jpg"
+    }
+   ],
+   "views": 18458,
+   "likes": 161,
+   "bookmarks": 96,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -60320,6 +63605,42 @@
    "bookmarks": 44,
    "views_checked_at": "2026-12-23T09:44:36.616Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136548029402693768",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式融化冰棒与足部物理效果",
+    "en": "Interactive melting ice pop and foot study"
+   },
+   "creator": {
+    "handle": "MENGYIZHANG10",
+    "name": "Zack Z"
+   },
+   "original_post_url": "https://x.com/MENGYIZHANG10/status/2136548029402693768",
+   "posted_at": "2026-12-25T19:42:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 900,
+     "duration_seconds": 46,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136547969843560449/img/fPQU7Q5HXCOuDLQq.jpg"
+    }
+   ],
+   "views": 18086,
+   "likes": 407,
+   "bookmarks": 238,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -62266,6 +65587,40 @@
    "resources": []
   },
   {
+   "id": "2136954871257403874",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "复古俯视角角色扮演游戏",
+    "en": "Classic CRPG-style indie game"
+   },
+   "creator": {
+    "handle": "voorloopnul",
+    "name": "Ricardo Pascal"
+   },
+   "original_post_url": "https://x.com/voorloopnul/status/2136954871257403874",
+   "posted_at": "2026-12-26T22:38:38.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136953999660122112/img/c_i2V8UFACpoCHnN.jpg"
+    }
+   ],
+   "views": 16914,
+   "likes": 494,
+   "bookmarks": 151,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131915514624549293",
    "category": "video",
    "reasoning_effort": [],
@@ -62488,6 +65843,42 @@
     "Exact"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2137010006268780699",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "室内机器人 MR-04 三维角色",
+    "en": "Indoor robot MR-04 3D character"
+   },
+   "creator": {
+    "handle": "routeking_",
+    "name": "公路之王"
+   },
+   "original_post_url": "https://x.com/routeking_/status/2137010006268780699",
+   "posted_at": "2026-12-27T02:17:43.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137009475114680321/img/kK9-b4A30xZe3KLl.jpg"
+    }
+   ],
+   "views": 16800,
+   "likes": 196,
+   "bookmarks": 97,
+   "views_checked_at": "2026-12-28T02:39:29.766Z",
+   "tools_reported": [
+    "Blender 5.3"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -62859,6 +66250,46 @@
    "resources": []
   },
   {
+   "id": "2136526603975057656",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Roblox 游戏用户界面",
+    "en": "Roblox game user interface"
+   },
+   "creator": {
+    "handle": "ywwwvk",
+    "name": "y"
+   },
+   "original_post_url": "https://x.com/ywwwvk/status/2136526603975057656",
+   "posted_at": "2026-12-25T18:16:51.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 21,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136523741689430016/img/19y3FEUzGtxLmGBM.jpg"
+    }
+   ],
+   "views": 16622,
+   "likes": 214,
+   "bookmarks": 156,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude",
+    "Opus",
+    "Roblox"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2135850995636728037",
    "category": "ui",
    "reasoning_effort": [],
@@ -63033,6 +66464,40 @@
     "Unreal"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136736652894613550",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "可交互几何动点题动画课堂",
+    "en": "Interactive geometry problem classroom"
+   },
+   "creator": {
+    "handle": "Xiemaimai610",
+    "name": "谢麦麦"
+   },
+   "original_post_url": "https://x.com/Xiemaimai610/status/2136736652894613550",
+   "posted_at": "2026-12-26T08:11:31.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2362,
+     "height": 966,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136735208762466304/img/pmunMl-TUQFEiQwI.jpg"
+    }
+   ],
+   "views": 16543,
+   "likes": 145,
+   "bookmarks": 110,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -63360,6 +66825,51 @@
    "resources": []
   },
   {
+   "id": "2136579445209055630",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "网页端海军撞船大乱斗游戏",
+    "en": "Browser naval demolition derby game"
+   },
+   "creator": {
+    "handle": "vib3coded",
+    "name": "Vib3Coded"
+   },
+   "original_post_url": "https://x.com/vib3coded/status/2136579445209055630",
+   "posted_at": "2026-12-25T21:46:50.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136578520780263424/img/JRDKFb8tadFh6f_7.jpg"
+    }
+   ],
+   "views": 16359,
+   "likes": 315,
+   "bookmarks": 214,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "JavaScript",
+    "Three.js",
+    "WebGL",
+    "Web Audio"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/vib3coded/status/2136579533642080438",
+    "length": 1678,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136579445209055630"
+   },
+   "resources": []
+  },
+  {
    "id": "2132873517087457663",
    "category": "video",
    "reasoning_effort": [],
@@ -63392,6 +66902,119 @@
     "Suno"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136509856756408661",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "单提示词 Blender 3D 场景",
+    "en": "Single-prompt Blender 3D scene"
+   },
+   "creator": {
+    "handle": "Yurashah",
+    "name": "Yurash"
+   },
+   "original_post_url": "https://x.com/Yurashah/status/2136509856756408661",
+   "posted_at": "2026-12-25T17:10:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136509813961920512/img/0Io_oPEVIg9nzUox.jpg"
+    }
+   ],
+   "views": 16331,
+   "likes": 145,
+   "bookmarks": 140,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136602431362576801",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "用实体手电筒控制光影的 3D 场景",
+    "en": "3D scene lit by real pocket flashlight"
+   },
+   "creator": {
+    "handle": "AmirMushich",
+    "name": "AmirMušić"
+   },
+   "original_post_url": "https://x.com/AmirMushich/status/2136602431362576801",
+   "posted_at": "2026-12-25T23:18:10.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 7,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136600507305062400/img/MwBqJnKyw_0Nw7EO.jpg"
+    }
+   ],
+   "views": 16310,
+   "likes": 293,
+   "bookmarks": 139,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136823652460933265",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "科技哥特风动作角色扮演游戏",
+    "en": "Techno-gothic ARPG town and combat"
+   },
+   "creator": {
+    "handle": "georgevibing",
+    "name": "George Kal"
+   },
+   "original_post_url": "https://x.com/georgevibing/status/2136823652460933265",
+   "posted_at": "2026-12-26T13:57:13.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 35,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136823568440635392/img/ipvpoNEJ6ytjU3_d.jpg"
+    }
+   ],
+   "views": 16303,
+   "likes": 389,
+   "bookmarks": 246,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -63829,6 +67452,40 @@
    "tools_reported": [
     "Claude Opus 5.5"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136994543048528330",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "解压点击小游戏",
+    "en": "Casual stress-relief popping mini-game"
+   },
+   "creator": {
+    "handle": "kazegogogo",
+    "name": "Kaze"
+   },
+   "original_post_url": "https://x.com/kazegogogo/status/2136994543048528330",
+   "posted_at": "2026-12-27T01:16:17.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1122,
+     "height": 1402,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/media/HafK_jrXoAAD1sA.jpg"
+    }
+   ],
+   "views": 16061,
+   "likes": 147,
+   "bookmarks": 124,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -64520,6 +68177,42 @@
     "XGRIDS"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136772498054406312",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "虚幻引擎实时物理游戏",
+    "en": "Unreal Engine physics game"
+   },
+   "creator": {
+    "handle": "itsnurettin",
+    "name": "Nuri"
+   },
+   "original_post_url": "https://x.com/itsnurettin/status/2136772498054406312",
+   "posted_at": "2026-12-26T10:33:57.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 16,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136771867654373376/img/tKUh-6E5f8UGWy1A.jpg"
+    }
+   ],
+   "views": 15739,
+   "likes": 102,
+   "bookmarks": 60,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Unreal Engine"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -67419,6 +71112,42 @@
    "resources": []
   },
   {
+   "id": "2136536217214742843",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "带细节赛道的拉力赛车游戏",
+    "en": "Rally racing game with detailed circuits"
+   },
+   "creator": {
+    "handle": "antonioleivag",
+    "name": "Antonio Leiva"
+   },
+   "original_post_url": "https://x.com/antonioleivag/status/2136536217214742843",
+   "posted_at": "2026-12-25T18:55:03.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 59,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136536062516203520/img/o2n6CRHemvs_67PZ.jpg"
+    }
+   ],
+   "views": 14270,
+   "likes": 214,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Godot"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132436570321859065",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -68266,6 +71995,44 @@
    "bookmarks": 89,
    "views_checked_at": "2026-12-25T01:24:08.644Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136961242355073163",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "游戏视觉特效动画",
+    "en": "Game VFX animations"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2136961242355073163",
+   "posted_at": "2026-12-26T23:03:57.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136960800015208448/img/4ObjLHgeiBb26JUF.jpg"
+    }
+   ],
+   "views": 13879,
+   "likes": 226,
+   "bookmarks": 164,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -70240,6 +74007,42 @@
    "resources": []
   },
   {
+   "id": "2136524155248062867",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "三个 Three.js 三维场景",
+    "en": "Three 3D scenes in Three.js"
+   },
+   "creator": {
+    "handle": "Bhavani_00007",
+    "name": "Bhavy☄️"
+   },
+   "original_post_url": "https://x.com/Bhavani_00007/status/2136524155248062867",
+   "posted_at": "2026-12-25T18:07:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136523037617070080/img/ICVYsZG9FLCDcoSM.jpg"
+    }
+   ],
+   "views": 13032,
+   "likes": 257,
+   "bookmarks": 77,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131649269908300210",
    "category": "sim",
    "reasoning_effort": [],
@@ -70305,6 +74108,43 @@
    "tools_reported": [
     "Three.js",
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136799739278655654",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 角色捏脸模型",
+    "en": "3D character face modeling"
+   },
+   "creator": {
+    "handle": "akokoi1",
+    "name": "WY"
+   },
+   "original_post_url": "https://x.com/akokoi1/status/2136799739278655654",
+   "posted_at": "2026-12-26T12:22:12.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1416,
+     "height": 1080,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136798274443194368/img/fVbJwCeiigXZ92T0.jpg"
+    }
+   ],
+   "views": 13011,
+   "likes": 178,
+   "bookmarks": 178,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "ChatGPT"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -71077,6 +74917,48 @@
    "resources": []
   },
   {
+   "id": "2136312713643004330",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "星际迷航风格 3D 网页科幻游戏",
+    "en": "Star Trek inspired 3D browser sci-fi game"
+   },
+   "creator": {
+    "handle": "danmastrow",
+    "name": "danmastrow"
+   },
+   "original_post_url": "https://x.com/danmastrow/status/2136312713643004330",
+   "posted_at": "2026-12-25T04:06:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2136312663764328448/pu/img/7tLUtYbtP5gHdCSC.jpg"
+    }
+   ],
+   "views": 12693,
+   "likes": 164,
+   "bookmarks": 64,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Claude 5.6",
+    "WebAssembly",
+    "WebGPU",
+    "Emscripten",
+    "Slang"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132903977138176114",
    "category": "motion",
    "reasoning_effort": [],
@@ -71107,6 +74989,43 @@
    "views_checked_at": "2026-12-17T19:08:00.752Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136990497344532601",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "开发中的游戏原型",
+    "en": "Game prototype in development"
+   },
+   "creator": {
+    "handle": "babo_dark",
+    "name": "t.t.@個人開発(趣味友アプリとその他アプリ)"
+   },
+   "original_post_url": "https://x.com/babo_dark/status/2136990497344532601",
+   "posted_at": "2026-12-27T01:00:12.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 88,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136990107936997376/img/5He5S9SclQf-WUJX.jpg"
+    }
+   ],
+   "views": 12681,
+   "likes": 208,
+   "bookmarks": 99,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Gemini 4 Neon"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -71840,6 +75759,40 @@
    "resources": []
   },
   {
+   "id": "2136844506292985947",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "NES 卡丁车竞速技术演示",
+    "en": "NES kart racing tech demo"
+   },
+   "creator": {
+    "handle": "benjedwards",
+    "name": "Benj Edwards"
+   },
+   "original_post_url": "https://x.com/benjedwards/status/2136844506292985947",
+   "posted_at": "2026-12-26T15:20:05.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136844203363606528/img/4AnqeGrUgzN3P5TI.jpg"
+    }
+   ],
+   "views": 12408,
+   "likes": 467,
+   "bookmarks": 100,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131874732551094766",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -72176,6 +76129,51 @@
    "resources": []
   },
   {
+   "id": "2136751303359701451",
+   "category": "video",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "基于粗剪的音乐视频剪辑",
+    "en": "Music video edit from rough cut"
+   },
+   "creator": {
+    "handle": "MiraMusic_AI",
+    "name": "MiraMusic"
+   },
+   "original_post_url": "https://x.com/MiraMusic_AI/status/2136751303359701451",
+   "posted_at": "2026-12-26T09:09:44.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 960,
+     "height": 540,
+     "duration_seconds": 128,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136750067071815681/img/Vez7pzJGqjQZSpS8.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 128,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136750119479656448/img/NqAr4x3p9gyR6gVC.jpg"
+    }
+   ],
+   "views": 12250,
+   "likes": 174,
+   "bookmarks": 113,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132728979769397463",
    "category": "game",
    "reasoning_effort": [],
@@ -72217,6 +76215,64 @@
     "length": 440,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132728979769397463"
    },
+   "resources": []
+  },
+  {
+   "id": "2136904797714526509",
+   "category": "ui",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 UI 组件动画合集",
+    "en": "Interactive UI widget animations"
+   },
+   "creator": {
+    "handle": "heyyashd",
+    "name": "Yash"
+   },
+   "original_post_url": "https://x.com/heyyashd/status/2136904797714526509",
+   "posted_at": "2026-12-26T19:19:40.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1440,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136904326077685760/img/1MEfCGJbyErgusV4.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1440,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136904360965910528/img/NiyuM96pZzu04GRY.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1440,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136904411058462720/img/43_Wy90l-iBlVhiT.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1440,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136904441878237184/img/nBLiGNqgdBtf8p4g.jpg"
+    }
+   ],
+   "views": 12242,
+   "likes": 102,
+   "bookmarks": 169,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Antigravity",
+    "Hydrogen"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -72774,6 +76830,40 @@
     "length": 997,
     "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132091969241243897"
    },
+   "resources": []
+  },
+  {
+   "id": "2136556567994458260",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "简单物理模拟",
+    "en": "Simple physics simulation"
+   },
+   "creator": {
+    "handle": "AmirMushich",
+    "name": "AmirMušić"
+   },
+   "original_post_url": "https://x.com/AmirMushich/status/2136556567994458260",
+   "posted_at": "2026-12-25T20:15:55.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 2560,
+     "duration_seconds": 28,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136555891361034240/img/WH4n-wAH2xrMolJw.jpg"
+    }
+   ],
+   "views": 12054,
+   "likes": 146,
+   "bookmarks": 82,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -73490,6 +77580,42 @@
    "resources": []
   },
   {
+   "id": "2136876416264507647",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "VRChat 3D 虚拟世界",
+    "en": "VRChat 3D world"
+   },
+   "creator": {
+    "handle": "Kou___VRC",
+    "name": "Kou"
+   },
+   "original_post_url": "https://x.com/Kou___VRC/status/2136876416264507647",
+   "posted_at": "2026-12-26T17:26:53.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136875833822482432/img/36Tk6QxOJXK946IU.jpg"
+    }
+   ],
+   "views": 11829,
+   "likes": 386,
+   "bookmarks": 191,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "VRChat"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131753865142022325",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -74083,6 +78209,42 @@
     "Blender"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136572262295973942",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "《复仇者联盟》电影片段 Blender 复刻",
+    "en": "Avengers Doomsday scene recreation in Blender"
+   },
+   "creator": {
+    "handle": "hridyaagrawal",
+    "name": "Hridya"
+   },
+   "original_post_url": "https://x.com/hridyaagrawal/status/2136572262295973942",
+   "posted_at": "2026-12-25T21:18:17.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136568863621791745/img/hbyQaUTtn098SqEo.jpg"
+    }
+   ],
+   "views": 11523,
+   "likes": 101,
+   "bookmarks": 70,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -76464,6 +80626,40 @@
    "tools_reported": [
     "Blender"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136629592655905221",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "移动端无限岛屿渲染测试",
+    "en": "Mobile infinite island rendering test"
+   },
+   "creator": {
+    "handle": "alexfredo87",
+    "name": "Alex"
+   },
+   "original_post_url": "https://x.com/alexfredo87/status/2136629592655905221",
+   "posted_at": "2026-12-26T01:06:06.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 89,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136628903749771264/img/DiSKN4w7XCyrNA-w.jpg"
+    }
+   ],
+   "views": 10745,
+   "likes": 203,
+   "bookmarks": 107,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -78957,6 +83153,44 @@
    "resources": []
   },
   {
+   "id": "2136333620952641992",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "用代码将四张静帧制作成短片",
+    "en": "Turning four stills into movies using code"
+   },
+   "creator": {
+    "handle": "neeraj7105",
+    "name": "Neeraj"
+   },
+   "original_post_url": "https://x.com/neeraj7105/status/2136333620952641992",
+   "posted_at": "2026-12-25T05:30:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 814,
+     "duration_seconds": 36,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136318753206083584/img/6EVeiZz2Kl8x-vNC.jpg"
+    }
+   ],
+   "views": 10002,
+   "likes": 119,
+   "bookmarks": 14,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2134628140555104384",
    "category": "physics",
    "reasoning_effort": [],
@@ -79530,6 +83764,43 @@
    "views_checked_at": "2026-12-17T13:46:40.397Z",
    "tools_reported": [
     "GPT-6.2 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136609577093263579",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "塞维利亚帝国游戏",
+    "en": "Age of Seville game"
+   },
+   "creator": {
+    "handle": "jelukas89",
+    "name": "Jesús Lucas"
+   },
+   "original_post_url": "https://x.com/jelukas89/status/2136609577093263579",
+   "posted_at": "2026-12-25T23:46:34.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136609378115457024/img/e1xy5VTObuY74Olc.jpg"
+    }
+   ],
+   "views": 9742,
+   "likes": 112,
+   "bookmarks": 48,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "ElevenLabs",
+    "Sound"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -80160,6 +84431,45 @@
    "resources": []
   },
   {
+   "id": "2136671980342366288",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "可探索的 3D 坦蒂夫四号飞船内部",
+    "en": "Playable 3D Tantive IV ship interior"
+   },
+   "creator": {
+    "handle": "ChrisGPT",
+    "name": "Chris"
+   },
+   "original_post_url": "https://x.com/ChrisGPT/status/2136671980342366288",
+   "posted_at": "2026-12-26T03:54:32.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 1440,
+     "duration_seconds": 38,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671932355342336/img/HnyrPCs3v4fYdREs.jpg"
+    }
+   ],
+   "views": 9558,
+   "likes": 121,
+   "bookmarks": 25,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "JavaScript",
+    "Three.js",
+    "Godot",
+    "GPT Ada"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132443036106027412",
    "category": "motion",
    "reasoning_effort": [],
@@ -80611,6 +84921,40 @@
     "WebGL"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136303203960656261",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 浏览器游戏重制",
+    "en": "3D browser game recreation"
+   },
+   "creator": {
+    "handle": "Jackson77li",
+    "name": "Jackson li"
+   },
+   "original_post_url": "https://x.com/Jackson77li/status/2136303203960656261",
+   "posted_at": "2026-12-25T03:29:09.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136302779312513024/img/GdBOyM6gFZ4fRNN2.jpg"
+    }
+   ],
+   "views": 9437,
+   "likes": 114,
+   "bookmarks": 73,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -83153,6 +87497,46 @@
    "resources": []
   },
   {
+   "id": "2136581543560614250",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "代码渲染的超写实场景",
+    "en": "Ultra-realistic code-rendered scene"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2136581543560614250",
+   "posted_at": "2026-12-25T21:55:10.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1536,
+     "height": 768,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136581509733572608/img/sDlhVlamiygxK63A.jpg"
+    }
+   ],
+   "views": 8616,
+   "likes": 131,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/RezAIT00/status/2136581543560614250",
+    "length": 86,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136581543560614250"
+   },
+   "resources": []
+  },
+  {
    "id": "2133939028621689321",
    "category": "video",
    "reasoning_effort": [],
@@ -84169,6 +88553,44 @@
    "resources": []
   },
   {
+   "id": "2136955465762279529",
+   "category": "motion",
+   "reasoning_effort": [
+    "high"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "代码生成的 3D 音乐动画短片",
+    "en": "Code-generated 3D animated short with music"
+   },
+   "creator": {
+    "handle": "mark_k",
+    "name": "Mark Kretschmann"
+   },
+   "original_post_url": "https://x.com/mark_k/status/2136955465762279529",
+   "posted_at": "2026-12-26T22:41:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136954630273740800/img/0AqoovjkKSKpzo2D.jpg"
+    }
+   ],
+   "views": 8187,
+   "likes": 113,
+   "bookmarks": 46,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "BLOODSHOT"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131815048704057476",
    "category": "physics",
    "reasoning_effort": [],
@@ -84313,6 +88735,51 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136904360680370295",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "风雪中的 3D 羽毛飞鸟场景",
+    "en": "3D feathered bird in wind and snow"
+   },
+   "creator": {
+    "handle": "0xGoldTooth",
+    "name": "goldtooth.exe"
+   },
+   "original_post_url": "https://x.com/0xGoldTooth/status/2136904360680370295",
+   "posted_at": "2026-12-26T19:17:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1280,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136894322788200448/img/6RplFeR3WYNZ8Jv_.jpg"
+    }
+   ],
+   "views": 8135,
+   "likes": 212,
+   "bookmarks": 127,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xGoldTooth/status/2136904367001235533",
+    "length": 285,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136904360680370295"
+   },
    "resources": []
   },
   {
@@ -84601,6 +89068,40 @@
    "likes": 121,
    "bookmarks": 53,
    "views_checked_at": "2026-12-23T08:47:50.283Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136668255117095269",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "机甲战斗游戏对战展示",
+    "en": "Mech combat game battle gallery"
+   },
+   "creator": {
+    "handle": "AieAiillust",
+    "name": "藍江@AIart"
+   },
+   "original_post_url": "https://x.com/AieAiillust/status/2136668255117095269",
+   "posted_at": "2026-12-26T03:39:44.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 60,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136665150212194304/img/hSJ7VX0KSQrMf0O-.jpg"
+    }
+   ],
+   "views": 8029,
+   "likes": 205,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -85725,6 +90226,42 @@
    "resources": []
   },
   {
+   "id": "2136911444528500816",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "带有动态天气的达契亚拉力赛车网页游戏",
+    "en": "Dacia rally browser game with dynamic weather"
+   },
+   "creator": {
+    "handle": "theducuraducu",
+    "name": "RaduculNazdravan"
+   },
+   "original_post_url": "https://x.com/theducuraducu/status/2136911444528500816",
+   "posted_at": "2026-12-26T19:46:04.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 66,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136909642311602176/img/fW57dJdMHAqPxITJ.jpg"
+    }
+   ],
+   "views": 7638,
+   "likes": 235,
+   "bookmarks": 106,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2134621985376293160",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -86575,6 +91112,43 @@
    "resources": []
   },
   {
+   "id": "2136672839336100150",
+   "category": "motion",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "自述制作过程的 3D 动画播客",
+    "en": "3D animated podcast explaining its own creation"
+   },
+   "creator": {
+    "handle": "naufaldi",
+    "name": "λL-D1 | AI for Buzzer 🍉"
+   },
+   "original_post_url": "https://x.com/naufaldi/status/2136672839336100150",
+   "posted_at": "2026-12-26T03:57:57.000Z",
+   "language": "in",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 114,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136672759359115264/img/2UEXF65rP8QEoXDv.jpg"
+    }
+   ],
+   "views": 7479,
+   "likes": 196,
+   "bookmarks": 139,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2135328604921979368",
    "category": "game",
    "reasoning_effort": [],
@@ -87314,6 +91888,93 @@
    "resources": []
   },
   {
+   "id": "2136857799279985041",
+   "category": "physics",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "随小提琴协奏曲音高飞舞的蝴蝶物理模拟",
+    "en": "Butterfly flight physics synced to violin concerto"
+   },
+   "creator": {
+    "handle": "HomeiMiyashita",
+    "name": "宮下芳明 Homei Miyashita (Professor, Meiji University)"
+   },
+   "original_post_url": "https://x.com/HomeiMiyashita/status/2136857799279985041",
+   "posted_at": "2026-12-26T16:12:54.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 35,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136857741084012544/img/f2zkYMgFthx964Fe.jpg"
+    }
+   ],
+   "views": 7221,
+   "likes": 149,
+   "bookmarks": 62,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136278020029816837",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Godot 近战攻击与法术特效",
+    "en": "Melee attack and spell VFX in Godot"
+   },
+   "creator": {
+    "handle": "NymkinGame",
+    "name": "Nymkin Game"
+   },
+   "original_post_url": "https://x.com/NymkinGame/status/2136278020029816837",
+   "posted_at": "2026-12-25T01:49:04.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 11,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136276472247791616/img/u01bFYvsE2luPRrV.jpg"
+    },
+    {
+     "type": "photo",
+     "width": 1951,
+     "height": 1328,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWUQ-lbwAA9F9I?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1659,
+     "height": 1320,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWUQ-mbcAAa7rO?format=jpg&name=small"
+    }
+   ],
+   "views": 7201,
+   "likes": 132,
+   "bookmarks": 95,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Godot"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132220663373124089",
    "category": "scene3d",
    "reasoning_effort": [],
@@ -87417,6 +92078,42 @@
    "views_checked_at": "2026-12-17T15:54:36.575Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136835390807916658",
+   "category": "game",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "2000 年代波兰初中题材多人游戏",
+    "en": "2000s Polish middle school multiplayer game"
+   },
+   "creator": {
+    "handle": "Ambasador_EPP",
+    "name": "Konsolowy Ambasador"
+   },
+   "original_post_url": "https://x.com/Ambasador_EPP/status/2136835390807916658",
+   "posted_at": "2026-12-26T14:43:52.000Z",
+   "language": "pl",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 52,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaeQdP4XwAAzbh1.jpg"
+    }
+   ],
+   "views": 7148,
+   "likes": 289,
+   "bookmarks": 32,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Codex"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -88607,6 +93304,52 @@
     "Grok"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136649845742166035",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [
+    "claude",
+    "gemini"
+   ],
+   "title": {
+    "zh": "交互式市场数据 3D 海洋生态",
+    "en": "Interactive 3D ocean ecosystem for market data"
+   },
+   "creator": {
+    "handle": "jonmyers",
+    "name": "Jon Myers"
+   },
+   "original_post_url": "https://x.com/jonmyers/status/2136649845742166035",
+   "posted_at": "2026-12-26T02:26:34.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3362,
+     "height": 2128,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136647526266937344/img/-98kftu-3yjgjN63.jpg"
+    }
+   ],
+   "views": 6531,
+   "likes": 127,
+   "bookmarks": 27,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "ChatGPT Dot",
+    "T3 Code",
+    "Claude Opus 5.6",
+    "Gemini Neon",
+    "Blender",
+    "Three.js",
+    "WebGL",
+    "GLSL"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -90530,6 +95273,42 @@
    "resources": []
   },
   {
+   "id": "2136816462081781986",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "Blender 从零构建的 3D 场景",
+    "en": "3D scene built from scratch in Blender"
+   },
+   "creator": {
+    "handle": "Octoberry",
+    "name": "O🌷"
+   },
+   "original_post_url": "https://x.com/Octoberry/status/2136816462081781986",
+   "posted_at": "2026-12-26T13:28:39.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 308,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136815634474303488/img/-rfU_VCV9GvcX0e7.jpg"
+    }
+   ],
+   "views": 5790,
+   "likes": 122,
+   "bookmarks": 30,
+   "views_checked_at": "2026-12-28T01:57:50.088Z",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2134103123442708601",
    "category": "motion",
    "reasoning_effort": [],
@@ -92081,6 +96860,46 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136291304632205471",
+   "category": "scene3d",
+   "reasoning_effort": [],
+   "compared_with": [],
+   "title": {
+    "zh": "空间站极光场景",
+    "en": "Space station aurora scene"
+   },
+   "creator": {
+    "handle": "Crypto_146827",
+    "name": "Lin数字资产 ( 长期版 )"
+   },
+   "original_post_url": "https://x.com/Crypto_146827/status/2136291304632205471",
+   "posted_at": "2026-12-25T02:41:52.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 28,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaWhm_KbsAA-Hqa.jpg"
+    }
+   ],
+   "views": 5143,
+   "likes": 132,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-28T01:23:53.211Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Crypto_146827/status/2136291762696262028",
+    "length": 274,
+    "page_url": "https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136291304632205471"
+   },
    "resources": []
   },
   {

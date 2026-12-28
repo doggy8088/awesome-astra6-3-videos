@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2471** 个，原帖播放都过 5,000，合计 363,145,097 次播放；其中 **310** 个是和 Claude、Gemini 等模型的同题对比，**385** 个附作者公开的提示词（127 条完整提示词）。每天自动更新（最近一次：2026-12-27）。
+X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2597** 个，原帖播放都过 5,000，合计 375,929,563 次播放；其中 **346** 个是和 Claude、Gemini 等模型的同题对比，**398** 个附作者公开的提示词（133 条完整提示词）。每天自动更新（最近一次：2026-12-28）。
 
 在线浏览（点封面去 X 看原视频、提示词一键复制、按题材和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gpt-6-3-astra](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra)**
 
@@ -15,20 +15,20 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
   </tr>
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132172415530901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2132169273409970176/img/Zu8f0ceP7JfhoVrP.jpg" width="200" alt="纯视觉噪点构成的奔跑霸王龙错觉"></a><br><sub>纯视觉噪点构成的奔跑霸王龙错觉</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136484440435999135"><img src="https://pbs.twimg.com/amplify_video_thumb/2136484348031336448/img/quImwIoVVCpeRLMy.jpg" width="200" alt="Blender 重建对角巷砖墙开启动画"></a><br><sub>Blender 重建对角巷砖墙开启动画</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134071807774802021"><img src="https://pbs.twimg.com/amplify_video_thumb/2134071663352291328/img/eeUID_YDUmRdv9Rx.jpg" width="200" alt="初始与最终提示词生成的 Blender 3D 场景"></a><br><sub>初始与最终提示词生成的 Blender 3D 场景</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131672469563965539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672014297456640/img/cDz7hfHnA3bWZcvv.jpg" width="200" alt="带慢动作回放的视频测谎分析"></a><br><sub>带慢动作回放的视频测谎分析</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132477523631948176"><img src="https://pbs.twimg.com/amplify_video_thumb/2132477452559544321/img/OmTYJ-vmdpxWuxUc.jpg" width="200" alt="根据参考图雕刻 3D 角色模型"></a><br><sub>根据参考图雕刻 3D 角色模型</sub></td>
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（806） · [动画与动效](#动画与动效)（555） · [视频剪辑](#视频剪辑)（201） · [游戏](#游戏)（548） · [物理与材质](#物理与材质)（65） · [机械原理](#机械原理)（33） · [模拟系统](#模拟系统)（85） · [网页与界面](#网页与界面)（155） · [矢量绘图](#矢量绘图)（23）
+[3D 场景](#3d-场景)（845） · [动画与动效](#动画与动效)（572） · [视频剪辑](#视频剪辑)（205） · [游戏](#游戏)（591） · [物理与材质](#物理与材质)（73） · [机械原理](#机械原理)（37） · [模拟系统](#模拟系统)（88） · [网页与界面](#网页与界面)（162） · [矢量绘图](#矢量绘图)（24）
 
-- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 22 · xhigh 16 · high 14 · medium 2 · low 1
-- **同题对比的对象**：Claude 240 · Gemini 54 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · MiniMax 6 · Grok 5 · Kimi 4 · Qwen 4 · Meta Muse 1
+- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 23 · xhigh 17 · high 15 · medium 2 · low 1
+- **同题对比的对象**：Claude 275 · Gemini 57 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · Grok 7 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D 场景
 
-806 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+845 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -36,14 +36,14 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 | [基于个人特征的 Blender 迷幻视觉模拟](https://x.com/creatine_cycle/status/2131916056247849321) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131916056247849321) |
 | [圣家堂 144 年建造历程 3D 延时](https://x.com/krishnerkar/status/2131877531280347304) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131877531280347304) |
 | [海得拉巴微缩 3D 城市片头动画](https://x.com/saiyeniganti/status/2132312326116385243) | — | — | [@saiyeniganti](https://x.com/saiyeniganti) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132312326116385243) |
+| [Blender 重建对角巷砖墙开启动画](https://x.com/YamiOnAi/status/2136484440435999135) | — | Claude | [@YamiOnAi](https://x.com/YamiOnAi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136484440435999135) |
 | [初始与最终提示词生成的 Blender 3D 场景](https://x.com/semichenkko/status/2134071807774802021) | — | — | [@semichenkko](https://x.com/semichenkko) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134071807774802021) |
 | [极地探险队员绑定 3D 角色模型](https://x.com/shmopixbzn/status/2132580779712557136) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132580779712557136) |
 | [根据参考图雕刻 3D 角色模型](https://x.com/meent0/status/2132477523631948176) | — | Claude | [@meent0](https://x.com/meent0) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132477523631948176) |
-| [16 KiB 机器码 3D 粒子渲染与合成器演示](https://x.com/goodside/status/2132004419512549836) | — | — | [@goodside](https://x.com/goodside) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132004419512549836) |
 
 ## 动画与动效
 
-555 个作品 · [完整清单](cases/motion.zh-CN.md)
+572 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 视频剪辑
 
-201 个作品 · [完整清单](cases/video.zh-CN.md)
+205 个作品 · [完整清单](cases/video.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 游戏
 
-548 个作品 · [完整清单](cases/game.zh-CN.md)
+591 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 物理与材质
 
-65 个作品 · [完整清单](cases/physics.zh-CN.md)
+73 个作品 · [完整清单](cases/physics.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 机械原理
 
-33 个作品 · [完整清单](cases/mechanics.zh-CN.md)
+37 个作品 · [完整清单](cases/mechanics.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 模拟系统
 
-85 个作品 · [完整清单](cases/sim.zh-CN.md)
+88 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 网页与界面
 
-155 个作品 · [完整清单](cases/ui.zh-CN.md)
+162 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -148,22 +148,22 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 矢量绘图
 
-23 个作品 · [完整清单](cases/svg.zh-CN.md)
+24 个作品 · [完整清单](cases/svg.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [超级赛亚人 3 悟空绘制过程](https://x.com/teKa088/status/2131741919051137442) | — | — | [@teKa088](https://x.com/teKa088) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131741919051137442) |
 | [代码驱动绘画延时测试](https://x.com/toyxyz3/status/2132218594482352371) | — | — | [@toyxyz3](https://x.com/toyxyz3) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132218594482352371) |
+| [点击变化的交互式标志](https://x.com/yevheniytheape/status/2136419560152768918) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | — |
 | [纯代码控制笔刷绘制手部漫画](https://x.com/yygqdkqk/status/2131624025097203743) | — | — | [@yygqdkqk](https://x.com/yygqdkqk) | — |
 | [绘制一条龙](https://x.com/YxzRainy/status/2132454198902173949) | — | DeepSeek | [@YxzRainy](https://x.com/YxzRainy) | — |
 | [分层绘画与临摹画法对比](https://x.com/xulijian1994/status/2132814057614778681) | — | DeepSeek | [@xulijian1994](https://x.com/xulijian1994) | — |
 | [绘制蒙娜丽莎](https://x.com/ariszotle/status/2131879687697969270) | — | GPT-6.2 / GPT-6 | [@ariszotle](https://x.com/ariszotle) | — |
 | [双向图文字设计](https://x.com/redmond_Unity/status/2132004753957867612) | — | — | [@redmond_Unity](https://x.com/redmond_Unity) | — |
-| [在 Kleki 上绘制 DeepSeek Q 版吉祥物](https://x.com/ego_lite/status/2132491120886403384) | — | DeepSeek | [@ego_lite](https://x.com/ego_lite) | — |
 
 ## 收录标准
 
-- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-26）。只有截图的帖子不收。
+- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-28）。只有截图的帖子不收。
 - 作者自己写的正文说用了 GPT-6.3 Astra，只在引用别人帖子里提到的不算，Astra 6.3 只做了一小部分的也不算。只收它写代码做出来的东西和它剪的视频；Sora、Veo、Seedance 直接出的片不收。同题对比照收。
 - 推理档位按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

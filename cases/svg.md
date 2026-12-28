@@ -1,10 +1,11 @@
 # Vector drawings
 
-23 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+24 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Goku SSJ3 step-by-step drawing](https://x.com/teKa088/status/2131741919051137442) | — | — | [@teKa088](https://x.com/teKa088) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131741919051137442) |
+| [Interactive logo that changes on click](https://x.com/yevheniytheape/status/2136419560152768918) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | — |
 | [Code-controlled brush drawing of a hand](https://x.com/yygqdkqk/status/2131624025097203743) | — | — | [@yygqdkqk](https://x.com/yygqdkqk) | — |
 | [Drawing a dragon](https://x.com/YxzRainy/status/2132454198902173949) | — | DeepSeek | [@YxzRainy](https://x.com/YxzRainy) | — |
 | [Drawing process: layered vs contour tracing](https://x.com/xulijian1994/status/2132814057614778681) | — | DeepSeek | [@xulijian1994](https://x.com/xulijian1994) | — |

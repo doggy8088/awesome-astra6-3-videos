@@ -1,6 +1,6 @@
 # Video editing
 
-201 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+205 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [Real-time pose tracking overlay for dance video](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
 | [Video editing in DaVinci via MCP](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
 | [Edited video clip with sound effects](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
+| [Minato vs Sasuke clip edit](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
 | [Traditional VFX compositing on live footage](https://x.com/BenJ_2051/status/2132132541750727099) | — | — | [@BenJ_2051](https://x.com/BenJ_2051) | — |
 | [Video about Saudi Arabia](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
 | [Debug video of grass horizon culling system](https://x.com/Bk23544/status/2132438735132484026) | — | — | [@Bk23544](https://x.com/Bk23544) | — |
@@ -108,6 +109,7 @@
 | [Fight scene video edit with glowing effects](https://x.com/MasculineM7/status/2132409236630184015) | — | — | [@MasculineM7](https://x.com/MasculineM7) | — |
 | [NFL play analysis and edited breakdown video](https://x.com/eeshankulk/status/2132342445912604913) | — | — | [@eeshankulk](https://x.com/eeshankulk) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132342445912604913) |
 | [Knight spell CapCut cinematic edit](https://x.com/SaraAiworld/status/2131970310450876505) | — | — | [@SaraAiworld](https://x.com/SaraAiworld) | — |
+| [Music video for a reverse-sound track](https://x.com/Hizuru_Saito/status/2136386493081948451) | — | Claude | [@Hizuru_Saito](https://x.com/Hizuru_Saito) | — |
 | [Fast video editing workflow with CapCut](https://x.com/ai_ai_ailover/status/2132388901491012065) | — | — | [@ai_ai_ailover](https://x.com/ai_ai_ailover) | — |
 | [AR guitar note visualization and Super Saiyan effect](https://x.com/bilawalsidhu/status/2131780826962731116) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [Periodontal surgery explainer video](https://x.com/DentalAkimoto/status/2131590062173540512) | — | — | [@DentalAkimoto](https://x.com/DentalAkimoto) | — |
@@ -133,6 +135,7 @@
 | [Edited short film with project file](https://x.com/nanyuan0412/status/2132059770861588929) | — | — | [@nanyuan0412](https://x.com/nanyuan0412) | — |
 | [Rhythm game handcam video edit](https://x.com/Ya8328/status/2131526707152928920) | — | — | [@Ya8328](https://x.com/Ya8328) | — |
 | [Edited cyber fantasy video with foley and mixing](https://x.com/PocketScreenAI/status/2134481935468757138) | — | — | [@PocketScreenAI](https://x.com/PocketScreenAI) | — |
+| [Video editing in Premiere Pro via MCP](https://x.com/The_Alex/status/2136657695772185018) | — | — | [@The_Alex](https://x.com/The_Alex) | — |
 | [Continuous match-cut archive video edit](https://x.com/timourxyz/status/2131535063884218515) | — | — | [@timourxyz](https://x.com/timourxyz) | — |
 | [Music video edited from creator assets](https://x.com/otosa_vt/status/2131655955259757005) | — | — | [@otosa_vt](https://x.com/otosa_vt) | — |
 | [Flythrough video edit connecting viewpoints](https://x.com/maddieworks/status/2132124194104099232) | — | — | [@maddieworks](https://x.com/maddieworks) | — |
@@ -163,6 +166,7 @@
 | [Synced tennis match footage comparison](https://x.com/ricefield/status/2133453009191358492) | — | — | [@ricefield](https://x.com/ricefield) | — |
 | [Changing the spoken line in a self-recorded clip](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [Automated video editing via Premiere Pro MCP](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
+| [Music video edit from rough cut](https://x.com/MiraMusic_AI/status/2136751303359701451) | — | Claude | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | — |
 | [Top 5 FalleN Major plays highlight edit](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
 | [Audio correction in existing video](https://x.com/aigeboku/status/2131554277118370124) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [Idol song music video with lip sync](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |
