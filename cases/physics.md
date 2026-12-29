@@ -1,6 +1,6 @@
 # Physics & materials
 
-73 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+78 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [3D wireframe dice roll physics simulation](https://x.com/timbidefi/status/2133649682362687510) | — | — | [@timbidefi](https://x.com/timbidefi) | — |
 | [Hexagon bouncing ball physics test](https://x.com/goodside/status/2131894788362486042) | — | — | [@goodside](https://x.com/goodside) | — |
 | [Jelly mandarin physics simulation](https://x.com/semichenkko/status/2131874689819521099) | — | Claude | [@semichenkko](https://x.com/semichenkko) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131874689819521099) |
+| [Apollo footage gravity analysis](https://x.com/kaji0x/status/2137171079160348674) | — | — | [@kaji0x](https://x.com/kaji0x) | — |
 | [Browser tornado simulation](https://x.com/BlendiByl/status/2133409253071171844) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [Interactive liquid glass material effect](https://x.com/AmirMushich/status/2131825532946047164) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Windshield defogging airflow simulation](https://x.com/kaji0x/status/2134687774150193491) | — | — | [@kaji0x](https://x.com/kaji0x) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134687774150193491) |
@@ -60,14 +61,18 @@
 | [3D deformation test](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [Interactive melting ice pop and foot study](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |
+| [Interactive squishy physics simulator](https://x.com/inear/status/2137229352454480350) | — | — | [@inear](https://x.com/inear) | — |
 | [Physically modelled piano built from scratch](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [Ketchup bottle redesign and splash simulation](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [Inception spinning top 3D physics simulation](https://x.com/DerekNee/status/2133492560157130874) | — | — | [@DerekNee](https://x.com/DerekNee) | — |
 | [Real-time shoreline ocean waves simulation](https://x.com/gruberbuilds/status/2132587621213786334) | — | — | [@gruberbuilds](https://x.com/gruberbuilds) | — |
+| [Real-time cloth simulation for game](https://x.com/DLKFZWilliam2/status/2137147209749794891) | — | Claude | [@DLKFZWilliam2](https://x.com/DLKFZWilliam2) | — |
 | [Jelly supercar crash with gummy bear](https://x.com/0xRhinoX/status/2135465712537997500) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135465712537997500) |
 | [Refraction visual experiment](https://x.com/super_bonochin/status/2131637757596578134) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [Simple physics simulation](https://x.com/AmirMushich/status/2136556567994458260) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
+| [Interactive lace cloth tearing and hand simulation](https://x.com/zone__online/status/2137207615059046814) | — | — | [@zone__online](https://x.com/zone__online) | — |
 | [Deformable soft-body fruit physics](https://x.com/mansfieldrv6/status/2131684293877313854) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
+| [What happens if gravity disappears for 60 seconds](https://x.com/Jeremybtc/status/2137131021242106110) | — | — | [@Jeremybtc](https://x.com/Jeremybtc) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137131021242106110) |
 | [Real-time nylon fabric deformation simulation](https://x.com/0xGoldTooth/status/2134628140555104384) | — | — | [@0xGoldTooth](https://x.com/0xGoldTooth) | — |
 | [Interactive wet-ink living painting simulation](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
 | [Kinetic sand simulation](https://x.com/ivanfioravanti/status/2131512567596192180) | xhigh | Claude | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |

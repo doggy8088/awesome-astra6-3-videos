@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 162 个作品，其中 13 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 167 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [测谎仪应用](https://x.com/aimikoda/status/2131560823101546625) | — | — | [@aimikoda](https://x.com/aimikoda) | — |
 | [开源屏幕感知语音助手](https://x.com/WalidBou07/status/2132636600739778992) | — | Claude | [@WalidBou07](https://x.com/WalidBou07) | — |
 | [富有魔幻感的深色模式开关](https://x.com/matteodotsui/status/2131776178218561556) | — | — | [@matteodotsui](https://x.com/matteodotsui) | — |
+| [车队控制应用](https://x.com/ashxhart/status/2137112994353905997) | — | — | [@ashxhart](https://x.com/ashxhart) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137112994353905997) |
 | [带实时虹膜追踪的生物识别界面](https://x.com/carverfomo/status/2133627744647094323) | — | — | [@carverfomo](https://x.com/carverfomo) | — |
 | [清迈美食互动地图](https://x.com/geegissss/status/2131761240871518351) | — | — | [@geegissss](https://x.com/geegissss) | — |
 | [喜多川海梦 Live2D 风格互动网页](https://x.com/Sumus_Os/status/2133930505670480043) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
@@ -42,6 +43,7 @@
 | [可互动的球员介绍网站](https://x.com/violet_offside/status/2133685828497084896) | — | — | [@violet_offside](https://x.com/violet_offside) | — |
 | [纯 C++ Qwen 推理引擎性能对比](https://x.com/bebuu_ai/status/2132468148234240458) | — | Gemini, Qwen | [@bebuu_ai](https://x.com/bebuu_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132468148234240458) |
 | [六个网页首屏与落地页设计](https://x.com/hadi_hlk/status/2131528580433866837) | — | — | [@hadi_hlk](https://x.com/hadi_hlk) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131528580433866837) |
+| [高质感细节 UI 小组件设计](https://x.com/tobiadonadon_/status/2137217882626941213) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [编程任务生成速度对比](https://x.com/jumperz/status/2135119950024933775) | high | Claude | [@jumperz](https://x.com/jumperz) | — |
 | [物理建模钢琴音频插件](https://x.com/rvm0n_/status/2133283685289881807) | — | — | [@rvm0n_](https://x.com/rvm0n_) | — |
 | [iPhone 植物识别应用复刻](https://x.com/betomoedano/status/2132228130504855661) | — | — | [@betomoedano](https://x.com/betomoedano) | — |
@@ -119,6 +121,7 @@
 | [由重量控制的动态字体工具](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [3D 交互式高端美甲与腕表展示网页](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [可交互几何动点题动画课堂](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [1985 年至 XP 时代的复古 ChatGPT 界面](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [无需麦克风的实时唇语识别字幕应用](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [虚拟吉他学习应用](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
 | [NFL 自动标注应用的视角切换功能](https://x.com/viewsfrom02108/status/2132581711514943898) | — | — | [@viewsfrom02108](https://x.com/viewsfrom02108) | — |
@@ -150,11 +153,13 @@
 | [根据语音反馈重建的网站](https://x.com/venturetwins/status/2133050774930485477) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
 | [推特十年点赞艺术作品画廊](https://x.com/TylerJBeauchamp/status/2132313726808391761) | — | — | [@TylerJBeauchamp](https://x.com/TylerJBeauchamp) | — |
 | [同任务生成速度对比](https://x.com/0xaditin/status/2131508917721251855) | — | Claude | [@0xaditin](https://x.com/0xaditin) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131508917721251855) |
+| [笔记本屏幕雨刷器小组件](https://x.com/kingermayank/status/2137216945845858626) | — | — | [@kingermayank](https://x.com/kingermayank) | — |
 | [带自定义地图的导航应用](https://x.com/MiruDaws/status/2132143471519572171) | — | — | [@MiruDaws](https://x.com/MiruDaws) | — |
 | [带动态滚动动画的网页设计](https://x.com/tobiadonadon_/status/2134710423874375925) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [苹果风格滚动落地页](https://x.com/AmirMushich/status/2132913918615982326) | — | Claude | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Ableton Live 实时音频响应视觉工具](https://x.com/Voltaine1/status/2132407965152153775) | — | — | [@Voltaine1](https://x.com/Voltaine1) | — |
 | [Omarchy 纳尼亚风格桌面主题](https://x.com/iamdothash/status/2131816746663157970) | — | — | [@iamdothash](https://x.com/iamdothash) | — |
+| [交互式 3D 建筑漫游网站](https://x.com/HamidoAI1/status/2137275511541997709) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [摄像头手势空中乐器](https://x.com/yulikay/status/2131502738722996550) | — | — | [@yulikay](https://x.com/yulikay) | — |
 | [交互式仪表盘界面](https://x.com/efferdco/status/2133759161913749588) | — | — | [@efferdco](https://x.com/efferdco) | — |
 | [交互式界面设计展示](https://x.com/felixleezd/status/2132271327876874319) | — | — | [@felixleezd](https://x.com/felixleezd) | — |

@@ -1,6 +1,6 @@
 # Websites & UI
 
-162 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+167 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Lie detector app](https://x.com/aimikoda/status/2131560823101546625) | — | — | [@aimikoda](https://x.com/aimikoda) | — |
 | [Open-source screen-aware voice assistant](https://x.com/WalidBou07/status/2132636600739778992) | — | Claude | [@WalidBou07](https://x.com/WalidBou07) | — |
 | [Magical dark mode UI toggle](https://x.com/matteodotsui/status/2131776178218561556) | — | — | [@matteodotsui](https://x.com/matteodotsui) | — |
+| [Fleet control app](https://x.com/ashxhart/status/2137112994353905997) | — | — | [@ashxhart](https://x.com/ashxhart) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137112994353905997) |
 | [Biometric HUD with live iris tracking](https://x.com/carverfomo/status/2133627744647094323) | — | — | [@carverfomo](https://x.com/carverfomo) | — |
 | [Interactive Chiang Mai food map](https://x.com/geegissss/status/2131761240871518351) | — | — | [@geegissss](https://x.com/geegissss) | — |
 | [Interactive Live2D-style Marin Kitagawa website](https://x.com/Sumus_Os/status/2133930505670480043) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
@@ -42,6 +43,7 @@
 | [Interactive player introduction website](https://x.com/violet_offside/status/2133685828497084896) | — | — | [@violet_offside](https://x.com/violet_offside) | — |
 | [Pure C++ Qwen inference engine benchmark](https://x.com/bebuu_ai/status/2132468148234240458) | — | Gemini, Qwen | [@bebuu_ai](https://x.com/bebuu_ai) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132468148234240458) |
 | [Six web hero and landing page designs](https://x.com/hadi_hlk/status/2131528580433866837) | — | — | [@hadi_hlk](https://x.com/hadi_hlk) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131528580433866837) |
+| [Detailed textured UI widget design](https://x.com/tobiadonadon_/status/2137217882626941213) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Coding task build speed comparison](https://x.com/jumperz/status/2135119950024933775) | high | Claude | [@jumperz](https://x.com/jumperz) | — |
 | [Physically modeled piano VST plugin](https://x.com/rvm0n_/status/2133283685289881807) | — | — | [@rvm0n_](https://x.com/rvm0n_) | — |
 | [iPhone plant recognition app clone](https://x.com/betomoedano/status/2132228130504855661) | — | — | [@betomoedano](https://x.com/betomoedano) | — |
@@ -119,6 +121,7 @@
 | [Weight-controlled animated typography tool](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive 3D luxury nails and watches showcase](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Interactive geometry problem classroom](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [Retro ChatGPT UI from 1985 to Windows XP](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [Real-time lip-reading captioning app](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [Virtual guitar learning app](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
 | [Angle switching in NFL labeler app](https://x.com/viewsfrom02108/status/2132581711514943898) | — | — | [@viewsfrom02108](https://x.com/viewsfrom02108) | — |
@@ -150,11 +153,13 @@
 | [Website rebuilt from spoken feedback](https://x.com/venturetwins/status/2133050774930485477) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
 | [Liked Twitter art gallery](https://x.com/TylerJBeauchamp/status/2132313726808391761) | — | — | [@TylerJBeauchamp](https://x.com/TylerJBeauchamp) | — |
 | [Same-task speed comparison](https://x.com/0xaditin/status/2131508917721251855) | — | Claude | [@0xaditin](https://x.com/0xaditin) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131508917721251855) |
+| [Windshield wipers overlay for laptop screen](https://x.com/kingermayank/status/2137216945845858626) | — | — | [@kingermayank](https://x.com/kingermayank) | — |
 | [Navigation app with custom map](https://x.com/MiruDaws/status/2132143471519572171) | — | — | [@MiruDaws](https://x.com/MiruDaws) | — |
 | [Scroll-animated website design](https://x.com/tobiadonadon_/status/2134710423874375925) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Apple-style scroll landing page](https://x.com/AmirMushich/status/2132913918615982326) | — | Claude | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Audio-reactive visual tool for Ableton Live](https://x.com/Voltaine1/status/2132407965152153775) | — | — | [@Voltaine1](https://x.com/Voltaine1) | — |
 | [Narnia desktop theme for Omarchy](https://x.com/iamdothash/status/2131816746663157970) | — | — | [@iamdothash](https://x.com/iamdothash) | — |
+| [Interactive 3D architectural walkthrough website](https://x.com/HamidoAI1/status/2137275511541997709) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Camera-based air musical instrument](https://x.com/yulikay/status/2131502738722996550) | — | — | [@yulikay](https://x.com/yulikay) | — |
 | [Interactive dashboard UI](https://x.com/efferdco/status/2133759161913749588) | — | — | [@efferdco](https://x.com/efferdco) | — |
 | [Interactive UI design showcase](https://x.com/felixleezd/status/2132271327876874319) | — | — | [@felixleezd](https://x.com/felixleezd) | — |

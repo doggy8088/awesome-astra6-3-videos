@@ -2,33 +2,33 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2597** works, each with 5,000+ views on the original post (375,929,563 in total); **346** are same-prompt comparisons against Claude, Gemini and others, and **398** include the prompt the creator shared (133 full prompts). Updated daily (last update: 2026-12-28).
+Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2657** works, each with 5,000+ views on the original post (383,724,139 in total); **363** are same-prompt comparisons against Claude, Gemini and others, and **411** include the prompt the creator shared (138 full prompts). Updated daily (last update: 2026-12-29).
 
 Browse with covers that open the original video on X, one-click prompt copy and filters by category and rival model: **[jasonzhu.ai/en/prompts/gpt-6-3-astra](https://jasonzhu.ai/en/prompts/gpt-6-3-astra)**
 
 <table>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137298149421310306"><img src="https://pbs.twimg.com/amplify_video_thumb/2137298091359301632/img/NMvLkvoEZNgIDUmF.jpg" width="200" alt="Hand-tracked signature reconstruction from video"></a><br><sub>Hand-tracked signature reconstruction from video</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131553197080576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg" width="200" alt="Single-file 3D browser game"></a><br><sub>Single-file 3D browser game</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="200" alt="Cyberpunk open-world browser racing game"></a><br><sub>Cyberpunk open-world browser racing game</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg" width="200" alt="Dark fantasy RPG in a gothic cathedral"></a><br><sub>Dark fantasy RPG in a gothic cathedral</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="200" alt="Linea GT, a Gran Turismo-style racing game"></a><br><sub>Linea GT, a Gran Turismo-style racing game</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137112994353905997"><img src="https://pbs.twimg.com/amplify_video_thumb/2137112967887884288/img/zxG1tk6DE42qgyyG.jpg" width="200" alt="Fleet control app"></a><br><sub>Fleet control app</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg" width="200" alt="Dark fantasy RPG in a gothic cathedral"></a><br><sub>Dark fantasy RPG in a gothic cathedral</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="200" alt="Linea GT, a Gran Turismo-style racing game"></a><br><sub>Linea GT, a Gran Turismo-style racing game</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132172415530901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2132169273409970176/img/Zu8f0ceP7JfhoVrP.jpg" width="200" alt="Running T. rex optical illusion from visual noise"></a><br><sub>Running T. rex optical illusion from visual noise</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2136484440435999135"><img src="https://pbs.twimg.com/amplify_video_thumb/2136484348031336448/img/quImwIoVVCpeRLMy.jpg" width="200" alt="Diagon Alley brick wall opening rebuilt in Blender"></a><br><sub>Diagon Alley brick wall opening rebuilt in Blender</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134071807774802021"><img src="https://pbs.twimg.com/amplify_video_thumb/2134071663352291328/img/eeUID_YDUmRdv9Rx.jpg" width="200" alt="Blender 3D scenes from first to final prompt"></a><br><sub>Blender 3D scenes from first to final prompt</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131672469563965539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672014297456640/img/cDz7hfHnA3bWZcvv.jpg" width="200" alt="Video lie detector with slow-motion replay"></a><br><sub>Video lie detector with slow-motion replay</sub></td>
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (845) · [Animation & motion](#animation--motion) (572) · [Video editing](#video-editing) (205) · [Games](#games) (591) · [Physics & materials](#physics--materials) (73) · [Machines & cutaways](#machines--cutaways) (37) · [Simulations](#simulations) (88) · [Websites & UI](#websites--ui) (162) · [Vector drawings](#vector-drawings) (24)
+[3D scenes](#3d-scenes) (860) · [Animation & motion](#animation--motion) (582) · [Video editing](#video-editing) (208) · [Games](#games) (610) · [Physics & materials](#physics--materials) (78) · [Machines & cutaways](#machines--cutaways) (37) · [Simulations](#simulations) (89) · [Websites & UI](#websites--ui) (167) · [Vector drawings](#vector-drawings) (26)
 
-- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 23 · xhigh 17 · high 15 · medium 2 · low 1
-- **Compared with**: Claude 275 · Gemini 57 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · Grok 7 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
+- **Reasoning effort** (only when the creator wrote it next to the model name; a post naming several counts for each): Max 23 · xhigh 18 · high 15 · medium 2 · low 1
+- **Compared with**: Claude 289 · Gemini 58 · GPT-6.2 / GPT-6 32 · Grok 9 · DeepSeek 9 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D scenes
 
-845 works · [full list](cases/scene3d.md)
+860 works · [full list](cases/scene3d.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Animation & motion
 
-572 works · [full list](cases/motion.md)
+582 works · [full list](cases/motion.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,10 +58,11 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Video editing
 
-205 works · [full list](cases/video.md)
+208 works · [full list](cases/video.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Hand-tracked signature reconstruction from video](https://x.com/SpikeCalls/status/2137298149421310306) | — | — | [@SpikeCalls](https://x.com/SpikeCalls) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137298149421310306) |
 | [Annotated Jimi Hendrix guitar lesson](https://x.com/gakonst/status/2131513729556815971) | — | — | [@gakonst](https://x.com/gakonst) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131513729556815971) |
 | [Frieren anime scene English dubbing](https://x.com/amjustadam/status/2131778137688023147) | — | — | [@amjustadam](https://x.com/amjustadam) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131778137688023147) |
 | [Video lie detector with slow-motion replay](https://x.com/HoodieFade_/status/2131672469563965539) | — | — | [@HoodieFade_](https://x.com/HoodieFade_) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131672469563965539) |
@@ -69,11 +70,10 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Real-time lie detector overlay on video](https://x.com/dotey/status/2131604945707397377) | — | — | [@dotey](https://x.com/dotey) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131604945707397377) |
 | [Abu Dhabi GP F1 race analysis video](https://x.com/Av1dlive/status/2131735149650043323) | — | — | [@Av1dlive](https://x.com/Av1dlive) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131735149650043323) |
 | [Dance blocking analysis and practice visual](https://x.com/khajochi/status/2131963981061669166) | — | — | [@khajochi](https://x.com/khajochi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131963981061669166) |
-| [Football clip with arrows, ratings, and commentary](https://x.com/TqMiracle18260/status/2131562369449161098) | xhigh | — | [@TqMiracle18260](https://x.com/TqMiracle18260) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131562369449161098) |
 
 ## Games
 
-591 works · [full list](cases/game.md)
+610 works · [full list](cases/game.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Physics & materials
 
-73 works · [full list](cases/physics.md)
+78 works · [full list](cases/physics.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -118,25 +118,26 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 
 ## Simulations
 
-88 works · [full list](cases/sim.md)
+89 works · [full list](cases/sim.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [ESP32 Wi-Fi wave motion detection system](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132056423597322548) |
+| [64-bit processor design from scratch](https://x.com/naumov_0/status/2137308001497186517) | — | Claude | [@naumov_0](https://x.com/naumov_0) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137308001497186517) |
 | [Immune cell signaling simulator](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131507984966504682) |
 | [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
 | [Artificial life simulation in pure code](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840435026821544) |
 | [3D world explorer with real map data](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131915898340421743) |
 | [San Francisco flight simulator with engine failure](https://x.com/diegocabezas01/status/2134635931940401166) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134635931940401166) |
 | [Roulette pocket predictor using ball tracking](https://x.com/onca1nmaker/status/2133971316499710380) | — | — | [@onca1nmaker](https://x.com/onca1nmaker) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133971316499710380) |
-| [3v3 soccer AI training simulation](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131796222448894131) |
 
 ## Websites & UI
 
-162 works · [full list](cases/ui.md)
+167 works · [full list](cases/ui.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Fleet control app](https://x.com/ashxhart/status/2137112994353905997) | — | — | [@ashxhart](https://x.com/ashxhart) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137112994353905997) |
 | [Welcome screen with liquid glass displacement](https://x.com/jaimintf/status/2131503341771645090) | — | Claude | [@jaimintf](https://x.com/jaimintf) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131503341771645090) |
 | [Soda brand store and product demo](https://x.com/gregisenberg/status/2131501087408407006) | — | — | [@gregisenberg](https://x.com/gregisenberg) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131501087408407006) |
 | [Facial and voice lie detector overlay](https://x.com/HoodieFade_/status/2132107860725145939) | — | — | [@HoodieFade_](https://x.com/HoodieFade_) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132107860725145939) |
@@ -144,26 +145,25 @@ Browse with covers that open the original video on X, one-click prompt copy and 
 | [Air fryer interactive website and demo video](https://x.com/amirhossein693/status/2131840301811548196) | — | — | [@amirhossein693](https://x.com/amirhossein693) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131840301811548196) |
 | [Pure C++ Qwen inference engine benchmark](https://x.com/bebuu_ai/status/2132468148234240458) | — | Gemini, Qwen | [@bebuu_ai](https://x.com/bebuu_ai) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132468148234240458) |
 | [Six web hero and landing page designs](https://x.com/hadi_hlk/status/2131528580433866837) | — | — | [@hadi_hlk](https://x.com/hadi_hlk) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131528580433866837) |
-| [Radio sound-processing program](https://x.com/emirmalte/status/2133026827438625079) | — | — | [@emirmalte](https://x.com/emirmalte) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133026827438625079) |
 
 ## Vector drawings
 
-24 works · [full list](cases/svg.md)
+26 works · [full list](cases/svg.md)
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Goku SSJ3 step-by-step drawing](https://x.com/teKa088/status/2131741919051137442) | — | — | [@teKa088](https://x.com/teKa088) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131741919051137442) |
 | [Code-driven drawing timelapse test](https://x.com/toyxyz3/status/2132218594482352371) | — | — | [@toyxyz3](https://x.com/toyxyz3) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132218594482352371) |
+| [Kova logo vector design](https://x.com/yevheniytheape/status/2137301119160217697) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137301119160217697) |
 | [Interactive logo that changes on click](https://x.com/yevheniytheape/status/2136419560152768918) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | — |
 | [Code-controlled brush drawing of a hand](https://x.com/yygqdkqk/status/2131624025097203743) | — | — | [@yygqdkqk](https://x.com/yygqdkqk) | — |
 | [Drawing a dragon](https://x.com/YxzRainy/status/2132454198902173949) | — | DeepSeek | [@YxzRainy](https://x.com/YxzRainy) | — |
 | [Drawing process: layered vs contour tracing](https://x.com/xulijian1994/status/2132814057614778681) | — | DeepSeek | [@xulijian1994](https://x.com/xulijian1994) | — |
 | [Painting the Mona Lisa](https://x.com/ariszotle/status/2131879687697969270) | — | GPT-6.2 / GPT-6 | [@ariszotle](https://x.com/ariszotle) | — |
-| [Ambigram lettering designs](https://x.com/redmond_Unity/status/2132004753957867612) | — | — | [@redmond_Unity](https://x.com/redmond_Unity) | — |
 
 ## What gets included
 
-- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-28). Screenshot-only posts are left out.
+- The creator's own post, with the video attached, and at least 5,000 views on that post (snapshot: 2026-12-29). Screenshot-only posts are left out.
 - The creator's own text says GPT-6.3 Astra made it; a mention only inside a quoted post doesn't count, nor does Astra 6.3 doing a small part of the work. Only things it built in code and videos it edited are listed; clips straight out of Sora, Veo or Seedance are left out. Same-prompt comparisons are included.
 - Effort levels follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

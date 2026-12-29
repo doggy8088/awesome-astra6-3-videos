@@ -1,6 +1,6 @@
 # 矢量绘图
 
-共 24 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 26 个作品，其中 3 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -22,9 +22,11 @@
 | [SVG 图标动画](https://x.com/MrBye32/status/2134378233348927668) | — | — | [@MrBye32](https://x.com/MrBye32) | — |
 | [骑自行车的鹈鹕](https://x.com/chetaslua/status/2131480885203710069) | — | GPT-6.2 / GPT-6 | [@chetaslua](https://x.com/chetaslua) | — |
 | [照片转成的矢量田园风景](https://x.com/jacobwillemsma/status/2131494501633892454) | — | Claude | [@jacobwillemsma](https://x.com/jacobwillemsma) | — |
+| [Kova 标志矢量设计](https://x.com/yevheniytheape/status/2137301119160217697) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137301119160217697) |
 | [SVG 动画演播室发布公告](https://x.com/DFintelligence/status/2131466358613500275) | — | — | [@DFintelligence](https://x.com/DFintelligence) | — |
 | [64 秒生成的办公室平面图](https://x.com/Vivienyxxx/status/2133082516768915475) | — | — | [@Vivienyxxx](https://x.com/Vivienyxxx) | — |
 | [绘图延时测试](https://x.com/PoruKima/status/2132282827437986144) | — | — | [@PoruKima](https://x.com/PoruKima) | — |
 | [纯 SVG 动态还原二次元插画](https://x.com/leo114119/status/2131652776677589242) | — | — | [@leo114119](https://x.com/leo114119) | — |
 | [在画布上进行 AI 手绘](https://x.com/microdurian/status/2131678000555164074) | — | — | [@microdurian](https://x.com/microdurian) | — |
+| [像素风剑士角色三版对比制作](https://x.com/SCARZ_Jumper/status/2137173766539255941) | — | — | [@SCARZ_Jumper](https://x.com/SCARZ_Jumper) | — |
 | [自定义多轴可变字体](https://x.com/edwardsanchez/status/2133854483612573704) | — | — | [@edwardsanchez](https://x.com/edwardsanchez) | — |

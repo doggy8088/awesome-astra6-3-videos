@@ -2,33 +2,33 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2597** 个，原帖播放都过 5,000，合计 375,929,563 次播放；其中 **346** 个是和 Claude、Gemini 等模型的同题对比，**398** 个附作者公开的提示词（133 条完整提示词）。每天自动更新（最近一次：2026-12-28）。
+X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2657** 个，原帖播放都过 5,000，合计 383,724,139 次播放；其中 **363** 个是和 Claude、Gemini 等模型的同题对比，**411** 个附作者公开的提示词（138 条完整提示词）。每天自动更新（最近一次：2026-12-29）。
 
 在线浏览（点封面去 X 看原视频、提示词一键复制、按题材和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gpt-6-3-astra](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra)**
 
 <table>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137298149421310306"><img src="https://pbs.twimg.com/amplify_video_thumb/2137298091359301632/img/NMvLkvoEZNgIDUmF.jpg" width="200" alt="基于手部追踪的签名自动书写效果"></a><br><sub>基于手部追踪的签名自动书写效果</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131553197080576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg" width="200" alt="单文件 3D 浏览器游戏"></a><br><sub>单文件 3D 浏览器游戏</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="200" alt="赛博朋克开放世界网页赛车游戏"></a><br><sub>赛博朋克开放世界网页赛车游戏</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg" width="200" alt="哥特式大教堂黑暗奇幻 RPG"></a><br><sub>哥特式大教堂黑暗奇幻 RPG</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="200" alt="Linea GT 赛车游戏（Gran Turismo 风格）"></a><br><sub>Linea GT 赛车游戏（Gran Turismo 风格）</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137112994353905997"><img src="https://pbs.twimg.com/amplify_video_thumb/2137112967887884288/img/zxG1tk6DE42qgyyG.jpg" width="200" alt="车队控制应用"></a><br><sub>车队控制应用</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg" width="200" alt="哥特式大教堂黑暗奇幻 RPG"></a><br><sub>哥特式大教堂黑暗奇幻 RPG</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="200" alt="Linea GT 赛车游戏（Gran Turismo 风格）"></a><br><sub>Linea GT 赛车游戏（Gran Turismo 风格）</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132172415530901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2132169273409970176/img/Zu8f0ceP7JfhoVrP.jpg" width="200" alt="纯视觉噪点构成的奔跑霸王龙错觉"></a><br><sub>纯视觉噪点构成的奔跑霸王龙错觉</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136484440435999135"><img src="https://pbs.twimg.com/amplify_video_thumb/2136484348031336448/img/quImwIoVVCpeRLMy.jpg" width="200" alt="Blender 重建对角巷砖墙开启动画"></a><br><sub>Blender 重建对角巷砖墙开启动画</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134071807774802021"><img src="https://pbs.twimg.com/amplify_video_thumb/2134071663352291328/img/eeUID_YDUmRdv9Rx.jpg" width="200" alt="初始与最终提示词生成的 Blender 3D 场景"></a><br><sub>初始与最终提示词生成的 Blender 3D 场景</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131672469563965539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672014297456640/img/cDz7hfHnA3bWZcvv.jpg" width="200" alt="带慢动作回放的视频测谎分析"></a><br><sub>带慢动作回放的视频测谎分析</sub></td>
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（845） · [动画与动效](#动画与动效)（572） · [视频剪辑](#视频剪辑)（205） · [游戏](#游戏)（591） · [物理与材质](#物理与材质)（73） · [机械原理](#机械原理)（37） · [模拟系统](#模拟系统)（88） · [网页与界面](#网页与界面)（162） · [矢量绘图](#矢量绘图)（24）
+[3D 场景](#3d-场景)（860） · [动画与动效](#动画与动效)（582） · [视频剪辑](#视频剪辑)（208） · [游戏](#游戏)（610） · [物理与材质](#物理与材质)（78） · [机械原理](#机械原理)（37） · [模拟系统](#模拟系统)（89） · [网页与界面](#网页与界面)（167） · [矢量绘图](#矢量绘图)（26）
 
-- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 23 · xhigh 17 · high 15 · medium 2 · low 1
-- **同题对比的对象**：Claude 275 · Gemini 57 · GPT-6.2 / GPT-6 32 · DeepSeek 9 · Grok 7 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
+- **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 23 · xhigh 18 · high 15 · medium 2 · low 1
+- **同题对比的对象**：Claude 289 · Gemini 58 · GPT-6.2 / GPT-6 32 · Grok 9 · DeepSeek 9 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D 场景
 
-845 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+860 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 动画与动效
 
-572 个作品 · [完整清单](cases/motion.zh-CN.md)
+582 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,10 +58,11 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 视频剪辑
 
-205 个作品 · [完整清单](cases/video.zh-CN.md)
+208 个作品 · [完整清单](cases/video.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [基于手部追踪的签名自动书写效果](https://x.com/SpikeCalls/status/2137298149421310306) | — | — | [@SpikeCalls](https://x.com/SpikeCalls) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137298149421310306) |
 | [吉米·亨德里克斯吉他演奏标注教学](https://x.com/gakonst/status/2131513729556815971) | — | — | [@gakonst](https://x.com/gakonst) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131513729556815971) |
 | [《葬送的芙莉莲》片段英语配音重制](https://x.com/amjustadam/status/2131778137688023147) | — | — | [@amjustadam](https://x.com/amjustadam) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131778137688023147) |
 | [带慢动作回放的视频测谎分析](https://x.com/HoodieFade_/status/2131672469563965539) | — | — | [@HoodieFade_](https://x.com/HoodieFade_) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131672469563965539) |
@@ -69,11 +70,10 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 | [视频实时测谎分析仪表叠加](https://x.com/dotey/status/2131604945707397377) | — | — | [@dotey](https://x.com/dotey) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131604945707397377) |
 | [F1 阿布扎比大奖赛视频分析](https://x.com/Av1dlive/status/2131735149650043323) | — | — | [@Av1dlive](https://x.com/Av1dlive) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131735149650043323) |
 | [舞蹈走位分析与跟练可视化](https://x.com/khajochi/status/2131963981061669166) | — | — | [@khajochi](https://x.com/khajochi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131963981061669166) |
-| [国足名场面自动标注与解说剪辑](https://x.com/TqMiracle18260/status/2131562369449161098) | xhigh | — | [@TqMiracle18260](https://x.com/TqMiracle18260) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131562369449161098) |
 
 ## 游戏
 
-591 个作品 · [完整清单](cases/game.zh-CN.md)
+610 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 物理与材质
 
-73 个作品 · [完整清单](cases/physics.zh-CN.md)
+78 个作品 · [完整清单](cases/physics.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -118,25 +118,26 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 模拟系统
 
-88 个作品 · [完整清单](cases/sim.zh-CN.md)
+89 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [基于 ESP32 的 Wi-Fi 波动人体动作检测](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132056423597322548) |
+| [从零设计 64 位处理器](https://x.com/naumov_0/status/2137308001497186517) | — | Claude | [@naumov_0](https://x.com/naumov_0) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137308001497186517) |
 | [免疫细胞信号传导模拟器](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131507984966504682) |
 | [爱荷华对阵田纳西比赛模拟动画](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133230186883609075) |
 | [纯代码编写的人工生命模拟](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840435026821544) |
 | [基于真实地图的 3D 世界探索模拟](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131915898340421743) |
 | [旧金山湾引擎故障迫降飞行模拟](https://x.com/diegocabezas01/status/2134635931940401166) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134635931940401166) |
 | [轮盘球体轨迹追踪落点预测脚本](https://x.com/onca1nmaker/status/2133971316499710380) | — | — | [@onca1nmaker](https://x.com/onca1nmaker) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133971316499710380) |
-| [从零训练的 3v3 足球 AI 模拟](https://x.com/nickbaumann_/status/2131796222448894131) | — | — | [@nickbaumann_](https://x.com/nickbaumann_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131796222448894131) |
 
 ## 网页与界面
 
-162 个作品 · [完整清单](cases/ui.zh-CN.md)
+167 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [车队控制应用](https://x.com/ashxhart/status/2137112994353905997) | — | — | [@ashxhart](https://x.com/ashxhart) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137112994353905997) |
 | [液态玻璃位移效果欢迎界面](https://x.com/jaimintf/status/2131503341771645090) | — | Claude | [@jaimintf](https://x.com/jaimintf) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131503341771645090) |
 | [苏打水品牌商店与产品演示](https://x.com/gregisenberg/status/2131501087408407006) | — | — | [@gregisenberg](https://x.com/gregisenberg) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131501087408407006) |
 | [面部与声音测谎仪视频分析](https://x.com/HoodieFade_/status/2132107860725145939) | — | — | [@HoodieFade_](https://x.com/HoodieFade_) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132107860725145939) |
@@ -144,26 +145,25 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 | [空气炸锅原理与部件交互式网站](https://x.com/amirhossein693/status/2131840301811548196) | — | — | [@amirhossein693](https://x.com/amirhossein693) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840301811548196) |
 | [纯 C++ Qwen 推理引擎性能对比](https://x.com/bebuu_ai/status/2132468148234240458) | — | Gemini, Qwen | [@bebuu_ai](https://x.com/bebuu_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132468148234240458) |
 | [六个网页首屏与落地页设计](https://x.com/hadi_hlk/status/2131528580433866837) | — | — | [@hadi_hlk](https://x.com/hadi_hlk) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131528580433866837) |
-| [电台音效处理程序](https://x.com/emirmalte/status/2133026827438625079) | — | — | [@emirmalte](https://x.com/emirmalte) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133026827438625079) |
 
 ## 矢量绘图
 
-24 个作品 · [完整清单](cases/svg.zh-CN.md)
+26 个作品 · [完整清单](cases/svg.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [超级赛亚人 3 悟空绘制过程](https://x.com/teKa088/status/2131741919051137442) | — | — | [@teKa088](https://x.com/teKa088) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131741919051137442) |
 | [代码驱动绘画延时测试](https://x.com/toyxyz3/status/2132218594482352371) | — | — | [@toyxyz3](https://x.com/toyxyz3) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132218594482352371) |
+| [Kova 标志矢量设计](https://x.com/yevheniytheape/status/2137301119160217697) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137301119160217697) |
 | [点击变化的交互式标志](https://x.com/yevheniytheape/status/2136419560152768918) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | — |
 | [纯代码控制笔刷绘制手部漫画](https://x.com/yygqdkqk/status/2131624025097203743) | — | — | [@yygqdkqk](https://x.com/yygqdkqk) | — |
 | [绘制一条龙](https://x.com/YxzRainy/status/2132454198902173949) | — | DeepSeek | [@YxzRainy](https://x.com/YxzRainy) | — |
 | [分层绘画与临摹画法对比](https://x.com/xulijian1994/status/2132814057614778681) | — | DeepSeek | [@xulijian1994](https://x.com/xulijian1994) | — |
 | [绘制蒙娜丽莎](https://x.com/ariszotle/status/2131879687697969270) | — | GPT-6.2 / GPT-6 | [@ariszotle](https://x.com/ariszotle) | — |
-| [双向图文字设计](https://x.com/redmond_Unity/status/2132004753957867612) | — | — | [@redmond_Unity](https://x.com/redmond_Unity) | — |
 
 ## 收录标准
 
-- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-28）。只有截图的帖子不收。
+- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-29）。只有截图的帖子不收。
 - 作者自己写的正文说用了 GPT-6.3 Astra，只在引用别人帖子里提到的不算，Astra 6.3 只做了一小部分的也不算。只收它写代码做出来的东西和它剪的视频；Sora、Veo、Seedance 直接出的片不收。同题对比照收。
 - 推理档位按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

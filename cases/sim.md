@@ -1,6 +1,6 @@
 # Simulations
 
-88 works, 13 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+89 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [3D UFO encounter reconstruction and simulation](https://x.com/everestchris6/status/2133607093362159773) | — | — | [@everestchris6](https://x.com/everestchris6) | — |
 | [ESP32 Wi-Fi wave motion detection system](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132056423597322548) |
 | [Tokyo subway simulator](https://x.com/Nameiseuforico/status/2131607966805823801) | — | — | [@Nameiseuforico](https://x.com/Nameiseuforico) | — |
+| [64-bit processor design from scratch](https://x.com/naumov_0/status/2137308001497186517) | — | Claude | [@naumov_0](https://x.com/naumov_0) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137308001497186517) |
 | [Immune cell signaling simulator](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131507984966504682) |
 | [Arima Kinen horse race simulation](https://x.com/kaityou0514/status/2136793447856214357) | — | — | [@kaityou0514](https://x.com/kaityou0514) | — |
 | [Highway traffic jam and adaptive pacing simulation](https://x.com/trailorxbt/status/2134633162428809691) | — | — | [@trailorxbt](https://x.com/trailorxbt) | — |

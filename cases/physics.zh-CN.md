@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 73 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 78 个作品，其中 9 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [杯中骰子轨迹三维物理模拟](https://x.com/timbidefi/status/2133649682362687510) | — | — | [@timbidefi](https://x.com/timbidefi) | — |
 | [六边形弹球物理测试](https://x.com/goodside/status/2131894788362486042) | — | — | [@goodside](https://x.com/goodside) | — |
 | [果冻橘子物理模拟](https://x.com/semichenkko/status/2131874689819521099) | — | Claude | [@semichenkko](https://x.com/semichenkko) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131874689819521099) |
+| [阿波罗登月影像重力分析](https://x.com/kaji0x/status/2137171079160348674) | — | — | [@kaji0x](https://x.com/kaji0x) | — |
 | [浏览器龙卷风模拟](https://x.com/BlendiByl/status/2133409253071171844) | — | — | [@BlendiByl](https://x.com/BlendiByl) | — |
 | [交互式液态玻璃材质效果](https://x.com/AmirMushich/status/2131825532946047164) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [汽车前挡风玻璃除雾气流模拟](https://x.com/kaji0x/status/2134687774150193491) | — | — | [@kaji0x](https://x.com/kaji0x) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134687774150193491) |
@@ -60,14 +61,18 @@
 | [三维变形测试](https://x.com/ShadeLurk/status/2131823539322015758) | — | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [交互式融化冰棒与足部物理效果](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [果冻岛上的东京城](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133164968040440050) |
+| [互动软体物理模拟器](https://x.com/inear/status/2137229352454480350) | — | — | [@inear](https://x.com/inear) | — |
 | [从零构建的物理建模钢琴](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [番茄酱瓶防溅设计与流体仿真](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [《盗梦空间》陀螺 3D 物理模拟](https://x.com/DerekNee/status/2133492560157130874) | — | — | [@DerekNee](https://x.com/DerekNee) | — |
 | [浏览器实时海岸海浪模拟](https://x.com/gruberbuilds/status/2132587621213786334) | — | — | [@gruberbuilds](https://x.com/gruberbuilds) | — |
+| [游戏高性能实时布料模拟](https://x.com/DLKFZWilliam2/status/2137147209749794891) | — | Claude | [@DLKFZWilliam2](https://x.com/DLKFZWilliam2) | — |
 | [果冻超跑撞墙与小熊软糖物理模拟](https://x.com/0xRhinoX/status/2135465712537997500) | — | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135465712537997500) |
 | [折射视觉效果实验](https://x.com/super_bonochin/status/2131637757596578134) | — | — | [@super_bonochin](https://x.com/super_bonochin) | — |
 | [简单物理模拟](https://x.com/AmirMushich/status/2136556567994458260) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
+| [可交互的蕾丝布料撕扯与手部模拟](https://x.com/zone__online/status/2137207615059046814) | — | — | [@zone__online](https://x.com/zone__online) | — |
 | [可形变软体水果物理模拟](https://x.com/mansfieldrv6/status/2131684293877313854) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
+| [重力消失 60 秒模拟](https://x.com/Jeremybtc/status/2137131021242106110) | — | — | [@Jeremybtc](https://x.com/Jeremybtc) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137131021242106110) |
 | [实时尼龙布料形变模拟](https://x.com/0xGoldTooth/status/2134628140555104384) | — | — | [@0xGoldTooth](https://x.com/0xGoldTooth) | — |
 | [交互式湿墨水动态绘画模拟](https://x.com/zavrenn/status/2132558668512264470) | — | — | [@zavrenn](https://x.com/zavrenn) | — |
 | [动力沙物理模拟](https://x.com/ivanfioravanti/status/2131512567596192180) | xhigh | Claude | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |

@@ -1,10 +1,11 @@
 # Video editing
 
-205 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+208 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Messi goal tactical video analysis](https://x.com/TheMoustafa_/status/2131471102853722370) | — | — | [@TheMoustafa_](https://x.com/TheMoustafa_) | — |
+| [Hand-tracked signature reconstruction from video](https://x.com/SpikeCalls/status/2137298149421310306) | — | — | [@SpikeCalls](https://x.com/SpikeCalls) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137298149421310306) |
 | [Music video with synced lyrics and animation](https://x.com/shotatykr/status/2131595702426071546) | — | — | [@shotatykr](https://x.com/shotatykr) | — |
 | [Frame-by-frame interview gaze tracking](https://x.com/kazegogogo/status/2134525934208237914) | — | — | [@kazegogogo](https://x.com/kazegogogo) | — |
 | [Annotated Jimi Hendrix guitar lesson](https://x.com/gakonst/status/2131513729556815971) | — | — | [@gakonst](https://x.com/gakonst) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131513729556815971) |
@@ -35,8 +36,8 @@
 | [Music video edited from clip](https://x.com/0xfflock/status/2131480775543644203) | — | — | [@0xfflock](https://x.com/0xfflock) | — |
 | [Motion edit connecting views with consistent lighting](https://x.com/Iriss_Quinn/status/2132121768357945853) | — | — | [@Iriss_Quinn](https://x.com/Iriss_Quinn) | — |
 | [Music video edited to melody](https://x.com/romainhuet/status/2131499393945899177) | — | — | [@romainhuet](https://x.com/romainhuet) | — |
-| [Automated music video production](https://x.com/k_matsumaru/status/2131949310787174677) | — | — | [@k_matsumaru](https://x.com/k_matsumaru) | — |
 | [AI edit of the same raw footage](https://x.com/motion_so/status/2131491238235025830) | — | Claude, GPT-6.2 / GPT-6 | [@motion_so](https://x.com/motion_so) | — |
+| [Automated music video production](https://x.com/k_matsumaru/status/2131949310787174677) | — | — | [@k_matsumaru](https://x.com/k_matsumaru) | — |
 | [Abu Dhabi GP F1 race analysis video](https://x.com/Av1dlive/status/2131735149650043323) | — | — | [@Av1dlive](https://x.com/Av1dlive) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131735149650043323) |
 | [Dance blocking analysis and practice visual](https://x.com/khajochi/status/2131963981061669166) | — | — | [@khajochi](https://x.com/khajochi) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131963981061669166) |
 | [Making-of video for Kakkonto MV](https://x.com/x1fl_/status/2132355906428125506) | — | — | [@x1fl_](https://x.com/x1fl_) | — |
@@ -90,6 +91,7 @@
 | [World Cup soccer tactical breakdown video](https://x.com/123dghas/status/2131748133667545138) | — | — | [@123dghas](https://x.com/123dghas) | — |
 | [Video assembled from sourced clips and sound effects](https://x.com/kelanoo/status/2133891456222024035) | — | — | [@kelanoo](https://x.com/kelanoo) | — |
 | [Cristiano Ronaldo off-ball movement analysis](https://x.com/lospectra_/status/2131835373470773299) | — | — | [@lospectra_](https://x.com/lospectra_) | — |
+| [Family history documentary from records and photos](https://x.com/nachoiacovino/status/2137301192577339479) | — | Claude | [@nachoiacovino](https://x.com/nachoiacovino) | — |
 | [Camera roll video transformed into new worlds](https://x.com/yungcontent/status/2131869048082423872) | — | — | [@yungcontent](https://x.com/yungcontent) | — |
 | [Frame-tracked dog bark translation video](https://x.com/pixu_alpha/status/2133954289873633705) | — | — | [@pixu_alpha](https://x.com/pixu_alpha) | — |
 | [60-second short edited from 9-minute video](https://x.com/ChrisCoffee/status/2131539529932914715) | — | — | [@ChrisCoffee](https://x.com/ChrisCoffee) | — |
@@ -119,12 +121,12 @@
 | [Spatial camera edit for boss fight intro](https://x.com/Quinn_Codes/status/2131972781931925613) | — | — | [@Quinn_Codes](https://x.com/Quinn_Codes) | — |
 | [Surface detail video edit with CapCut](https://x.com/_Itx_Saira_/status/2132122716929147184) | — | — | [@_Itx_Saira_](https://x.com/_Itx_Saira_) | — |
 | [Brainstorm-inspired video short](https://x.com/IamKrisLondon/status/2132716987801542944) | — | — | [@IamKrisLondon](https://x.com/IamKrisLondon) | — |
+| [Product video re-edited with Screen Studio](https://x.com/gengdaJ/status/2131611509314752754) | — | — | [@gengdaJ](https://x.com/gengdaJ) | — |
 | [Spatial edit of a sci-fi combat scene](https://x.com/EmirAILab/status/2131967931315810546) | — | — | [@EmirAILab](https://x.com/EmirAILab) | — |
 | [Palantir and OpenAI video edit](https://x.com/ImpactVoidfx/status/2132175229438886094) | — | — | [@ImpactVoidfx](https://x.com/ImpactVoidfx) | — |
 | [Material lighting video edit with CapCut](https://x.com/leilamakes/status/2132123571258622354) | — | — | [@leilamakes](https://x.com/leilamakes) | — |
 | [3D scene camera edit with CapCut](https://x.com/oleosafra0/status/2132118816385851528) | — | — | [@oleosafra0](https://x.com/oleosafra0) | — |
 | [Environment detail video edit with CapCut](https://x.com/TahirAi786/status/2132118748429475976) | — | — | [@TahirAi786](https://x.com/TahirAi786) | — |
-| [Product video re-edited with Screen Studio](https://x.com/gengdaJ/status/2131611509314752754) | — | — | [@gengdaJ](https://x.com/gengdaJ) | — |
 | [Interactive hand gesture transformation effect](https://x.com/yyyole/status/2133602603489804504) | — | Gemini | [@yyyole](https://x.com/yyyole) | — |
 | [Launch video behind-the-scenes edit](https://x.com/reach_vb/status/2131819093120471546) | — | — | [@reach_vb](https://x.com/reach_vb) | — |
 | [Edited video](https://x.com/CodeByPoonam/status/2135343054391554387) | — | Claude | [@CodeByPoonam](https://x.com/CodeByPoonam) | — |
@@ -160,6 +162,7 @@
 | [Agent-first DAW beat and edited demo video](https://x.com/the_startup_eng/status/2136234484945334504) | — | — | [@the_startup_eng](https://x.com/the_startup_eng) | — |
 | [Brand lore video edit and graphics](https://x.com/orenmeetsworld/status/2131862554532319626) | — | — | [@orenmeetsworld](https://x.com/orenmeetsworld) | — |
 | [NBA play with salary overlays and overhead view](https://x.com/setupspawn/status/2132964573624107152) | — | — | [@setupspawn](https://x.com/setupspawn) | — |
+| [Real-life object copy-and-paste video effect](https://x.com/xbh_artist/status/2137186061923356927) | — | — | [@xbh_artist](https://x.com/xbh_artist) | — |
 | [CapCut video edit guided by reference framing](https://x.com/ivnways/status/2131813872420233505) | — | — | [@ivnways](https://x.com/ivnways) | — |
 | [Anime dance music video edit](https://x.com/Leviwoyun/status/2131737716085911845) | — | — | [@Leviwoyun](https://x.com/Leviwoyun) | — |
 | [Take Five recreated with kitchen sounds](https://x.com/cocktailpeanut/status/2133285845620957484) | — | — | [@cocktailpeanut](https://x.com/cocktailpeanut) | — |

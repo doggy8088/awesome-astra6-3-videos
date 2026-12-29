@@ -1,6 +1,6 @@
 # Vector drawings
 
-24 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+26 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -22,9 +22,11 @@
 | [Animated SVG icons](https://x.com/MrBye32/status/2134378233348927668) | — | — | [@MrBye32](https://x.com/MrBye32) | — |
 | [Pelican riding a bicycle](https://x.com/chetaslua/status/2131480885203710069) | — | GPT-6.2 / GPT-6 | [@chetaslua](https://x.com/chetaslua) | — |
 | [Vector countryside scene from a photo](https://x.com/jacobwillemsma/status/2131494501633892454) | — | Claude | [@jacobwillemsma](https://x.com/jacobwillemsma) | — |
+| [Kova logo vector design](https://x.com/yevheniytheape/status/2137301119160217697) | — | Claude | [@yevheniytheape](https://x.com/yevheniytheape) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137301119160217697) |
 | [SVG animated studio launch announcement](https://x.com/DFintelligence/status/2131466358613500275) | — | — | [@DFintelligence](https://x.com/DFintelligence) | — |
 | [Office floor plan generated in 64 seconds](https://x.com/Vivienyxxx/status/2133082516768915475) | — | — | [@Vivienyxxx](https://x.com/Vivienyxxx) | — |
 | [Drawing timelapse test](https://x.com/PoruKima/status/2132282827437986144) | — | — | [@PoruKima](https://x.com/PoruKima) | — |
 | [Animated SVG recreation of anime illustration](https://x.com/leo114119/status/2131652776677589242) | — | — | [@leo114119](https://x.com/leo114119) | — |
 | [AI drawing on a paint canvas](https://x.com/microdurian/status/2131678000555164074) | — | — | [@microdurian](https://x.com/microdurian) | — |
+| [Pixel-art swordsman character iterations](https://x.com/SCARZ_Jumper/status/2137173766539255941) | — | — | [@SCARZ_Jumper](https://x.com/SCARZ_Jumper) | — |
 | [Custom multi-axis variable font](https://x.com/edwardsanchez/status/2133854483612573704) | — | — | [@edwardsanchez](https://x.com/edwardsanchez) | — |
