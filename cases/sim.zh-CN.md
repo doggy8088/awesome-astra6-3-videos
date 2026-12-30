@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 89 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 91 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [磁悬浮系统工程仿真](https://x.com/irinatoxi/status/2131683537866600706) | — | — | [@irinatoxi](https://x.com/irinatoxi) | — |
 | [Blender 中喝 15 瓶啤酒的模拟](https://x.com/creatine_cycle/status/2132215480740122924) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | — |
 | [飞机座位碰撞安全模拟](https://x.com/offxaii/status/2134653947940134986) | — | — | [@offxaii](https://x.com/offxaii) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134653947940134986) |
+| [原宿站至 G's 学院 3D 路线模拟器](https://x.com/kolife01/status/2137544175688241213) | — | — | [@kolife01](https://x.com/kolife01) | — |
 | [Three.js 火箭发射模拟](https://x.com/Bhavani_00007/status/2135359578791673967) | — | Claude, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [工业数字孪生大屏](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
 | [新加坡 106 路公交车互动模拟器](https://x.com/aldistefanusf/status/2136096331617989022) | — | — | [@aldistefanusf](https://x.com/aldistefanusf) | — |
@@ -70,6 +71,7 @@
 | [MuJoCo 中的机械手真实到仿真重建](https://x.com/MattStr10050461/status/2131831037127008753) | — | — | [@MattStr10050461](https://x.com/MattStr10050461) | — |
 | [墨西哥海滩迈克尔飓风模拟](https://x.com/PettusWX/status/2131596322247528944) | — | — | [@PettusWX](https://x.com/PettusWX) | — |
 | [炼钢模拟器](https://x.com/ootamato/status/2133500941227966641) | — | — | [@ootamato](https://x.com/ootamato) | — |
+| [网页版引擎故障飞行模拟器](https://x.com/Buildwahab/status/2137498034741420092) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137498034741420092) |
 | [Tibo 版康威生命游戏](https://x.com/UFO2002616/status/2132527776142070009) | — | — | [@UFO2002616](https://x.com/UFO2002616) | — |
 | [交互式 3D 足球 VAR 越位模拟器](https://x.com/mustafaergisi/status/2131718046620492186) | — | — | [@mustafaergisi](https://x.com/mustafaergisi) | — |
 | [机电一体化技能竞赛模拟器](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |

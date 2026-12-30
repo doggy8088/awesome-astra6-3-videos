@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-37 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+38 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Plastic injection molding of a spoon and fork](https://x.com/RyosukeUjita/status/2131555399749021772) | — | — | [@RyosukeUjita](https://x.com/RyosukeUjita) | — |
 | [Ferrari 458 V8 engine](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131771968193990992) |
 | [CAD sketch to manufacturing demo](https://x.com/MecAgent/status/2133232955183247443) | — | — | [@MecAgent](https://x.com/MecAgent) | — |
+| [Robotic hand design and simulation](https://x.com/YuxiXiaohenry/status/2137597255674654901) | — | — | [@YuxiXiaohenry](https://x.com/YuxiXiaohenry) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137597255674654901) |
 | [Interactive 3D microchip cutaway to transistor](https://x.com/0xKapri/status/2132698506489954743) | — | — | [@0xKapri](https://x.com/0xKapri) | — |
 | [Four-stroke engine explainer with narration](https://x.com/csaba_kissi/status/2132127806020546580) | — | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [Animated SpaceX Starship QD-arm](https://x.com/ThreeDeDaniel/status/2134262710900772937) | — | — | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134262710900772937) |

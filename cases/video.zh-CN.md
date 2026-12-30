@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 208 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 211 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [舞蹈视频实时姿态追踪与骨骼叠加程序](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
 | [通过 MCP 在 DaVinci 中剪辑视频](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
 | [带音效剪辑的短视频作品](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
+| [第二次上田合战短片](https://x.com/DeepMorito/status/2137473881661206818) | — | Claude | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [波风水门对战佐助片段剪辑](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
 | [实拍画面的传统 VFX 特效合成](https://x.com/BenJ_2051/status/2132132541750727099) | — | — | [@BenJ_2051](https://x.com/BenJ_2051) | — |
 | [关于沙特阿拉伯的视频](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
@@ -116,6 +117,7 @@
 | [吉他演奏 AR 音符可视化与超级赛亚人特效](https://x.com/bilawalsidhu/status/2131780826962731116) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [牙周再生外科科普解说视频](https://x.com/DentalAkimoto/status/2131590062173540512) | — | — | [@DentalAkimoto](https://x.com/DentalAkimoto) | — |
 | [参考视频的空间视角剪辑](https://x.com/nasmaemad94/status/2132008699015098673) | — | — | [@nasmaemad94](https://x.com/nasmaemad94) | — |
+| [滑雪动作分析解说视频](https://x.com/koemu/status/2137555450082320751) | xhigh | — | [@koemu](https://x.com/koemu) | — |
 | [FC27 比赛录像战术分析视频](https://x.com/nizimarr/status/2132102574270730515) | — | — | [@nizimarr](https://x.com/nizimarr) | — |
 | [城下町历史故事短片](https://x.com/DeepMorito/status/2134574513614729295) | — | — | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [Boss 战前空间感镜头剪辑](https://x.com/Quinn_Codes/status/2131972781931925613) | — | — | [@Quinn_Codes](https://x.com/Quinn_Codes) | — |
@@ -210,5 +212,6 @@
 | [动漫风格宣传剪辑视频](https://x.com/schuttdev/status/2131898332520095842) | — | — | [@schuttdev](https://x.com/schuttdev) | — |
 | [1906 年旧金山有轨电车影像修复](https://x.com/gokayfem/status/2132499162054766923) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
 | [耶稣光环特效剪辑](https://x.com/justalexoki/status/2132850316391457211) | — | — | [@justalexoki](https://x.com/justalexoki) | — |
+| [山姆·奥特曼视频剪辑](https://x.com/blueemi99/status/2137539027838406713) | — | — | [@blueemi99](https://x.com/blueemi99) | — |
 | [为朋友制作的趣味剪辑视频](https://x.com/marmaduke091/status/2131795862346940447) | — | — | [@marmaduke091](https://x.com/marmaduke091) | — |
 | [耗时三小时的创意作品](https://x.com/ForwardEditor/status/2131874601965887902) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |

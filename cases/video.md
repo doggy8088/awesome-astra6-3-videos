@@ -1,6 +1,6 @@
 # Video editing
 
-208 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+211 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [Real-time pose tracking overlay for dance video](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
 | [Video editing in DaVinci via MCP](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
 | [Edited video clip with sound effects](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
+| [Second Battle of Ueda short film](https://x.com/DeepMorito/status/2137473881661206818) | — | Claude | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [Minato vs Sasuke clip edit](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
 | [Traditional VFX compositing on live footage](https://x.com/BenJ_2051/status/2132132541750727099) | — | — | [@BenJ_2051](https://x.com/BenJ_2051) | — |
 | [Video about Saudi Arabia](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
@@ -116,6 +117,7 @@
 | [AR guitar note visualization and Super Saiyan effect](https://x.com/bilawalsidhu/status/2131780826962731116) | — | — | [@bilawalsidhu](https://x.com/bilawalsidhu) | — |
 | [Periodontal surgery explainer video](https://x.com/DentalAkimoto/status/2131590062173540512) | — | — | [@DentalAkimoto](https://x.com/DentalAkimoto) | — |
 | [Spatial camera edit of a reference clip](https://x.com/nasmaemad94/status/2132008699015098673) | — | — | [@nasmaemad94](https://x.com/nasmaemad94) | — |
+| [Skiing technique analysis video](https://x.com/koemu/status/2137555450082320751) | xhigh | — | [@koemu](https://x.com/koemu) | — |
 | [FC27 match coaching video edit](https://x.com/nizimarr/status/2132102574270730515) | — | — | [@nizimarr](https://x.com/nizimarr) | — |
 | [Castle town historical story video](https://x.com/DeepMorito/status/2134574513614729295) | — | — | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [Spatial camera edit for boss fight intro](https://x.com/Quinn_Codes/status/2131972781931925613) | — | — | [@Quinn_Codes](https://x.com/Quinn_Codes) | — |
@@ -210,5 +212,6 @@
 | [Anime propaganda video edit](https://x.com/schuttdev/status/2131898332520095842) | — | — | [@schuttdev](https://x.com/schuttdev) | — |
 | [1906 Market Street cable car footage restoration](https://x.com/gokayfem/status/2132499162054766923) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
 | [Jesus aura video edit](https://x.com/justalexoki/status/2132850316391457211) | — | — | [@justalexoki](https://x.com/justalexoki) | — |
+| [Sam Altman video edit](https://x.com/blueemi99/status/2137539027838406713) | — | — | [@blueemi99](https://x.com/blueemi99) | — |
 | [Video edit for a friend](https://x.com/marmaduke091/status/2131795862346940447) | — | — | [@marmaduke091](https://x.com/marmaduke091) | — |
 | [Three-hour creative project](https://x.com/ForwardEditor/status/2131874601965887902) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |

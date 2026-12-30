@@ -1,6 +1,6 @@
 # Websites & UI
 
-167 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+169 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -121,6 +121,7 @@
 | [Weight-controlled animated typography tool](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive 3D luxury nails and watches showcase](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Interactive geometry problem classroom](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [Developer control center app UI](https://x.com/tobiadonadon_/status/2137549141517471984) | — | Claude | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Retro ChatGPT UI from 1985 to Windows XP](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [Real-time lip-reading captioning app](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [Virtual guitar learning app](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
@@ -161,6 +162,7 @@
 | [Narnia desktop theme for Omarchy](https://x.com/iamdothash/status/2131816746663157970) | — | — | [@iamdothash](https://x.com/iamdothash) | — |
 | [Interactive 3D architectural walkthrough website](https://x.com/HamidoAI1/status/2137275511541997709) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Camera-based air musical instrument](https://x.com/yulikay/status/2131502738722996550) | — | — | [@yulikay](https://x.com/yulikay) | — |
+| [Interactive custom UI button](https://x.com/Liuhua/status/2137531390053040538) | — | — | [@Liuhua](https://x.com/Liuhua) | — |
 | [Interactive dashboard UI](https://x.com/efferdco/status/2133759161913749588) | — | — | [@efferdco](https://x.com/efferdco) | — |
 | [Interactive UI design showcase](https://x.com/felixleezd/status/2132271327876874319) | — | — | [@felixleezd](https://x.com/felixleezd) | — |
 | [Infinite micrographics generator app](https://x.com/jshguo/status/2131664817752559923) | — | — | [@jshguo](https://x.com/jshguo) | — |

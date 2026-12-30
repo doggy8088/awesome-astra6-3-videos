@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 860 个作品，其中 146 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 878 个作品，其中 150 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [3D 场景、地牢游戏与界面改版合集](https://x.com/davis7/status/2131482130106773628) | — | — | [@davis7](https://x.com/davis7) | — |
 | [Afterlight 全局光照浏览器演示](https://x.com/Dimillian/status/2131676819099361417) | — | — | [@Dimillian](https://x.com/Dimillian) | — |
 | [3D 火影忍者村落场景](https://x.com/EHuanglu/status/2132033447434895560) | — | — | [@EHuanglu](https://x.com/EHuanglu) | — |
+| [第一人称头盔视角橄榄球达阵](https://x.com/comicmoebrown/status/2137633284162978181) | — | — | [@comicmoebrown](https://x.com/comicmoebrown) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137633284162978181) |
 | [根据照片重建的 3D 钥匙模型](https://x.com/skalskip92/status/2133621869232160816) | — | — | [@skalskip92](https://x.com/skalskip92) | — |
 | [带 3D 与漫游视图的住宅户型图工具](https://x.com/adrianabelarde/status/2131606865507414464) | — | — | [@adrianabelarde](https://x.com/adrianabelarde) | — |
 | [圣家堂 144 年建造历程 3D 延时](https://x.com/krishnerkar/status/2131877531280347304) | — | — | [@krishnerkar](https://x.com/krishnerkar) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131877531280347304) |
@@ -44,6 +45,7 @@
 | [初始与最终提示词生成的 Blender 3D 场景](https://x.com/semichenkko/status/2134071807774802021) | — | — | [@semichenkko](https://x.com/semichenkko) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134071807774802021) |
 | [游戏 3D 角色 MetaHuman 级精细化调整](https://x.com/AINetworkTech/status/2132153159888073077) | — | — | [@AINetworkTech](https://x.com/AINetworkTech) | — |
 | [抓手游戏现场还原](https://x.com/Moneycome131488/status/2135707011052626378) | — | — | [@Moneycome131488](https://x.com/Moneycome131488) | — |
+| [光速只有 4 米每秒的诡异世界](https://x.com/gshota666/status/2137509616846049748) | — | Claude | [@gshota666](https://x.com/gshota666) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137509616846049748) |
 | [随视角变化的尖圆两态 3D 几何体](https://x.com/archived_videos/status/2132519761770623444) | — | — | [@archived_videos](https://x.com/archived_videos) | — |
 | [开源 3D 人体解剖编辑器](https://x.com/azakhary/status/2133222828396724334) | — | — | [@azakhary](https://x.com/azakhary) | — |
 | [人体三维解剖图鉴网站](https://x.com/aarti_bagul/status/2133596927119986726) | — | — | [@aarti_bagul](https://x.com/aarti_bagul) | — |
@@ -53,6 +55,7 @@
 | [交互式宝马 240i 虚拟看车体验](https://x.com/renapiermarini/status/2132490511998988552) | — | — | [@renapiermarini](https://x.com/renapiermarini) | — |
 | [逐块重建《银翼杀手》德卡德公寓](https://x.com/echtzeittokyo/status/2132880266549174458) | — | — | [@echtzeittokyo](https://x.com/echtzeittokyo) | — |
 | [单一数学函数生成的着色器场景](https://x.com/gokayfem/status/2131692150463271202) | — | — | [@gokayfem](https://x.com/gokayfem) | — |
+| [事故现场重现](https://x.com/ZeroZ_JQ/status/2137484454788817380) | — | — | [@ZeroZ_JQ](https://x.com/ZeroZ_JQ) | — |
 | [从零构建的 Blender 三维场景](https://x.com/Yokohara_h/status/2132110816250081477) | — | — | [@Yokohara_h](https://x.com/Yokohara_h) | — |
 | [Blender 商业健身房 315 磅卧推模拟](https://x.com/creatine_cycle/status/2131614872106610947) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | — |
 | [根据参考图雕刻 3D 角色模型](https://x.com/meent0/status/2132477523631948176) | — | Claude | [@meent0](https://x.com/meent0) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132477523631948176) |
@@ -308,6 +311,7 @@
 | [根据参考图在 Blender 中建模渲染](https://x.com/Sumus_Os/status/2134959257372021106) | — | — | [@Sumus_Os](https://x.com/Sumus_Os) | — |
 | [千万粒子重建《星际穿越》场景](https://x.com/ethanplusai/status/2132431885364248867) | — | — | [@ethanplusai](https://x.com/ethanplusai) | — |
 | [3D 场景构建](https://x.com/aapakari/status/2135100025214570757) | — | Claude | [@aapakari](https://x.com/aapakari) | — |
+| [照片级写实 Three.js 自然水景场景](https://x.com/RezAIT00/status/2137700734246461837) | — | — | [@RezAIT00](https://x.com/RezAIT00) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137700734246461837) |
 | [三维环境渲染场景](https://x.com/rewind02/status/2134985128913051959) | — | — | [@rewind02](https://x.com/rewind02) | — |
 | [带 Shopify 交易数据的旋转地球](https://x.com/NathanNoCode/status/2131673020238582091) | — | — | [@NathanNoCode](https://x.com/NathanNoCode) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131673020238582091) |
 | [浏览器端 3D 足球训练场景](https://x.com/javpixel_art/status/2132270443876778172) | — | — | [@javpixel_art](https://x.com/javpixel_art) | — |
@@ -317,6 +321,7 @@
 | [单图转高精度三维模型流程](https://x.com/alexfredo87/status/2133458006109040979) | — | MiniMax | [@alexfredo87](https://x.com/alexfredo87) | — |
 | [带定制车牌的 3D 拉力越野赛](https://x.com/keydol123/status/2135122663966486929) | — | Claude | [@keydol123](https://x.com/keydol123) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135122663966486929) |
 | [一平方米 3D 微缩场景](https://x.com/pradeepXkapoor/status/2135257487913910450) | — | — | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | — |
+| [富士山黄金时刻街头赛车 3D 场景](https://x.com/skunzu/status/2137637386968342759) | — | — | [@skunzu](https://x.com/skunzu) | — |
 | [可导出分层矢量线稿的 3D 城市](https://x.com/papan_miya/status/2132699401680560483) | — | — | [@papan_miya](https://x.com/papan_miya) | — |
 | [龙鳞彩虹锯齿匕首 3D 建模](https://x.com/shmopixbzn/status/2133717136946151914) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | — |
 | [300 多个零件的 3D 手枪模型](https://x.com/btn0s/status/2135173267736744413) | — | Claude | [@btn0s](https://x.com/btn0s) | — |
@@ -331,6 +336,7 @@
 | [浏览器三维汽车场景](https://x.com/ElzigAstraOS/status/2136138479654322577) | — | Claude | [@ElzigAstraOS](https://x.com/ElzigAstraOS) | — |
 | [漫画专用 3D 背景制作工具](https://x.com/nukosama/status/2132820756841091552) | — | Claude | [@nukosama](https://x.com/nukosama) | — |
 | [随视角变化的 3D 照片透视效果](https://x.com/guigame/status/2134363288230072616) | — | — | [@guigame](https://x.com/guigame) | — |
+| [1969 款保时捷 912 Targa 无尽山路驾驶场景](https://x.com/NekDenis/status/2137609375770714197) | — | — | [@NekDenis](https://x.com/NekDenis) | — |
 | [国风 HD-2D 游戏初始小镇场景](https://x.com/soloplayer_lee/status/2132493627297616217) | — | — | [@soloplayer_lee](https://x.com/soloplayer_lee) | — |
 | [双模型生成效果对比](https://x.com/SzymonDziak/status/2135176448314949874) | — | Claude | [@SzymonDziak](https://x.com/SzymonDziak) | — |
 | [逼真 3D 滑雪场地形图](https://x.com/jmwind/status/2131812335635386509) | — | — | [@jmwind](https://x.com/jmwind) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131812335635386509) |
@@ -345,6 +351,8 @@
 | [基于参考图生成的可动 3D 角色模型](https://x.com/megyo9/status/2135028531679891594) | — | MiniMax | [@megyo9](https://x.com/megyo9) | — |
 | [根据截图自动建模并绑定骨骼的 3D 服装](https://x.com/Alice_HeiBai/status/2134034980166938948) | — | — | [@Alice_HeiBai](https://x.com/Alice_HeiBai) | — |
 | [Apple Metal 着色器代码渲染的瑞士手表](https://x.com/kenonews/status/2137170889233907760) | — | — | [@kenonews](https://x.com/kenonews) | — |
+| [基于 12 张参考图的 3D 建模](https://x.com/suragmr/status/2137494504294985780) | — | Claude | [@suragmr](https://x.com/suragmr) | — |
+| [带日照阴影的 3D 体育场模型](https://x.com/GIS_jiang/status/2137538284058230918) | — | — | [@GIS_jiang](https://x.com/GIS_jiang) | — |
 | [《巫师》艾瑞图萨城堡 3D 场景](https://x.com/haydenbleasel/status/2131798038519967754) | — | — | [@haydenbleasel](https://x.com/haydenbleasel) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131798038519967754) |
 | [基于 Metal 引擎的恶魔岛 3D 场景重建](https://x.com/0xmts/status/2134001691330761126) | — | — | [@0xmts](https://x.com/0xmts) | — |
 | [空间站穿越漫游](https://x.com/notjazii/status/2131508389771460956) | — | — | [@notjazii](https://x.com/notjazii) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131508389771460956) |
@@ -374,6 +382,7 @@
 | [动漫视频三渲二复刻](https://x.com/realtaki/status/2136992384638722109) | — | Claude, Grok | [@realtaki](https://x.com/realtaki) | — |
 | [马斯克 3D 建模对比](https://x.com/j4kcdq/status/2131579793409745298) | — | GPT-6.2 / GPT-6 | [@j4kcdq](https://x.com/j4kcdq) | — |
 | [Blender 一比一还原苏州东方之门航拍](https://x.com/Mulight/status/2132084621676630219) | — | — | [@Mulight](https://x.com/Mulight) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132084621676630219) |
+| [可交互 3D 霍格沃茨场景](https://x.com/diegocabezas01/status/2137533775915725279) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137533775915725279) |
 | [3D 寺庙建筑复原](https://x.com/meghanaagnur/status/2132364231676969231) | — | — | [@meghanaagnur](https://x.com/meghanaagnur) | — |
 | [实时 3D 诺亚方舟探索场景](https://x.com/XRXLukePark/status/2131824549230784640) | — | — | [@XRXLukePark](https://x.com/XRXLukePark) | — |
 | [基于概念图的程序化 3D 街道场景](https://x.com/_kzr/status/2133435142341591186) | — | — | [@_kzr](https://x.com/_kzr) | — |
@@ -677,10 +686,12 @@
 | [VRChat 3D 虚拟世界](https://x.com/Kou___VRC/status/2136876416264507647) | — | — | [@Kou___VRC](https://x.com/Kou___VRC) | — |
 | [可步行探索的 3D 立体模型地图](https://x.com/LumenGameDev/status/2131753865142022325) | — | — | [@LumenGameDev](https://x.com/LumenGameDev) | — |
 | [纯代码生成的 3D 浸水地铁站](https://x.com/Che0dan/status/2134146969132281920) | — | — | [@Che0dan](https://x.com/Che0dan) | — |
+| [由画作生成的实时高斯泼溅 3D 场景](https://x.com/gofelixpy/status/2137390669346001213) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
 | [机甲 3D 建模与炮击动画](https://x.com/pipe_render_sub/status/2135308340989227082) | — | — | [@pipe_render_sub](https://x.com/pipe_render_sub) | — |
 | [像素切片堆叠保时捷 930 与代码合成引擎声](https://x.com/dwhitedesign/status/2131530777359700018) | — | — | [@dwhitedesign](https://x.com/dwhitedesign) | — |
 | [可交互 3D 金梅尔庄园漫游](https://x.com/FreThoAI/status/2133321693116703125) | — | — | [@FreThoAI](https://x.com/FreThoAI) | — |
 | [带地形与云层的全程序化行星生成器](https://x.com/MeganTec/status/2133903397438759094) | — | — | [@MeganTec](https://x.com/MeganTec) | — |
+| [3D 货船场景](https://x.com/MatinSenPai/status/2137470505246724527) | — | — | [@MatinSenPai](https://x.com/MatinSenPai) | — |
 | [带熔岩火焰特效的绯红弯刀](https://x.com/shmopixbzn/status/2133957859482230979) | — | — | [@shmopixbzn](https://x.com/shmopixbzn) | — |
 | [高斯泼溅自然景观降落场景](https://x.com/martin_casado/status/2134975154182840329) | — | — | [@martin_casado](https://x.com/martin_casado) | — |
 | [快速实验性作品](https://x.com/BarbogDaFinka/status/2131817961774104872) | — | — | [@BarbogDaFinka](https://x.com/BarbogDaFinka) | — |
@@ -688,6 +699,7 @@
 | [可漫游复古未来风大逃杀地图](https://x.com/kohack_v/status/2134935110508331183) | — | — | [@kohack_v](https://x.com/kohack_v) | — |
 | [直立姿态纳斯卡标本 3D 重建](https://x.com/gchavez101/status/2135832011030081582) | high | — | [@gchavez101](https://x.com/gchavez101) | — |
 | [Blender 构建的 3D 场景](https://x.com/argofowl/status/2131518117188919803) | — | — | [@argofowl](https://x.com/argofowl) | — |
+| [霍格沃茨 3D 场景](https://x.com/nebulucia/status/2137370367694168215) | — | — | [@nebulucia](https://x.com/nebulucia) | — |
 | [秦始皇陵地宫三维还原](https://x.com/touhaowanpi/status/2136110675022020718) | — | — | [@touhaowanpi](https://x.com/touhaowanpi) | — |
 | [GLSL 过程化海洋与云层着色器](https://x.com/RisingSayak/status/2135016176778719235) | — | — | [@RisingSayak](https://x.com/RisingSayak) | — |
 | [Blender 硬表面角色 3D 线框模型](https://x.com/hectorVFX/status/2132520442933936348) | — | — | [@hectorVFX](https://x.com/hectorVFX) | — |
@@ -738,6 +750,7 @@
 | [以重建的 1930 年代车站为背景的短片](https://x.com/ben_corde/status/2132951048679510436) | — | — | [@ben_corde](https://x.com/ben_corde) | — |
 | [单 HTML 文件实现的万人攻城场景](https://x.com/RyanSael/status/2132077682850755055) | — | — | [@RyanSael](https://x.com/RyanSael) | — |
 | [人体高斯泼溅渲染](https://x.com/Vochsel/status/2131712056412012927) | — | — | [@Vochsel](https://x.com/Vochsel) | — |
+| [3D 人脸建模](https://x.com/Toshi_nyaruo_AI/status/2137419509011190207) | — | — | [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) | — |
 | [可包装赠送的 3D 雪景球](https://x.com/karrrmex/status/2135737213098803610) | — | — | [@karrrmex](https://x.com/karrrmex) | — |
 | [带舌头动画的 3D 动漫脸部模型](https://x.com/LidaMidorin/status/2132843412957409424) | — | — | [@LidaMidorin](https://x.com/LidaMidorin) | — |
 | [自由发挥的交互式 3D 场景](https://x.com/notjazii/status/2136086189296029701) | — | — | [@notjazii](https://x.com/notjazii) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2136086189296029701) |
@@ -760,13 +773,17 @@
 | [无库浏览器写实渲染与音效设计](https://x.com/GuliMoreno/status/2135060331282174073) | — | — | [@GuliMoreno](https://x.com/GuliMoreno) | — |
 | [纯代码构建的哈尔的移动城堡 3D 场景](https://x.com/HaileyAILabs/status/2131968506891505923) | — | — | [@HaileyAILabs](https://x.com/HaileyAILabs) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131968506891505923) |
 | [漂移屋 3D 场景](https://x.com/thebuggeddev/status/2131671616786763783) | — | GPT-6.2 / GPT-6 | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [WebGPU 与 Rust 生成的程序化峡谷场景](https://x.com/lucass0x/status/2137687368937115706) | — | — | [@lucass0x](https://x.com/lucass0x) | — |
 | [1920 年布莱顿西码头三维复原](https://x.com/charliejhills/status/2131723139512217715) | — | — | [@charliejhills](https://x.com/charliejhills) | — |
 | [日落泳池与悬浮海洋天空 3D 场景](https://x.com/neviannn/status/2134267992015777886) | — | — | [@neviannn](https://x.com/neviannn) | — |
 | [30 分钟完成的 3D 模型](https://x.com/gamemangaanime/status/2132231245698572601) | — | — | [@gamemangaanime](https://x.com/gamemangaanime) | — |
 | [Blender 4K HDR 场景渲染半成品](https://x.com/dhruvalgolakiya/status/2131919648719503787) | — | — | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | — |
 | [实时渲染 3D 翼装飞行体验](https://x.com/Haruk9an/status/2133361676149727669) | — | — | [@Haruk9an](https://x.com/Haruk9an) | — |
 | [星际穿越风格可探索 3D 世界](https://x.com/nicdunz/status/2132276205303050267) | — | — | [@nicdunz](https://x.com/nicdunz) | — |
+| [可漫游的 3D 医院套房](https://x.com/HamidoAI1/status/2137688468717199532) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
+| [Blender 几何节点重建盖利德废墟](https://x.com/evi77ain/status/2137673745024045311) | — | Gemini | [@evi77ain](https://x.com/evi77ain) | — |
 | [基于单图参考组装的 3D 环境场景](https://x.com/KHvostikk/status/2134961909887643730) | — | — | [@KHvostikk](https://x.com/KHvostikk) | — |
+| [长安城 3D 重建](https://x.com/KeWai386772/status/2137480424104612336) | — | Claude | [@KeWai386772](https://x.com/KeWai386772) | — |
 | [1610 年圣地亚哥德孔波斯特拉 3D 重建](https://x.com/navoltadafolla/status/2132574275781439625) | — | — | [@navoltadafolla](https://x.com/navoltadafolla) | — |
 | [从音频回声重建蛋白质三维结构](https://x.com/NithinParsan/status/2132324906037833881) | — | — | [@NithinParsan](https://x.com/NithinParsan) | — |
 | [老虎 3D 模型与游戏开发测试](https://x.com/Stefan_3D_AI/status/2131711904339157296) | — | Claude, Gemini | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | — |
@@ -802,6 +819,7 @@
 | [日本夏日祭典灯笼船与烟花场景](https://x.com/teddyaisi/status/2133203646397689938) | — | — | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [带生态系统的微型 3D 体素星球](https://x.com/KurodaTech/status/2134593827352764708) | high | — | [@KurodaTech](https://x.com/KurodaTech) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134593827352764708) |
 | [带面部追踪的 WebGPU 实时 3D 数字分身](https://x.com/npceo_/status/2132651238030467242) | — | — | [@npceo_](https://x.com/npceo_) | — |
+| [Godot 引擎高保真自然场景](https://x.com/eridots/status/2137648192338428291) | — | — | [@eridots](https://x.com/eridots) | — |
 | [地下花园 3D 场景](https://x.com/LuisBizarro/status/2132245017146056997) | — | — | [@LuisBizarro](https://x.com/LuisBizarro) | — |
 | [纯文本提示词复刻的 3D 场景](https://x.com/RezAIT00/status/2135854389134860356) | — | Claude | [@RezAIT00](https://x.com/RezAIT00) | — |
 | [从零构建土星三维渲染引擎](https://x.com/ethanplusai/status/2135423873143173205) | — | Claude | [@ethanplusai](https://x.com/ethanplusai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135423873143173205) |

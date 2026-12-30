@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 167 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 169 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -121,6 +121,7 @@
 | [由重量控制的动态字体工具](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [3D 交互式高端美甲与腕表展示网页](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [可交互几何动点题动画课堂](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [开发者控制中心应用界面](https://x.com/tobiadonadon_/status/2137549141517471984) | — | Claude | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [1985 年至 XP 时代的复古 ChatGPT 界面](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [无需麦克风的实时唇语识别字幕应用](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
 | [虚拟吉他学习应用](https://x.com/dvnrsn/status/2133603700577083640) | — | — | [@dvnrsn](https://x.com/dvnrsn) | — |
@@ -161,6 +162,7 @@
 | [Omarchy 纳尼亚风格桌面主题](https://x.com/iamdothash/status/2131816746663157970) | — | — | [@iamdothash](https://x.com/iamdothash) | — |
 | [交互式 3D 建筑漫游网站](https://x.com/HamidoAI1/status/2137275511541997709) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [摄像头手势空中乐器](https://x.com/yulikay/status/2131502738722996550) | — | — | [@yulikay](https://x.com/yulikay) | — |
+| [创意交互按钮](https://x.com/Liuhua/status/2137531390053040538) | — | — | [@Liuhua](https://x.com/Liuhua) | — |
 | [交互式仪表盘界面](https://x.com/efferdco/status/2133759161913749588) | — | — | [@efferdco](https://x.com/efferdco) | — |
 | [交互式界面设计展示](https://x.com/felixleezd/status/2132271327876874319) | — | — | [@felixleezd](https://x.com/felixleezd) | — |
 | [无限微图形生成应用](https://x.com/jshguo/status/2131664817752559923) | — | — | [@jshguo](https://x.com/jshguo) | — |

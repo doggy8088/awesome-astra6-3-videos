@@ -1,6 +1,6 @@
 # Simulations
 
-89 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+91 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Magnetic levitation system simulation](https://x.com/irinatoxi/status/2131683537866600706) | — | — | [@irinatoxi](https://x.com/irinatoxi) | — |
 | [Drinking 15 beers simulation in Blender](https://x.com/creatine_cycle/status/2132215480740122924) | — | — | [@creatine_cycle](https://x.com/creatine_cycle) | — |
 | [Airplane seat crash safety simulation](https://x.com/offxaii/status/2134653947940134986) | — | — | [@offxaii](https://x.com/offxaii) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2134653947940134986) |
+| [Harajuku Station 3D route simulator](https://x.com/kolife01/status/2137544175688241213) | — | — | [@kolife01](https://x.com/kolife01) | — |
 | [Three.js rocket launch simulation](https://x.com/Bhavani_00007/status/2135359578791673967) | — | Claude, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | — |
 | [Industrial digital twin dashboard](https://x.com/leo114119/status/2131581051671859606) | — | — | [@leo114119](https://x.com/leo114119) | — |
 | [Interactive Singapore bus 106 simulator](https://x.com/aldistefanusf/status/2136096331617989022) | — | — | [@aldistefanusf](https://x.com/aldistefanusf) | — |
@@ -70,6 +71,7 @@
 | [Real-to-sim robot hand reconstruction in MuJoCo](https://x.com/MattStr10050461/status/2131831037127008753) | — | — | [@MattStr10050461](https://x.com/MattStr10050461) | — |
 | [Mexico Beach Hurricane Michael simulation](https://x.com/PettusWX/status/2131596322247528944) | — | — | [@PettusWX](https://x.com/PettusWX) | — |
 | [Steelmaking simulator](https://x.com/ootamato/status/2133500941227966641) | — | — | [@ootamato](https://x.com/ootamato) | — |
+| [Browser flight simulator with engine failure](https://x.com/Buildwahab/status/2137498034741420092) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137498034741420092) |
 | [Tibo Conway's Game of Life](https://x.com/UFO2002616/status/2132527776142070009) | — | — | [@UFO2002616](https://x.com/UFO2002616) | — |
 | [Interactive 3D football VAR simulator](https://x.com/mustafaergisi/status/2131718046620492186) | — | — | [@mustafaergisi](https://x.com/mustafaergisi) | — |
 | [Mechatronics skills competition simulator](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |

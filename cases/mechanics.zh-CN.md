@@ -1,6 +1,6 @@
 # 机械原理
 
-共 37 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 38 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [塑料射出成型：勺子与叉子的制作过程](https://x.com/RyosukeUjita/status/2131555399749021772) | — | — | [@RyosukeUjita](https://x.com/RyosukeUjita) | — |
 | [法拉利 458 V8 发动机](https://x.com/NaTanail_ohdm/status/2131771968193990992) | — | — | [@NaTanail_ohdm](https://x.com/NaTanail_ohdm) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131771968193990992) |
 | [CAD 草图到制造流程演示](https://x.com/MecAgent/status/2133232955183247443) | — | — | [@MecAgent](https://x.com/MecAgent) | — |
+| [机械手设计与仿真](https://x.com/YuxiXiaohenry/status/2137597255674654901) | — | — | [@YuxiXiaohenry](https://x.com/YuxiXiaohenry) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137597255674654901) |
 | [交互式 3D 微芯片内部透视至晶体管](https://x.com/0xKapri/status/2132698506489954743) | — | — | [@0xKapri](https://x.com/0xKapri) | — |
 | [带旁白的四冲程发动机原理演示](https://x.com/csaba_kissi/status/2132127806020546580) | — | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [SpaceX 星舰快速断开臂动画](https://x.com/ThreeDeDaniel/status/2134262710900772937) | — | — | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134262710900772937) |
