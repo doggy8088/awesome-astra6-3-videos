@@ -1,6 +1,6 @@
 # 动画与动效
 
-共 592 个作品，其中 119 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 593 个作品，其中 120 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -240,6 +240,7 @@
 | [纯代码对比动画视频](https://x.com/omercoskun_tech/status/2131486171968786801) | — | Claude | [@omercoskun_tech](https://x.com/omercoskun_tech) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131486171968786801) |
 | [西安城市宣传片](https://x.com/jiucaicai250131/status/2132131093713420615) | — | — | [@jiucaicai250131](https://x.com/jiucaicai250131) | — |
 | [持矛战士对决火焰剑客](https://x.com/defimeron/status/2132826521135960087) | — | — | [@defimeron](https://x.com/defimeron) | — |
+| [带空间音效的《表面张力》动画](https://x.com/haydenbleasel/status/2137972209734050117) | — | — | [@haydenbleasel](https://x.com/haydenbleasel) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137972209734050117) |
 | [提醒小组件的迷你动画](https://x.com/milemov/status/2133468569392537970) | — | — | [@milemov](https://x.com/milemov) | — |
 | [动画试播集](https://x.com/gabriel1/status/2132308198573174825) | — | — | [@gabriel1](https://x.com/gabriel1) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132308198573174825) |
 | [自我介绍动画](https://x.com/gabrielchua/status/2131468189033021740) | — | — | [@gabrielchua](https://x.com/gabrielchua) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131468189033021740) |

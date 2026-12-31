@@ -1,6 +1,6 @@
 # Animation & motion
 
-592 works, 119 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+593 works, 120 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -240,6 +240,7 @@
 | [Pure code comparison video](https://x.com/omercoskun_tech/status/2131486171968786801) | — | Claude | [@omercoskun_tech](https://x.com/omercoskun_tech) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131486171968786801) |
 | [Xi'an promotional video](https://x.com/jiucaicai250131/status/2132131093713420615) | — | — | [@jiucaicai250131](https://x.com/jiucaicai250131) | — |
 | [Spear fighter vs burning swordsman](https://x.com/defimeron/status/2132826521135960087) | — | — | [@defimeron](https://x.com/defimeron) | — |
+| [Surface Tension animation with spatial audio](https://x.com/haydenbleasel/status/2137972209734050117) | — | — | [@haydenbleasel](https://x.com/haydenbleasel) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137972209734050117) |
 | [Mini animations for a reminder widget](https://x.com/milemov/status/2133468569392537970) | — | — | [@milemov](https://x.com/milemov) | — |
 | [Animated pilot episode](https://x.com/gabriel1/status/2132308198573174825) | — | — | [@gabriel1](https://x.com/gabriel1) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132308198573174825) |
 | [Self-introduction animation](https://x.com/gabrielchua/status/2131468189033021740) | — | — | [@gabrielchua](https://x.com/gabrielchua) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131468189033021740) |

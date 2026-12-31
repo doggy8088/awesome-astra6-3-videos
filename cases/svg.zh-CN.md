@@ -1,6 +1,6 @@
 # 矢量绘图
 
-共 26 个作品，其中 3 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 27 个作品，其中 3 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [64 秒生成的办公室平面图](https://x.com/Vivienyxxx/status/2133082516768915475) | — | — | [@Vivienyxxx](https://x.com/Vivienyxxx) | — |
 | [绘图延时测试](https://x.com/PoruKima/status/2132282827437986144) | — | — | [@PoruKima](https://x.com/PoruKima) | — |
 | [纯 SVG 动态还原二次元插画](https://x.com/leo114119/status/2131652776677589242) | — | — | [@leo114119](https://x.com/leo114119) | — |
+| [虚拟物理实验室解题](https://x.com/Xiemaimai610/status/2137935179314516387) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [在画布上进行 AI 手绘](https://x.com/microdurian/status/2131678000555164074) | — | — | [@microdurian](https://x.com/microdurian) | — |
 | [像素风剑士角色三版对比制作](https://x.com/SCARZ_Jumper/status/2137173766539255941) | — | — | [@SCARZ_Jumper](https://x.com/SCARZ_Jumper) | — |
 | [自定义多轴可变字体](https://x.com/edwardsanchez/status/2133854483612573704) | — | — | [@edwardsanchez](https://x.com/edwardsanchez) | — |

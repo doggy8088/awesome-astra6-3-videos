@@ -1,6 +1,6 @@
 # Simulations
 
-91 works, 15 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+94 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Sleeping body thermal comfort simulation](https://x.com/mika_systems/status/2134591188887798250) | — | — | [@mika_systems](https://x.com/mika_systems) | — |
 | [Procedurally generated evolving fantasy city](https://x.com/emollick/status/2131471744556802165) | — | GPT-6.2 / GPT-6 | [@emollick](https://x.com/emollick) | — |
 | [Browser 3D Earth flight simulator](https://x.com/gofelixpy/status/2133190770429673736) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
+| [Uterine fibroid removal simulation](https://x.com/VeridienAI/status/2138029435530219572) | — | Claude | [@VeridienAI](https://x.com/VeridienAI) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2138029435530219572) |
 | [Sound of Math audiovisualizer](https://x.com/ailker/status/2132166573490077993) | — | — | [@ailker](https://x.com/ailker) | — |
 | [Walt Disney World monorail network simulation](https://x.com/Brianelvio/status/2134057442258358292) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [Iowa vs. Tennessee game simulation animation](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133230186883609075) |
@@ -73,6 +74,7 @@
 | [Steelmaking simulator](https://x.com/ootamato/status/2133500941227966641) | — | — | [@ootamato](https://x.com/ootamato) | — |
 | [Browser flight simulator with engine failure](https://x.com/Buildwahab/status/2137498034741420092) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2137498034741420092) |
 | [Tibo Conway's Game of Life](https://x.com/UFO2002616/status/2132527776142070009) | — | — | [@UFO2002616](https://x.com/UFO2002616) | — |
+| [Real-time property reconstruction](https://x.com/MaxPfeifferAI/status/2137931400934220096) | — | Gemini | [@MaxPfeifferAI](https://x.com/MaxPfeifferAI) | — |
 | [Interactive 3D football VAR simulator](https://x.com/mustafaergisi/status/2131718046620492186) | — | — | [@mustafaergisi](https://x.com/mustafaergisi) | — |
 | [Mechatronics skills competition simulator](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |
 | [Drone flight recreated from RC stick video](https://x.com/scottish_surfer/status/2132645652270334099) | — | — | [@scottish_surfer](https://x.com/scottish_surfer) | — |
@@ -94,4 +96,5 @@
 | [Miso desktop pet neural net cat](https://x.com/0interestrates/status/2131960796792099179) | — | — | [@0interestrates](https://x.com/0interestrates) | — |
 | [Big Bang CUDA simulation](https://x.com/leodev/status/2131476360766075333) | — | — | [@leodev](https://x.com/leodev) | — |
 | [MuJoCo robotics simulation environments](https://x.com/jasonkimvc/status/2132697519956119763) | — | — | [@jasonkimvc](https://x.com/jasonkimvc) | — |
+| [Mars colonization and terraforming simulation](https://x.com/cbot_build/status/2137956815568515340) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [Real-time petri dish microbe simulation](https://x.com/yibaili530/status/2134339502110028008) | — | — | [@yibaili530](https://x.com/yibaili530) | — |

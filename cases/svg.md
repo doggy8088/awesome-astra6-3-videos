@@ -1,6 +1,6 @@
 # Vector drawings
 
-26 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+27 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Office floor plan generated in 64 seconds](https://x.com/Vivienyxxx/status/2133082516768915475) | — | — | [@Vivienyxxx](https://x.com/Vivienyxxx) | — |
 | [Drawing timelapse test](https://x.com/PoruKima/status/2132282827437986144) | — | — | [@PoruKima](https://x.com/PoruKima) | — |
 | [Animated SVG recreation of anime illustration](https://x.com/leo114119/status/2131652776677589242) | — | — | [@leo114119](https://x.com/leo114119) | — |
+| [Virtual physics lab solution](https://x.com/Xiemaimai610/status/2137935179314516387) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
 | [AI drawing on a paint canvas](https://x.com/microdurian/status/2131678000555164074) | — | — | [@microdurian](https://x.com/microdurian) | — |
 | [Pixel-art swordsman character iterations](https://x.com/SCARZ_Jumper/status/2137173766539255941) | — | — | [@SCARZ_Jumper](https://x.com/SCARZ_Jumper) | — |
 | [Custom multi-axis variable font](https://x.com/edwardsanchez/status/2133854483612573704) | — | — | [@edwardsanchez](https://x.com/edwardsanchez) | — |

@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2713** 个，原帖播放都过 5,000，合计 388,680,811 次播放；其中 **376** 个是和 Claude、Gemini 等模型的同题对比，**419** 个附作者公开的提示词（141 条完整提示词）。每天自动更新（最近一次：2026-12-30）。
+X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，也叫 Astra 6.3）做的视频：它**写代码**做出来的 3D 场景、动画、游戏、物理模拟，和它**剪出来**的视频。共 **2744** 个，原帖播放都过 5,000，合计 391,366,867 次播放；其中 **384** 个是和 Claude、Gemini 等模型的同题对比，**424** 个附作者公开的提示词（142 条完整提示词）。每天自动更新（最近一次：2026-12-31）。
 
 在线浏览（点封面去 X 看原视频、提示词一键复制、按题材和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gpt-6-3-astra](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra)**
 
@@ -21,14 +21,14 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（878） · [动画与动效](#动画与动效)（592） · [视频剪辑](#视频剪辑)（211） · [游戏](#游戏)（630） · [物理与材质](#物理与材质)（78） · [机械原理](#机械原理)（38） · [模拟系统](#模拟系统)（91） · [网页与界面](#网页与界面)（169） · [矢量绘图](#矢量绘图)（26）
+[3D 场景](#3d-场景)（891） · [动画与动效](#动画与动效)（593） · [视频剪辑](#视频剪辑)（212） · [游戏](#游戏)（642） · [物理与材质](#物理与材质)（78） · [机械原理](#机械原理)（38） · [模拟系统](#模拟系统)（94） · [网页与界面](#网页与界面)（169） · [矢量绘图](#矢量绘图)（27）
 
 - **推理档位**（作者在模型名旁边写了才算，一个帖子写了几个就各算一次）：Max 23 · xhigh 19 · high 15 · medium 2 · low 1
-- **同题对比的对象**：Claude 301 · Gemini 60 · GPT-6.2 / GPT-6 32 · Grok 9 · DeepSeek 9 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
+- **同题对比的对象**：Claude 308 · Gemini 61 · GPT-6.2 / GPT-6 32 · Grok 9 · DeepSeek 9 · MiniMax 6 · Kimi 4 · Qwen 4 · Meta Muse 1
 
 ## 3D 场景
 
-878 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+891 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 动画与动效
 
-592 个作品 · [完整清单](cases/motion.zh-CN.md)
+593 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 视频剪辑
 
-211 个作品 · [完整清单](cases/video.zh-CN.md)
+212 个作品 · [完整清单](cases/video.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 游戏
 
-630 个作品 · [完整清单](cases/game.zh-CN.md)
+642 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -118,18 +118,18 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 模拟系统
 
-91 个作品 · [完整清单](cases/sim.zh-CN.md)
+94 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [基于 ESP32 的 Wi-Fi 波动人体动作检测](https://x.com/josegarciaor/status/2132056423597322548) | — | — | [@josegarciaor](https://x.com/josegarciaor) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2132056423597322548) |
 | [从零设计 64 位处理器](https://x.com/naumov_0/status/2137308001497186517) | — | Claude | [@naumov_0](https://x.com/naumov_0) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137308001497186517) |
 | [免疫细胞信号传导模拟器](https://x.com/DeryaTR_/status/2131507984966504682) | — | — | [@DeryaTR_](https://x.com/DeryaTR_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131507984966504682) |
+| [子宫肌瘤切除模拟](https://x.com/VeridienAI/status/2138029435530219572) | — | Claude | [@VeridienAI](https://x.com/VeridienAI) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2138029435530219572) |
 | [爱荷华对阵田纳西比赛模拟动画](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133230186883609075) |
 | [纯代码编写的人工生命模拟](https://x.com/gokayfem/status/2131840435026821544) | — | — | [@gokayfem](https://x.com/gokayfem) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131840435026821544) |
 | [基于真实地图的 3D 世界探索模拟](https://x.com/talkaboutdesign/status/2131915898340421743) | — | — | [@talkaboutdesign](https://x.com/talkaboutdesign) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131915898340421743) |
 | [旧金山湾引擎故障迫降飞行模拟](https://x.com/diegocabezas01/status/2134635931940401166) | — | — | [@diegocabezas01](https://x.com/diegocabezas01) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2134635931940401166) |
-| [轮盘球体轨迹追踪落点预测脚本](https://x.com/onca1nmaker/status/2133971316499710380) | — | — | [@onca1nmaker](https://x.com/onca1nmaker) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133971316499710380) |
 
 ## 网页与界面
 
@@ -148,7 +148,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 矢量绘图
 
-26 个作品 · [完整清单](cases/svg.zh-CN.md)
+27 个作品 · [完整清单](cases/svg.zh-CN.md)
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -163,7 +163,7 @@ X 上的创作者用 **GPT-6.3 Astra**（OpenAI 2026 年 12 月 11 日发布，�
 
 ## 收录标准
 
-- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-30）。只有截图的帖子不收。
+- 创作者本人的原帖，视频是原帖自带的，原帖播放不低于 5,000（快照 2026-12-31）。只有截图的帖子不收。
 - 作者自己写的正文说用了 GPT-6.3 Astra，只在引用别人帖子里提到的不算，Astra 6.3 只做了一小部分的也不算。只收它写代码做出来的东西和它剪的视频；Sora、Veo、Seedance 直接出的片不收。同题对比照收。
 - 推理档位按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

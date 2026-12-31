@@ -1,6 +1,6 @@
 # Video editing
 
-211 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+212 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -172,6 +172,7 @@
 | [Changing the spoken line in a self-recorded clip](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [Automated video editing via Premiere Pro MCP](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
 | [Music video edit from rough cut](https://x.com/MiraMusic_AI/status/2136751303359701451) | — | Claude | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | — |
+| [Black Souls video created from Douyin clip](https://x.com/kamikuO0/status/2137940252266557624) | — | — | [@kamikuO0](https://x.com/kamikuO0) | — |
 | [Top 5 FalleN Major plays highlight edit](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
 | [Audio correction in existing video](https://x.com/aigeboku/status/2131554277118370124) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [Idol song music video with lip sync](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |

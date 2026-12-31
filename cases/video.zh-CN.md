@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 211 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 212 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -172,6 +172,7 @@
 | [替换自拍视频中的台词与配音](https://x.com/aigeboku/status/2131546300198129710) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [通过 Premiere Pro MCP 实现自动视频剪辑](https://x.com/himanshucuts/status/2132101419775963410) | — | — | [@himanshucuts](https://x.com/himanshucuts) | — |
 | [基于粗剪的音乐视频剪辑](https://x.com/MiraMusic_AI/status/2136751303359701451) | — | Claude | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | — |
+| [基于抖音原视频制作的 Black Souls 视频](https://x.com/kamikuO0/status/2137940252266557624) | — | — | [@kamikuO0](https://x.com/kamikuO0) | — |
 | [FalleN 五大精彩操作集锦](https://x.com/CelticMatheus/status/2132971462680068407) | — | — | [@CelticMatheus](https://x.com/CelticMatheus) | — |
 | [视频音频错误修正对比](https://x.com/aigeboku/status/2131554277118370124) | — | — | [@aigeboku](https://x.com/aigeboku) | — |
 | [带口型同步的偶像风歌曲 MV](https://x.com/nayuengin/status/2131609650802176153) | — | — | [@nayuengin](https://x.com/nayuengin) | — |

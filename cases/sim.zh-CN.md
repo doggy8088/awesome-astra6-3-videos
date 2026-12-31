@@ -1,6 +1,6 @@
 # 模拟系统
 
-共 91 个作品，其中 15 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 94 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [睡眠体温调节效果模拟](https://x.com/mika_systems/status/2134591188887798250) | — | — | [@mika_systems](https://x.com/mika_systems) | — |
 | [程序化生成的动态奇幻城市](https://x.com/emollick/status/2131471744556802165) | — | GPT-6.2 / GPT-6 | [@emollick](https://x.com/emollick) | — |
 | [浏览器 3D 全球模拟飞行](https://x.com/gofelixpy/status/2133190770429673736) | — | — | [@gofelixpy](https://x.com/gofelixpy) | — |
+| [子宫肌瘤切除模拟](https://x.com/VeridienAI/status/2138029435530219572) | — | Claude | [@VeridienAI](https://x.com/VeridienAI) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2138029435530219572) |
 | [数学之声音画可视化](https://x.com/ailker/status/2132166573490077993) | — | — | [@ailker](https://x.com/ailker) | — |
 | [迪士尼单轨列车网络模拟](https://x.com/Brianelvio/status/2134057442258358292) | — | — | [@Brianelvio](https://x.com/Brianelvio) | — |
 | [爱荷华对阵田纳西比赛模拟动画](https://x.com/HawkGuyEnjoyer/status/2133230186883609075) | — | — | [@HawkGuyEnjoyer](https://x.com/HawkGuyEnjoyer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133230186883609075) |
@@ -73,6 +74,7 @@
 | [炼钢模拟器](https://x.com/ootamato/status/2133500941227966641) | — | — | [@ootamato](https://x.com/ootamato) | — |
 | [网页版引擎故障飞行模拟器](https://x.com/Buildwahab/status/2137498034741420092) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2137498034741420092) |
 | [Tibo 版康威生命游戏](https://x.com/UFO2002616/status/2132527776142070009) | — | — | [@UFO2002616](https://x.com/UFO2002616) | — |
+| [实时资产重构](https://x.com/MaxPfeifferAI/status/2137931400934220096) | — | Gemini | [@MaxPfeifferAI](https://x.com/MaxPfeifferAI) | — |
 | [交互式 3D 足球 VAR 越位模拟器](https://x.com/mustafaergisi/status/2131718046620492186) | — | — | [@mustafaergisi](https://x.com/mustafaergisi) | — |
 | [机电一体化技能竞赛模拟器](https://x.com/lorenics_ceo/status/2131632253126205671) | — | — | [@lorenics_ceo](https://x.com/lorenics_ceo) | — |
 | [根据遥控手柄操作视频还原无人机飞行](https://x.com/scottish_surfer/status/2132645652270334099) | — | — | [@scottish_surfer](https://x.com/scottish_surfer) | — |
@@ -94,4 +96,5 @@
 | [Miso 桌面神经网络宠物猫](https://x.com/0interestrates/status/2131960796792099179) | — | — | [@0interestrates](https://x.com/0interestrates) | — |
 | [CUDA 大爆炸模拟](https://x.com/leodev/status/2131476360766075333) | — | — | [@leodev](https://x.com/leodev) | — |
 | [MuJoCo 机器人仿真环境重建](https://x.com/jasonkimvc/status/2132697519956119763) | — | — | [@jasonkimvc](https://x.com/jasonkimvc) | — |
+| [火星殖民与地球化改造模拟](https://x.com/cbot_build/status/2137956815568515340) | — | — | [@cbot_build](https://x.com/cbot_build) | — |
 | [实时培养皿微生物运动模拟](https://x.com/yibaili530/status/2134339502110028008) | — | — | [@yibaili530](https://x.com/yibaili530) | — |
