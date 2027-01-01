@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 78 个作品，其中 9 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 83 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -43,15 +43,19 @@
 | [基于物理的交互式大提琴模拟](https://x.com/doodlestein/status/2133925414728876211) | — | — | [@doodlestein](https://x.com/doodlestein) | — |
 | [桌面碎纸片自动拼合还原](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
 | [纯代码火山喷发物理模拟](https://x.com/gaoyy9/status/2135186008883048778) | — | Claude | [@gaoyy9](https://x.com/gaoyy9) | — |
+| [程序化角色组织物理模拟](https://x.com/jezell/status/2138193756213964887) | — | — | [@jezell](https://x.com/jezell) | — |
 | [3D 脚部模型的油渍流动模拟](https://x.com/MENGYIZHANG10/status/2136340144638824503) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [煎蛋受热烹饪物理模拟](https://x.com/Walrus_systems/status/2134740543208935645) | — | — | [@Walrus_systems](https://x.com/Walrus_systems) | — |
+| [逼真领口布料物理模拟](https://x.com/mceccaranii/status/2137990297204502812) | — | — | [@mceccaranii](https://x.com/mceccaranii) | — |
 | [C++与 Metal 波浪模拟](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) | — | — | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse) | — |
 | [打碎花瓶并用金缮修复](https://x.com/aryanshipsstuff/status/2135152005090050340) | — | Claude | [@aryanshipsstuff](https://x.com/aryanshipsstuff) | — |
 | [北极狼毛发物理模拟](https://x.com/AravSrinivas/status/2136510272278008137) | — | Claude | [@AravSrinivas](https://x.com/AravSrinivas) | — |
 | [浏览器内的材质模拟器与动画](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
+| [MuJoCo 中的宇树 G1 机器人仿真](https://x.com/frankzydou/status/2138355072912527860) | — | — | [@frankzydou](https://x.com/frankzydou) | — |
 | [4K 海岸波浪 3D 流体物理模拟](https://x.com/tuzuminami/status/2136673791803543788) | — | Claude | [@tuzuminami](https://x.com/tuzuminami) | — |
 | [赤足与高跟鞋脚趾着地接触形变模拟](https://x.com/MENGYIZHANG10/status/2134704629997019265) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [玻璃泳池水体模拟](https://x.com/MrTacticalX/status/2133990462293766401) | — | Gemini | [@MrTacticalX](https://x.com/MrTacticalX) | — |
+| [浏览器交互式吹玻璃工作室](https://x.com/Buildwahab/status/2138309007366672665) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2138309007366672665) |
 | [纯代码实现的可变形 3D 软体物理](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [带网格变形与物理演算的动态插画](https://x.com/bokusun_devjp/status/2132015452381667651) | — | — | [@bokusun_devjp](https://x.com/bokusun_devjp) | — |
 | [果冻物理模拟](https://x.com/vib3coded/status/2131147010770100657) | — | Claude | [@vib3coded](https://x.com/vib3coded) | — |
@@ -62,6 +66,7 @@
 | [交互式融化冰棒与足部物理效果](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [果冻岛上的东京城](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2133164968040440050) |
 | [互动软体物理模拟器](https://x.com/inear/status/2137229352454480350) | — | — | [@inear](https://x.com/inear) | — |
+| [针织手套纱线拉伸物理模拟](https://x.com/azakhary/status/2138319202305851519) | — | — | [@azakhary](https://x.com/azakhary) | — |
 | [从零构建的物理建模钢琴](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [番茄酱瓶防溅设计与流体仿真](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [《盗梦空间》陀螺 3D 物理模拟](https://x.com/DerekNee/status/2133492560157130874) | — | — | [@DerekNee](https://x.com/DerekNee) | — |

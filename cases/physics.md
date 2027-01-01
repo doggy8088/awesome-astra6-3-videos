@@ -1,6 +1,6 @@
 # Physics & materials
 
-78 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+83 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -43,15 +43,19 @@
 | [Physics-based interactive cello simulation](https://x.com/doodlestein/status/2133925414728876211) | — | — | [@doodlestein](https://x.com/doodlestein) | — |
 | [Shredded paper pieces reassembling on table](https://x.com/xiaoyuboi/status/2132731237018280024) | — | — | [@xiaoyuboi](https://x.com/xiaoyuboi) | — |
 | [Volcanic eruption physics simulation](https://x.com/gaoyy9/status/2135186008883048778) | — | Claude | [@gaoyy9](https://x.com/gaoyy9) | — |
+| [Procedural character tissue simulation](https://x.com/jezell/status/2138193756213964887) | — | — | [@jezell](https://x.com/jezell) | — |
 | [Oil simulation on 3D foot rig](https://x.com/MENGYIZHANG10/status/2136340144638824503) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Egg frying heat transfer simulation](https://x.com/Walrus_systems/status/2134740543208935645) | — | — | [@Walrus_systems](https://x.com/Walrus_systems) | — |
+| [Realistic neckline cloth physics simulation](https://x.com/mceccaranii/status/2137990297204502812) | — | — | [@mceccaranii](https://x.com/mceccaranii) | — |
 | [Wave simulation in C++ and Metal](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) | — | — | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse) | — |
 | [Breaking a vase and repairing it with gold](https://x.com/aryanshipsstuff/status/2135152005090050340) | — | Claude | [@aryanshipsstuff](https://x.com/aryanshipsstuff) | — |
 | [Arctic wolf fur simulation](https://x.com/AravSrinivas/status/2136510272278008137) | — | Claude | [@AravSrinivas](https://x.com/AravSrinivas) | — |
 | [In-browser material simulator and animation](https://x.com/fnaif831/status/2132480526111928631) | — | — | [@fnaif831](https://x.com/fnaif831) | — |
+| [Unitree G1 robotics simulation in MuJoCo](https://x.com/frankzydou/status/2138355072912527860) | — | — | [@frankzydou](https://x.com/frankzydou) | — |
 | [4K coastal wave 3D fluid physics simulation](https://x.com/tuzuminami/status/2136673791803543788) | — | Claude | [@tuzuminami](https://x.com/tuzuminami) | — |
 | [Barefoot and heels toe pad contact simulation](https://x.com/MENGYIZHANG10/status/2134704629997019265) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Glass pool water simulation](https://x.com/MrTacticalX/status/2133990462293766401) | — | Gemini | [@MrTacticalX](https://x.com/MrTacticalX) | — |
+| [Interactive browser glassblowing studio](https://x.com/Buildwahab/status/2138309007366672665) | — | — | [@Buildwahab](https://x.com/Buildwahab) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2138309007366672665) |
 | [Deformable 3D soft-body physics in pure code](https://x.com/mansfieldrv6/status/2132187549338832960) | — | — | [@mansfieldrv6](https://x.com/mansfieldrv6) | — |
 | [Animated illustration with mesh physics](https://x.com/bokusun_devjp/status/2132015452381667651) | — | — | [@bokusun_devjp](https://x.com/bokusun_devjp) | — |
 | [Jelly physics simulation](https://x.com/vib3coded/status/2131147010770100657) | — | Claude | [@vib3coded](https://x.com/vib3coded) | — |
@@ -62,6 +66,7 @@
 | [Interactive melting ice pop and foot study](https://x.com/MENGYIZHANG10/status/2136548029402693768) | — | — | [@MENGYIZHANG10](https://x.com/MENGYIZHANG10) | — |
 | [Tokyo on a jelly island](https://x.com/vib3coded/status/2133164968040440050) | — | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133164968040440050) |
 | [Interactive squishy physics simulator](https://x.com/inear/status/2137229352454480350) | — | — | [@inear](https://x.com/inear) | — |
+| [Knitted glove yarn stretching simulation](https://x.com/azakhary/status/2138319202305851519) | — | — | [@azakhary](https://x.com/azakhary) | — |
 | [Physically modelled piano built from scratch](https://x.com/mgeorgi/status/2133569902128853293) | — | — | [@mgeorgi](https://x.com/mgeorgi) | — |
 | [Ketchup bottle redesign and splash simulation](https://x.com/TimJayas/status/2134611261560402371) | — | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [Inception spinning top 3D physics simulation](https://x.com/DerekNee/status/2133492560157130874) | — | — | [@DerekNee](https://x.com/DerekNee) | — |

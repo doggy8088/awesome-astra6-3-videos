@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 169 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 174 个作品，其中 14 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Airbnb iOS 应用界面复刻](https://x.com/Jaytel/status/2131793906920738907) | — | — | [@Jaytel](https://x.com/Jaytel) | — |
 | [带有变换风景动画的公司官网](https://x.com/SuguruKun_ai/status/2132303018859397300) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | — |
 | [AR 眼镜虚拟桌面应用](https://x.com/mysterymoid/status/2136019594099777977) | — | — | [@mysterymoid](https://x.com/mysterymoid) | — |
+| [RiffFit 吉他练习与反馈应用](https://x.com/vanyavasya/status/2138416365023248417) | — | — | [@vanyavasya](https://x.com/vanyavasya) | — |
 | [支持语音控制的 iPad 智能家居控制应用](https://x.com/jarradgrigg/status/2132039077658853573) | — | — | [@jarradgrigg](https://x.com/jarradgrigg) | — |
 | [按 SHRINCs 规范生成的网站](https://x.com/Rob1Ham/status/2132937950270800255) | — | — | [@Rob1Ham](https://x.com/Rob1Ham) | — |
 | [DrawFlat 应用的 3D 模式](https://x.com/SwedPaul/status/2132078496767992076) | — | — | [@SwedPaul](https://x.com/SwedPaul) | — |
@@ -121,6 +122,7 @@
 | [由重量控制的动态字体工具](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [3D 交互式高端美甲与腕表展示网页](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [可交互几何动点题动画课堂](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [可爱小鸡加载界面](https://x.com/angzi0520/status/2138318136650985974) | — | — | [@angzi0520](https://x.com/angzi0520) | — |
 | [开发者控制中心应用界面](https://x.com/tobiadonadon_/status/2137549141517471984) | — | Claude | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [1985 年至 XP 时代的复古 ChatGPT 界面](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [无需麦克风的实时唇语识别字幕应用](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
@@ -152,9 +154,11 @@
 | [带激光特效的浩室音乐混音器](https://x.com/Midnightballoon/status/2132187796244963789) | — | — | [@Midnightballoon](https://x.com/Midnightballoon) | — |
 | [采访视频 3D 视线追踪工具](https://x.com/carverfomo/status/2134279926266179887) | — | Claude | [@carverfomo](https://x.com/carverfomo) | — |
 | [根据语音反馈重建的网站](https://x.com/venturetwins/status/2133050774930485477) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
+| [虚拟背景与灯光工作室应用](https://x.com/withbassam/status/2138238648885653698) | — | — | [@withbassam](https://x.com/withbassam) | — |
 | [推特十年点赞艺术作品画廊](https://x.com/TylerJBeauchamp/status/2132313726808391761) | — | — | [@TylerJBeauchamp](https://x.com/TylerJBeauchamp) | — |
 | [同任务生成速度对比](https://x.com/0xaditin/status/2131508917721251855) | — | Claude | [@0xaditin](https://x.com/0xaditin) | [一句话指令](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2131508917721251855) |
 | [笔记本屏幕雨刷器小组件](https://x.com/kingermayank/status/2137216945845858626) | — | — | [@kingermayank](https://x.com/kingermayank) | — |
+| [明代灯笼纹样复原图库](https://x.com/wang_sidong/status/2137946495462543843) | — | — | [@wang_sidong](https://x.com/wang_sidong) | — |
 | [带自定义地图的导航应用](https://x.com/MiruDaws/status/2132143471519572171) | — | — | [@MiruDaws](https://x.com/MiruDaws) | — |
 | [带动态滚动动画的网页设计](https://x.com/tobiadonadon_/status/2134710423874375925) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [苹果风格滚动落地页](https://x.com/AmirMushich/status/2132913918615982326) | — | Claude | [@AmirMushich](https://x.com/AmirMushich) | — |
@@ -169,6 +173,7 @@
 | [歧路旅人风格自定义角色生成器](https://x.com/That1AiGuy/status/2134321410965131464) | — | Claude | [@That1AiGuy](https://x.com/That1AiGuy) | — |
 | [八款设计工具中的桌面首屏设计对比](https://x.com/jrgarciadev/status/2135098075790373042) | high | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
 | [Bezier 产品着陆页](https://x.com/akivisualz/status/2136239506609066314) | — | — | [@akivisualz](https://x.com/akivisualz) | — |
+| [面部与手部追踪互动滤镜](https://x.com/BR4ted/status/2137933562527846585) | — | — | [@BR4ted](https://x.com/BR4ted) | — |
 | [Monocode v2 界面小挂件](https://x.com/nikolay_dp/status/2131668615720308921) | — | — | [@nikolay_dp](https://x.com/nikolay_dp) | — |
 | [复古美学桌面小组件应用](https://x.com/rahulbhadoriiya/status/2131833957394305249) | — | Claude | [@rahulbhadoriiya](https://x.com/rahulbhadoriiya) | — |
 | [纯代码用户界面设计效果对比](https://x.com/vikktorrrre/status/2135358567465013699) | — | Claude | [@vikktorrrre](https://x.com/vikktorrrre) | [完整提示词](https://jasonzhu.ai/zh/prompts/gpt-6-3-astra/2135358567465013699) |

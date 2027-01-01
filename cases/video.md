@@ -1,6 +1,6 @@
 # Video editing
 
-212 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+217 works, 16 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -46,7 +46,9 @@
 | [Camera-route video cut using video analysis](https://x.com/_FridayBello/status/2132190619087130847) | — | — | [@_FridayBello](https://x.com/_FridayBello) | — |
 | [Guitar lesson video with note-by-note tab](https://x.com/LukeW/status/2131544195328512042) | — | — | [@LukeW](https://x.com/LukeW) | — |
 | [Real-time pose tracking overlay for dance video](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
+| [Video background replacement and MR effects](https://x.com/op7418/status/2138120583703646329) | — | — | [@op7418](https://x.com/op7418) | — |
 | [Video editing in DaVinci via MCP](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
+| [Football knee-down replay analysis](https://x.com/HighOnBo/status/2138157481197293720) | — | — | [@HighOnBo](https://x.com/HighOnBo) | — |
 | [Edited video clip with sound effects](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
 | [Second Battle of Ueda short film](https://x.com/DeepMorito/status/2137473881661206818) | — | Claude | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [Minato vs Sasuke clip edit](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
@@ -54,6 +56,7 @@
 | [Video about Saudi Arabia](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
 | [Debug video of grass horizon culling system](https://x.com/Bk23544/status/2132438735132484026) | — | — | [@Bk23544](https://x.com/Bk23544) | — |
 | [CapCut plugin motion beats workflow](https://x.com/Rixhabh__/status/2131934134469849330) | — | — | [@Rixhabh__](https://x.com/Rixhabh__) | — |
+| [Redo of bad movie CGI shot](https://x.com/ChangJonathanC/status/2138335534804017190) | — | — | [@ChangJonathanC](https://x.com/ChangJonathanC) | — |
 | [High-speed camera angle video edit](https://x.com/JoanCaltin/status/2131867360550322528) | — | — | [@JoanCaltin](https://x.com/JoanCaltin) | — |
 | [Coaching overlay on gymnastics video](https://x.com/Monsanmonmonmon/status/2131653001601515526) | — | — | [@Monsanmonmonmon](https://x.com/Monsanmonmonmon) | — |
 | [Flat-to-3D turn video edit](https://x.com/JacobyoungAI/status/2131887911549501720) | — | — | [@JacobyoungAI](https://x.com/JacobyoungAI) | — |
@@ -83,6 +86,7 @@
 | [Korea trip video edit](https://x.com/4xiom_/status/2131596698317451340) | — | — | [@4xiom_](https://x.com/4xiom_) | — |
 | [TV-style edited travel vlog clip](https://x.com/masahirochaen/status/2134525059998093652) | — | — | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [25-second city flight video with CapCut](https://x.com/sairahul1/status/2132006102141391001) | — | — | [@sairahul1](https://x.com/sairahul1) | — |
+| [CS2 player hand and aim frame-by-frame tracking](https://x.com/yuriiblanco_/status/2138382626985533715) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | — |
 | [Boss entrance video edit with CapCut plugin](https://x.com/darshal_/status/2131806735182835827) | — | — | [@darshal_](https://x.com/darshal_) | — |
 | [College football broadcast Prime Vision breakdown](https://x.com/TopTierStateX/status/2133741791002464735) | — | — | [@TopTierStateX](https://x.com/TopTierStateX) | — |
 | [Multi-track audio separation and spatialization](https://x.com/op7418/status/2131659779194180060) | — | — | [@op7418](https://x.com/op7418) | — |
@@ -206,6 +210,7 @@
 | [Gangsta's Paradise sample breakdown](https://x.com/byrdo_metalhead/status/2135458990850974008) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [Full anime music video edit](https://x.com/Project_RionaAI/status/2132458483752772077) | — | — | [@Project_RionaAI](https://x.com/Project_RionaAI) | — |
 | [Video editing demonstration](https://x.com/swarajb/status/2135958148137800021) | — | — | [@swarajb](https://x.com/swarajb) | — |
+| [Video edit with profanity cut out](https://x.com/09pauai/status/2138209774215057736) | — | — | [@09pauai](https://x.com/09pauai) | — |
 | [Partial video edits on own anime clip](https://x.com/hibi_ai__/status/2132762598089339211) | — | — | [@hibi_ai__](https://x.com/hibi_ai__) | — |
 | [Tech leaders parody video edit](https://x.com/riiyaps/status/2133570993260298504) | — | — | [@riiyaps](https://x.com/riiyaps) | — |
 | [Avant-garde fast-paced video edit](https://x.com/tkisrage/status/2135493760234520634) | — | Claude | [@tkisrage](https://x.com/tkisrage) | — |

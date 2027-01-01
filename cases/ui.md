@@ -1,6 +1,6 @@
 # Websites & UI
 
-169 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+174 works, 14 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Effort | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Airbnb iOS app recreation](https://x.com/Jaytel/status/2131793906920738907) | — | — | [@Jaytel](https://x.com/Jaytel) | — |
 | [Animated company website with changing landscapes](https://x.com/SuguruKun_ai/status/2132303018859397300) | — | — | [@SuguruKun_ai](https://x.com/SuguruKun_ai) | — |
 | [Virtual desktop app for AR glasses](https://x.com/mysterymoid/status/2136019594099777977) | — | — | [@mysterymoid](https://x.com/mysterymoid) | — |
+| [RiffFit guitar practice and feedback app](https://x.com/vanyavasya/status/2138416365023248417) | — | — | [@vanyavasya](https://x.com/vanyavasya) | — |
 | [Voice-controlled iPad home automation app](https://x.com/jarradgrigg/status/2132039077658853573) | — | — | [@jarradgrigg](https://x.com/jarradgrigg) | — |
 | [Website built from the SHRINCs spec](https://x.com/Rob1Ham/status/2132937950270800255) | — | — | [@Rob1Ham](https://x.com/Rob1Ham) | — |
 | [3D mode for DrawFlat app](https://x.com/SwedPaul/status/2132078496767992076) | — | — | [@SwedPaul](https://x.com/SwedPaul) | — |
@@ -121,6 +122,7 @@
 | [Weight-controlled animated typography tool](https://x.com/AmirMushich/status/2135850995636728037) | — | — | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Interactive 3D luxury nails and watches showcase](https://x.com/HamidoAI1/status/2132122033689403550) | — | — | [@HamidoAI1](https://x.com/HamidoAI1) | — |
 | [Interactive geometry problem classroom](https://x.com/Xiemaimai610/status/2136736652894613550) | — | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | — |
+| [Cute chick loading UI](https://x.com/angzi0520/status/2138318136650985974) | — | — | [@angzi0520](https://x.com/angzi0520) | — |
 | [Developer control center app UI](https://x.com/tobiadonadon_/status/2137549141517471984) | — | Claude | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Retro ChatGPT UI from 1985 to Windows XP](https://x.com/aura_uniiiii/status/2137305773138927723) | — | — | [@aura_uniiiii](https://x.com/aura_uniiiii) | — |
 | [Real-time lip-reading captioning app](https://x.com/ayaboch/status/2133559486103380014) | — | — | [@ayaboch](https://x.com/ayaboch) | — |
@@ -152,9 +154,11 @@
 | [House music DJ mixer with reactive lasers](https://x.com/Midnightballoon/status/2132187796244963789) | — | — | [@Midnightballoon](https://x.com/Midnightballoon) | — |
 | [3D eye-gaze tracker on interview video](https://x.com/carverfomo/status/2134279926266179887) | — | Claude | [@carverfomo](https://x.com/carverfomo) | — |
 | [Website rebuilt from spoken feedback](https://x.com/venturetwins/status/2133050774930485477) | — | — | [@venturetwins](https://x.com/venturetwins) | — |
+| [Virtual studio for background and lighting](https://x.com/withbassam/status/2138238648885653698) | — | — | [@withbassam](https://x.com/withbassam) | — |
 | [Liked Twitter art gallery](https://x.com/TylerJBeauchamp/status/2132313726808391761) | — | — | [@TylerJBeauchamp](https://x.com/TylerJBeauchamp) | — |
 | [Same-task speed comparison](https://x.com/0xaditin/status/2131508917721251855) | — | Claude | [@0xaditin](https://x.com/0xaditin) | [Brief](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2131508917721251855) |
 | [Windshield wipers overlay for laptop screen](https://x.com/kingermayank/status/2137216945845858626) | — | — | [@kingermayank](https://x.com/kingermayank) | — |
+| [Ming dynasty lantern pattern gallery](https://x.com/wang_sidong/status/2137946495462543843) | — | — | [@wang_sidong](https://x.com/wang_sidong) | — |
 | [Navigation app with custom map](https://x.com/MiruDaws/status/2132143471519572171) | — | — | [@MiruDaws](https://x.com/MiruDaws) | — |
 | [Scroll-animated website design](https://x.com/tobiadonadon_/status/2134710423874375925) | — | — | [@tobiadonadon_](https://x.com/tobiadonadon_) | — |
 | [Apple-style scroll landing page](https://x.com/AmirMushich/status/2132913918615982326) | — | Claude | [@AmirMushich](https://x.com/AmirMushich) | — |
@@ -169,6 +173,7 @@
 | [Octopath-style custom character creator](https://x.com/That1AiGuy/status/2134321410965131464) | — | Claude | [@That1AiGuy](https://x.com/That1AiGuy) | — |
 | [Desktop hero design across eight design tools](https://x.com/jrgarciadev/status/2135098075790373042) | high | — | [@jrgarciadev](https://x.com/jrgarciadev) | — |
 | [Bezier landing page](https://x.com/akivisualz/status/2136239506609066314) | — | — | [@akivisualz](https://x.com/akivisualz) | — |
+| [Face and hand tracking interactive filter](https://x.com/BR4ted/status/2137933562527846585) | — | — | [@BR4ted](https://x.com/BR4ted) | — |
 | [Monocode v2 UI charms](https://x.com/nikolay_dp/status/2131668615720308921) | — | — | [@nikolay_dp](https://x.com/nikolay_dp) | — |
 | [Aesthetic widgets app Nostala](https://x.com/rahulbhadoriiya/status/2131833957394305249) | — | Claude | [@rahulbhadoriiya](https://x.com/rahulbhadoriiya) | — |
 | [Pure-code UI design comparison](https://x.com/vikktorrrre/status/2135358567465013699) | — | Claude | [@vikktorrrre](https://x.com/vikktorrrre) | [Full prompt](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2135358567465013699) |

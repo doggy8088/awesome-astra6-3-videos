@@ -1,6 +1,6 @@
 # 视频剪辑
 
-共 212 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 217 个作品，其中 16 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 推理档位 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -46,7 +46,9 @@
 | [基于视频分析的运镜剪辑](https://x.com/_FridayBello/status/2132190619087130847) | — | — | [@_FridayBello](https://x.com/_FridayBello) | — |
 | [带逐音符指法标注的吉他教学视频](https://x.com/LukeW/status/2131544195328512042) | — | — | [@LukeW](https://x.com/LukeW) | — |
 | [舞蹈视频实时姿态追踪与骨骼叠加程序](https://x.com/x_sanjin/status/2132051904394055933) | — | — | [@x_sanjin](https://x.com/x_sanjin) | — |
+| [单目手机视频背景替换与 MR 特效](https://x.com/op7418/status/2138120583703646329) | — | — | [@op7418](https://x.com/op7418) | — |
 | [通过 MCP 在 DaVinci 中剪辑视频](https://x.com/ForwardEditor/status/2131506886113427584) | — | — | [@ForwardEditor](https://x.com/ForwardEditor) | — |
+| [橄榄球触地瞬间回放分析](https://x.com/HighOnBo/status/2138157481197293720) | — | — | [@HighOnBo](https://x.com/HighOnBo) | — |
 | [带音效剪辑的短视频作品](https://x.com/withbassam/status/2134211294622609730) | — | Claude | [@withbassam](https://x.com/withbassam) | — |
 | [第二次上田合战短片](https://x.com/DeepMorito/status/2137473881661206818) | — | Claude | [@DeepMorito](https://x.com/DeepMorito) | — |
 | [波风水门对战佐助片段剪辑](https://x.com/0xglonix/status/2136274917394182171) | — | Claude | [@0xglonix](https://x.com/0xglonix) | — |
@@ -54,6 +56,7 @@
 | [关于沙特阿拉伯的视频](https://x.com/ahmedrdev/status/2132177324518854831) | — | — | [@ahmedrdev](https://x.com/ahmedrdev) | — |
 | [草地系统地平线剔除调试视频](https://x.com/Bk23544/status/2132438735132484026) | — | — | [@Bk23544](https://x.com/Bk23544) | — |
 | [CapCut 插件动态节拍工作流](https://x.com/Rixhabh__/status/2131934134469849330) | — | — | [@Rixhabh__](https://x.com/Rixhabh__) | — |
+| [重制电影中的劣质 CGI 镜头](https://x.com/ChangJonathanC/status/2138335534804017190) | — | — | [@ChangJonathanC](https://x.com/ChangJonathanC) | — |
 | [高速镜头角度衔接视频剪辑](https://x.com/JoanCaltin/status/2131867360550322528) | — | — | [@JoanCaltin](https://x.com/JoanCaltin) | — |
 | [体操动作视频的幽灵轨迹指导剪辑](https://x.com/Monsanmonmonmon/status/2131653001601515526) | — | — | [@Monsanmonmonmon](https://x.com/Monsanmonmonmon) | — |
 | [平面转立体视频剪辑](https://x.com/JacobyoungAI/status/2131887911549501720) | — | — | [@JacobyoungAI](https://x.com/JacobyoungAI) | — |
@@ -83,6 +86,7 @@
 | [韩国旅行视频剪辑](https://x.com/4xiom_/status/2131596698317451340) | — | — | [@4xiom_](https://x.com/4xiom_) | — |
 | [电视节目风格剪辑出行视频](https://x.com/masahirochaen/status/2134525059998093652) | — | — | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [用剪映插件制作的 25 秒城市飞行视频](https://x.com/sairahul1/status/2132006102141391001) | — | — | [@sairahul1](https://x.com/sairahul1) | — |
+| [CS2 选手手部与准星逐帧追踪分析](https://x.com/yuriiblanco_/status/2138382626985533715) | — | — | [@yuriiblanco_](https://x.com/yuriiblanco_) | — |
 | [用 CapCut 插件剪辑的 Boss 登场视频](https://x.com/darshal_/status/2131806735182835827) | — | — | [@darshal_](https://x.com/darshal_) | — |
 | [橄榄球比赛实况战术分析叠加效果](https://x.com/TopTierStateX/status/2133741791002464735) | — | — | [@TopTierStateX](https://x.com/TopTierStateX) | — |
 | [多人对话音轨分离与空间音频处理](https://x.com/op7418/status/2131659779194180060) | — | — | [@op7418](https://x.com/op7418) | — |
@@ -206,6 +210,7 @@
 | [《Gangsta's Paradise》采样解析视频](https://x.com/byrdo_metalhead/status/2135458990850974008) | — | — | [@byrdo_metalhead](https://x.com/byrdo_metalhead) | — |
 | [AI 动画全曲 MV 剪辑](https://x.com/Project_RionaAI/status/2132458483752772077) | — | — | [@Project_RionaAI](https://x.com/Project_RionaAI) | — |
 | [视频剪辑效果演示](https://x.com/swarajb/status/2135958148137800021) | — | — | [@swarajb](https://x.com/swarajb) | — |
+| [自动剪掉脏话的视频剪辑](https://x.com/09pauai/status/2138209774215057736) | — | — | [@09pauai](https://x.com/09pauai) | — |
 | [对自制动画做局部修改的演示](https://x.com/hibi_ai__/status/2132762598089339211) | — | — | [@hibi_ai__](https://x.com/hibi_ai__) | — |
 | [科技领袖恶搞视频混剪](https://x.com/riiyaps/status/2133570993260298504) | — | — | [@riiyaps](https://x.com/riiyaps) | — |
 | [前卫快节奏风格视频剪辑](https://x.com/tkisrage/status/2135493760234520634) | — | Claude | [@tkisrage](https://x.com/tkisrage) | — |
