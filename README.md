@@ -1,6 +1,6 @@
 # Awesome GPT-6.3 Astra Videos
 
-English | [简体中文](README.zh-CN.md)
+English | [繁體中文](README.zh-TW.md)
 
 Videos that creators on X made with **GPT-6.3 Astra** (OpenAI, released December 11, 2026; also called Astra 6.3): 3D scenes, animation, games and physics sims it **built in code**, and videos it **edited**. **2838** works, each with 5,000+ views on the original post (399,234,381 in total); **407** are same-prompt comparisons against Claude, Gemini and others, and **435** include the prompt the creator shared (145 full prompts). Updated daily (last update: 2027-01-01).
 
